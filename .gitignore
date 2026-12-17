@@ -1,2 +1,6 @@
 /build-cpp17/
 __pycache__/
+/output/validation/
+/output/dataset*/
+/output/reference*/
+/output/reference*.json

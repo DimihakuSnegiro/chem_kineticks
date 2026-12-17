@@ -176,9 +176,7 @@ RateConstants rate_constants(const Mechanism& m, size_t j, double T, bool explic
     return {kf, kr, logK};
 }
 
-static double product(const std::vector<Term>& terms,
-                      const std::vector<double>& c,
-                      int derivative = -1) {
+static double product(const std::vector<Term>& terms, const std::vector<double>& c, int derivative = -1) {
     double value = 1;
 
     for (auto t : terms) {
@@ -330,9 +328,7 @@ double pressure(const State& s) {
     return R * s.temperature * std::accumulate(s.c.begin(), s.c.end(), 0.0);
 }
 
-static std::array<double, 2> energy_residual(const Mechanism& m,
-                                              const std::vector<double>& c,
-                                              double target, double T) {
+static std::array<double, 2> energy_residual(const Mechanism& m, const std::vector<double>& c, double target, double T) {
     double e = 0;
     double cv = 0;
 
@@ -345,8 +341,7 @@ static std::array<double, 2> energy_residual(const Mechanism& m,
     return std::array<double, 2>{e - target, cv};
 }
 
-double temperature(const Mechanism& m, const std::vector<double>& c,
-                   double target, double guess) {
+double temperature(const Mechanism& m, const std::vector<double>& c, double target, double guess) {
     double lo = m.Tmin;
     double hi = m.Tmax;
 

@@ -1,0 +1,599 @@
+% Build with XeLaTeX twice from this directory.
+\documentclass[10pt,aspectratio=43]{beamer}
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{english}
+\setsansfont{Arial}
+\setmainfont{Arial}
+\setmonofont{Consolas}
+\newfontfamily\cyrillicfont{Arial}
+\newfontfamily\cyrillicfontsf{Arial}
+\newfontfamily\cyrillicfonttt{Consolas}
+\usepackage{amsmath,amssymb,booktabs,array}
+\usepackage{tikz,pgfplots,listings}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\pgfplotsset{compat=1.18}
+\usetheme{Frankfurt}
+\usecolortheme{default}
+\definecolor{courseblue}{RGB}{51,48,169}
+\setbeamercolor{structure}{fg=courseblue}
+\setbeamercolor{frametitle}{bg=courseblue,fg=white}
+\setbeamercolor{section in head/foot}{bg=black,fg=white}
+\setbeamercolor{subsection in head/foot}{bg=black,fg=white}
+\setbeamercolor{title}{bg=courseblue,fg=white}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{\hfill\usebeamerfont{page number in head/foot}\color{gray}\insertframenumber/\inserttotalframenumber\hspace{2mm}\vspace{1mm}}
+\setbeamertemplate{blocks}[rounded][shadow=false]
+\setbeamersize{text margin left=7mm,text margin right=7mm}
+\setbeamerfont{frametitle}{size=\large}
+\setbeamerfont{title}{size=\Large}
+\setlength{\parskip}{4pt}
+\lstset{language=C++,basicstyle=\ttfamily\scriptsize,
+ keywordstyle=\color{courseblue}\bfseries,commentstyle=\color{gray},
+ stringstyle=\color{teal!70!black},numbers=left,numberstyle=\tiny\color{gray},
+ numbersep=5pt,showstringspaces=false,breaklines=true,columns=fullflexible,
+ keepspaces=true,tabsize=4,aboveskip=3pt,belowskip=2pt,frame=none}
+\newcommand{\src}[1]{\vfill{\tiny\color{gray}#1\par}}
+\newcommand{\ms}{\,\text{мс}}
+\input{data/results.tex}
+\pgfplotsset{courseplot/.style={width=10.8cm,height=5.5cm,
+ tick label style={font=\scriptsize},label style={font=\small},
+ legend style={font=\tiny,fill=white,draw=gray!40},grid=major,
+ grid style={gray!20},mark size=1.6pt,thick,legend cell align=left}}
+\title[Сортировка Бэтчера]{Сортировка элементов массива\newline по возрастанию чисел\\[2mm]Чётно-нечётное слияние Бэтчера}
+\author[Снегирёв Д.А.]{Снегирёв Дмитрий Андреевич\\Группа М8О-102СВ}
+\institute{Московский авиационный институт\\Архитектура суперкомпьютеров и вычислительных кластеров}
+\date{Москва, 2026}
+
+\begin{document}
+\begin{frame}\titlepage\end{frame}
+\begin{frame}{Оглавление}\tableofcontents\end{frame}
+
+\section[Постановка]{Математическая постановка и теория}
+\begin{frame}{Постановка задачи}
+\begin{block}{Вход}
+Последовательность из $n$ целых чисел
+\[a=(a_0,a_1,\ldots,a_{n-1}),\qquad a_i\in\mathbb Z.\]
+В программе значения принадлежат диапазону типа \texttt{int}.
+\end{block}
+\begin{block}{Выход}
+Перестановка исходной последовательности, для которой
+\[a'_0\le a'_1\le\ldots\le a'_{n-1}.\]
+Количество вхождений каждого значения сохраняется.
+\end{block}
+Файл содержит числа, разделённые пробелами или переводами строк. Размер массива программа определяет при чтении.
+\end{frame}
+
+\begin{frame}{Сортирующая сеть и компаратор}
+\textbf{Компаратор} сравнивает два элемента и размещает меньший на позиции с меньшим индексом:
+\[(x,y)\longmapsto(\min(x,y),\max(x,y)).\]
+\begin{center}
+\begin{tikzpicture}[>=Latex,x=1cm,y=.7cm]
+\draw[->] (0,1)--(5.6,1);\draw[->] (0,0)--(5.6,0);
+\draw[courseblue,very thick] (2.7,0)--(2.7,1);
+\fill[courseblue] (2.7,0) circle(2pt);\fill[courseblue] (2.7,1) circle(2pt);
+\node[left] at(0,1){$x=7$};\node[left] at(0,0){$y=3$};
+\node[right] at(5.6,1){$3$};\node[right] at(5.6,0){$7$};
+\end{tikzpicture}
+\end{center}
+\begin{itemize}
+\item Сеть заранее задаёт пары сравниваемых позиций.
+\item Порядок сравнений не зависит от значений элементов.
+\item Компараторы без общих позиций могут работать одновременно.
+\end{itemize}
+\src{R. Sedgewick. Data Movement in Odd-Even Merging, 1978.}
+\end{frame}
+
+\begin{frame}{Чётно-нечётное слияние}
+Даны две отсортированные половины длины $m/2$, где $m=2^k$.
+\begin{enumerate}
+\item Рекурсивно слить элементы \textbf{чётных позиций} обеих половин.
+\item Аналогично слить элементы \textbf{нечётных позиций}.
+\item Чередовать полученные последовательности.
+\item Сравнить пары позиций $(1,2),(3,4),\ldots,(m-3,m-2)$.
+\end{enumerate}
+\begin{block}{База рекурсии}
+Для двух элементов достаточно одного компаратора.
+\end{block}
+Индексы начинаются с нуля. Чётность относится к позициям элементов, а не к самим числам.
+\src{R. Sedgewick, 1978. Слияние Бэтчера отличается от обычного линейного слияния.}
+\end{frame}
+
+\begin{frame}{Пример слияния}
+\[A=[1,4,7,8],\qquad B=[2,3,5,6].\]
+\begin{center}\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{@{}ll@{}}\toprule
+Действие & Результат\\\midrule
+Слияние чётных позиций & $[1,2,5,7]$\\
+Слияние нечётных позиций & $[3,4,6,8]$\\
+Чередование & $[1,3,2,4,5,6,7,8]$\\
+Сравнение $(1,2),(3,4),(5,6)$ & $[1,2,3,4,5,6,7,8]$\\\bottomrule
+\end{tabular}\end{center}
+В завершающем проходе меняются местами только значения $3$ и $2$. Сами пары сравнений одинаковы для любых входных значений.
+\end{frame}
+
+\begin{frame}{Рекурсивная сортировка}
+\begin{enumerate}
+\item Разделить массив на две равные половины.
+\item Рекурсивно отсортировать каждую половину.
+\item Объединить их чётно-нечётным слиянием.
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[level distance=10mm,
+level 1/.style={sibling distance=50mm},level 2/.style={sibling distance=25mm},
+level 3/.style={sibling distance=12mm},every node/.style={font=\small}]
+\node{$8$}
+child{node{$4$}child{node{$2$}child{node{$1$}}child{node{$1$}}}child{node{$2$}child{node{$1$}}child{node{$1$}}}}
+child{node{$4$}child{node{$2$}child{node{$1$}}child{node{$1$}}}child{node{$2$}child{node{$1$}}child{node{$1$}}}};
+\end{tikzpicture}
+\end{center}
+Числа обозначают размеры подзадач. Слияния выполняются при возврате из рекурсивных вызовов.
+\end{frame}
+
+\begin{frame}{Сеть Бэтчера для восьми элементов}
+\begin{center}\input{figures/network8.tex}\end{center}
+\begin{itemize}
+\item Горизонтальные линии соответствуют позициям массива.
+\item Вертикальная связь с двумя точками задаёт компаратор.
+\item Для $n=8$: \textbf{19 компараторов и 6 слоёв}.
+\end{itemize}
+Независимые компараторы одного слоя показаны с небольшим горизонтальным смещением для читаемости.
+\end{frame}
+
+\begin{frame}{Корректность алгоритма}
+\textbf{База.} Массив из одного элемента отсортирован. Два элемента упорядочивает компаратор.
+
+\textbf{Переход.} Предположим, что рекурсивные вызовы корректно сортируют обе половины.
+\begin{itemize}
+\item Их подпоследовательности чётных и нечётных позиций также отсортированы.
+\item Рекурсивное слияние строит упорядоченные последовательности $E$ и $O$.
+\item После чередования возможные нарушения устраняет заключительный слой соседних компараторов.
+\end{itemize}
+\begin{block}{Вывод по индукции}
+Слияние объединяет отсортированные половины. Поэтому рекурсивная сортировка корректна для длины $2^k$.
+\end{block}
+\src{Свойство чётно-нечётного слияния: R. Sedgewick, 1978.}
+\end{frame}
+
+\begin{frame}{Число сравнений и глубина сети}
+Для $n=2^k$, $n\ge2$, число компараторов одного слияния:
+\[M(2)=1,\quad M(n)=2M(n/2)+\frac n2-1,
+\quad M(n)=\frac n2(k-1)+1.\]
+Число компараторов полной сортировки:
+\[C(1)=0,\quad C(n)=2C(n/2)+M(n),\]
+\begin{block}{Работа и параллельная глубина}
+\[C(n)=\frac n4 k(k-1)+n-1=\Theta(n\log^2 n),\]
+\[D(n)=1+2+\ldots+k=\frac{k(k+1)}2=\Theta(\log^2 n).\]
+\end{block}
+Глубина характеризует идеальную сеть с достаточным числом исполнителей. Последовательный код выполняет все компараторы.
+\end{frame}
+
+\begin{frame}{Теоретический рост числа сравнений}
+\begin{center}
+\begin{tikzpicture}\begin{loglogaxis}[courseplot,
+log basis x=2,log basis y=10,xlabel={$n$},ylabel={Число компараторов},
+xtick={8,32,128,512,2048},legend pos=north west,
+samples at={2,4,8,16,32,64,128,256,512,1024,2048}]
+\addplot[courseblue,mark=*] {x/4*(ln(x)/ln(2))*(ln(x)/ln(2)-1)+x-1};\addlegendentry{$C(n)$: сортировка}
+\addplot[teal!70!black,mark=square*] {x/2*(ln(x)/ln(2)-1)+1};\addlegendentry{$M(n)$: одно слияние}
+\end{loglogaxis}\end{tikzpicture}
+\end{center}
+\small Графики рассчитаны по формулам, а не по измерениям времени.
+\end{frame}
+
+\section[Параллельность]{Распараллеливание}
+\begin{frame}{Блочная схема параллельной сортировки}
+\begin{center}
+\begin{tikzpicture}[>=Latex,node distance=5mm,every node/.style={font=\small},
+box/.style={draw=courseblue,minimum width=22mm,minimum height=7mm}]
+\node (input) {Массив на процессе 0};
+\node[box,below=10mm of input,xshift=-39mm](p0){Блок 0};
+\node[box,right=4mm of p0](p1){Блок 1};
+\node[box,right=4mm of p1](p2){Блок 2};
+\node[box,right=4mm of p2](p3){Блок 3};
+\foreach \v in {p0,p1,p2,p3}{\draw[->](input)--(\v);}
+\node[below=6mm of p1,xshift=13mm](sort){Локальная сортировка блоков};
+\node[below=6mm of sort](net){Сравнение и разделение блоков по сети Бэтчера};
+\node[below=6mm of net](gather){Сбор блоков в порядке рангов};
+\draw[->](sort)--(net);\draw[->](net)--(gather);
+\end{tikzpicture}
+\end{center}
+После завершения сети значения каждого блока не превосходят значения следующих блоков. Дополнительное последовательное слияние на процессе 0 не требуется.
+\end{frame}
+
+\begin{frame}{Размер блоков и дополнение массива}
+Обозначим: $n$ — исходная длина, $p$ — число процессов, $b$ — размер локального блока.
+\[b=2^{\lceil\log_2\lceil n/p\rceil\rceil},\qquad N'=p\,b.\]
+\begin{itemize}
+\item Каждый процесс получает одинаковое число элементов $b$.
+\item Процесс 0 дополняет массив до $N'$ значениями \texttt{INT\_MAX}.
+\item После сортировки программа выводит первые $n$ значений.
+\end{itemize}
+\begin{block}{Пример}
+$n=10$, $p=3$: $\lceil n/p\rceil=4$, $b=4$, $N'=12$. Добавляются два значения \texttt{INT\_MAX}.
+\end{block}
+Настоящие значения \texttt{INT\_MAX} сохраняются с исходной кратностью: отбрасываются только лишние копии в конце.
+\end{frame}
+
+\begin{frame}{Сравнение и разделение блоков}
+Два процесса обмениваются отсортированными блоками длины $b$.
+\begin{center}\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{@{}lll@{}}\toprule
+Процесс & До обмена & После разделения\\\midrule
+Меньший ранг & $[1,4,7,8]$ & $[1,2,3,4]$\\
+Больший ранг & $[2,3,5,6]$ & $[5,6,7,8]$\\\bottomrule
+\end{tabular}\end{center}
+\begin{itemize}
+\item Меньший ранг выбирает $b$ минимальных значений слиянием с начала.
+\item Больший ранг выбирает $b$ максимальных слиянием с конца.
+\item Оба новых блока остаются отсортированными.
+\end{itemize}
+Локальная работа одного участника — $O(b)$. В каждом направлении передаётся $b$ целых чисел.
+\src{Блочный вариант сети: C. Rüb. On the Average Running Time of Odd-Even Merge Sort, 1995.}
+\end{frame}
+
+\begin{frame}{Сеть обменов для четырёх процессов}
+\begin{columns}[T]
+\begin{column}{.54\textwidth}
+\begin{tikzpicture}[x=1.1cm,y=.9cm,every node/.style={font=\small}]
+\foreach \i in {0,1,2,3}{\draw[gray] (0,-\i)--(4,-\i);\node[left] at(0,-\i){$P_{\i}$};}
+\foreach \x/\a/\b in {.7/0/1,.7/2/3,1.9/0/2,2.1/1/3,3.2/1/2}{
+\draw[courseblue,very thick](\x,-\a)--(\x,-\b);\fill[courseblue](\x,-\a)circle(2pt);\fill[courseblue](\x,-\b)circle(2pt);}
+\node at(.7,.6){1};\node at(2,.6){2};\node at(3.2,.6){3};
+\end{tikzpicture}
+\end{column}
+\begin{column}{.44\textwidth}
+\textbf{Слои сети}
+\begin{enumerate}
+\item $(0,1)$ и $(2,3)$
+\item $(0,2)$ и $(1,3)$
+\item $(1,2)$
+\end{enumerate}
+Всего пять сравнений блоков.
+\end{column}\end{columns}
+\vspace{5mm}
+Внутри слоя пары независимы. В коде все ранги обходят одну рекурсивную схему; данные передают только участники текущей пары.
+
+Отдельные барьеры между слоями в исходном коде отсутствуют.
+\end{frame}
+
+\begin{frame}{Число процессов, не равное степени двойки}
+Для сети вычисляется
+\[q=2^{\lceil\log_2p\rceil}.\]
+Функция \texttt{compareBlocks} пропускает пары, в которых номер участника не меньше $p$.
+\begin{block}{Почему это допустимо}
+Отсутствующие позиции справа можно представить как блоки из максимально больших значений. Сравнение с таким блоком не изменяет реальный блок слева.
+\end{block}
+\begin{itemize}
+\item При $p=3$ сеть строится на $q=4$ позициях.
+\item Округление размера блока и размера сети — разные операции.
+\item Для $n=2^k$, $p=3$ или $6$ физический объём $N'=1.5n$.
+\end{itemize}
+Дополнение влияет на затраты и учитывается при анализе графиков.
+\end{frame}
+
+\begin{frame}{Оценка времени и памяти реализации}
+\small
+Глубина сети из $q$ позиций:
+\[D(q)=\frac{\log_2q(\log_2q+1)}2.\]
+Ориентировочная модель вычислительного интервала:
+\[
+\begin{split}
+T_p\approx{}&c_l b\log^2b+D(q)\bigl(\alpha+(\beta+c_m)b\bigr)\\
+&+c_r C(q)+T_{\mathrm{Scatter}}+T_{\mathrm{Gather}}.
+\end{split}
+\]
+$\alpha$ — задержка обмена, $\beta$ — стоимость передачи одного элемента. Коэффициенты зависят от оборудования и размера блока.
+\begin{itemize}
+\item Каждый ранг обходит все $C(q)=O(q\log^2q)$ компараторов, включая чужие пары.
+\item На процессе: три массива по $b$ элементов и стек рекурсии.
+\item На ранге 0 дополнительно хранится массив из $N'=pb$ элементов.
+\end{itemize}
+\end{frame}
+
+\section[Реализация]{Программная реализация}
+\begin{frame}{Инструменты и функции MPI}
+\small
+\textbf{C++} реализует рекурсивную сеть и слияние блоков. \textbf{MPI} обеспечивает обмен данными между процессами.
+\begin{center}\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}p{.42\textwidth}p{.52\textwidth}@{}}\toprule
+Функция & Использование в программе\\\midrule
+\texttt{MPI\_Init, MPI\_Finalize} & Начало и завершение MPI\\
+\texttt{MPI\_Comm\_rank}, \texttt{MPI\_Comm\_size} & Ранг и количество процессов\\
+\texttt{MPI\_Bcast} & Рассылка признака \texttt{ok} и размера $n$\\
+\texttt{MPI\_Scatter} & Распределение равных блоков\\
+\texttt{MPI\_Sendrecv} & Двусторонний обмен блоками\\
+\texttt{MPI\_Gather} & Сбор результата на ранге 0\\\bottomrule
+\end{tabular}\end{center}
+\texttt{MPI\_Wtime}, \texttt{MPI\_Barrier} и \texttt{MPI\_Reduce} добавлены в отдельную программу измерений.
+\src{MPI Forum. MPI: A Message-Passing Interface Standard, version 4.1.}
+\end{frame}
+
+\begin{frame}[fragile]{Основные этапы программы}
+\begin{lstlisting}
+MPI_Init(&argc, &argv);
+MPI_Comm_rank(MPI_COMM_WORLD, &rank);
+MPI_Comm_size(MPI_COMM_WORLD, &processCount);
+// Reading and padding on rank 0
+MPI_Bcast(&ok, 1, MPI_INT, 0, MPI_COMM_WORLD);
+MPI_Bcast(&n, 1, MPI_INT, 0, MPI_COMM_WORLD);
+// Allocation and Scatter
+batcherSort(local, 0, blockSize);
+// MPIData and networkSize initialization
+batcherSortMPI(data, 0, networkSize);
+// Gather and output on rank 0
+MPI_Finalize();
+\end{lstlisting}
+Показан порядок ключевых вызовов. Чтение, дополнение, выделение памяти и освобождение массивов выполняются в \texttt{main}.
+\end{frame}
+
+\begin{frame}[fragile]{Локальная сортировка: batcherSort}
+\lstinputlisting{src/batcherSort.cpp}
+\begin{itemize}
+\item Два рекурсивных вызова сортируют половины.
+\item \texttt{oddEvenMerge} объединяет их в отсортированный блок.
+\item Локальная длина \texttt{length} является степенью двойки.
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Чётно-нечётное слияние: oddEvenMerge}
+\lstinputlisting[basicstyle=\ttfamily\fontsize{6.6}{7.8}\selectfont]{src/oddEvenMerge.cpp}
+\small Удвоение шага выделяет чётные и нечётные позиции. Заключительный цикл выполняет оставшиеся соседние сравнения.
+\end{frame}
+
+\begin{frame}[fragile]{Обмен блоками: compareBlocks}
+\begin{lstlisting}
+if (first >= data.processCount ||
+    second >= data.processCount) return;
+if (data.rank != first && data.rank != second) return;
+
+int partner = (data.rank == first) ? second : first;
+MPI_Sendrecv(
+    data.vec, data.blockSize, MPI_INT, partner, 0,
+    data.other, data.blockSize, MPI_INT, partner, 0,
+    MPI_COMM_WORLD, MPI_STATUS_IGNORE
+);
+\end{lstlisting}
+\begin{itemize}
+\item В обмене участвуют только два нужных ранга.
+\item Каждый получает полный отсортированный блок партнёра.
+\item Затем участники выбирают нижнюю или верхнюю половину объединения.
+\end{itemize}
+\small Фрагмент сокращён без изменения порядка операций.
+\end{frame}
+
+\begin{frame}{Выбор нижней и верхней половины}
+\begin{columns}[T]
+\begin{column}{.48\textwidth}
+\textbf{Меньший ранг}
+\begin{enumerate}
+\item Установить указатели на начало обоих блоков.
+\item Выбрать меньший текущий элемент.
+\item Повторить $b$ раз.
+\end{enumerate}
+\end{column}
+\begin{column}{.48\textwidth}
+\textbf{Больший ранг}
+\begin{enumerate}
+\item Установить указатели на конец блоков.
+\item Выбрать больший текущий элемент.
+\item Заполнять результат с конца $b$ раз.
+\end{enumerate}
+\end{column}\end{columns}
+\vspace{5mm}
+\begin{block}{Буферы процесса}
+\texttt{vec} — текущий блок, \texttt{other} — блок партнёра, \texttt{buffer} — результат. После выбора результат копируется обратно в \texttt{vec}.
+\end{block}
+Операция сохраняет совокупность значений обоих участников.
+\end{frame}
+
+\begin{frame}[fragile]{Распределение и сбор данных}
+\begin{lstlisting}
+MPI_Scatter(
+    vec, blockSize, MPI_INT,
+    local, blockSize, MPI_INT,
+    0, MPI_COMM_WORLD
+);
+// Local sort and network exchanges
+MPI_Gather(
+    local, blockSize, MPI_INT,
+    vec, blockSize, MPI_INT,
+    0, MPI_COMM_WORLD
+);
+\end{lstlisting}
+Равный размер блоков позволяет использовать \texttt{Scatter} и \texttt{Gather} без вариантов \texttt{Scatterv}/\texttt{Gatherv}.
+
+Сбор располагает блоки по возрастанию рангов, что соответствует итоговому порядку элементов.
+\end{frame}
+
+\begin{frame}[fragile]{Запуск исходной программы}
+\begin{lstlisting}[language=bash,numbers=none]
+mpic++ -O2 -std=c++11 batcher_original.cpp -o batcher
+mpirun -np 4 ./batcher input.txt
+\end{lstlisting}
+\textbf{Содержимое файла:}
+\begin{lstlisting}[language={},numbers=none]
+9 -3 7 1 8 2 2 -1 6 0 5 4 3 -2 10 1
+\end{lstlisting}
+\textbf{Фактический вывод MPI-запуска:}
+\begin{lstlisting}[language={},numbers=none]
+-3 -2 -1 0 1 1 2 2 3 4 5 6 7 8 9 10
+\end{lstlisting}
+\begin{itemize}
+\item Имя файла передаётся аргументом или читается из стандартного ввода.
+\item При недоступном или пустом файле все процессы завершают работу.
+\item Размер $n$ в начале файла указывать не нужно.
+\end{itemize}
+\end{frame}
+
+\section[Результаты]{Экспериментальные результаты}
+\begin{frame}{Тестовая конфигурация}
+\small
+\begin{center}\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{@{}ll@{}}\toprule
+Процессор & AMD Ryzen 5 7500F\\
+Ядра / логические потоки & 6 / 12\\
+Среда & Ubuntu 24.04.3 LTS, WSL2\\
+Память, доступная Ubuntu & 15 GiB\\
+MPI / компилятор & Open MPI 4.1.6 / GCC 13.3.0\\
+Сборка & \texttt{-O2 -std=c++11}\\
+Число процессов & 1, 2, 3, 4, 6, 8\\
+Размеры массивов & $2^{10},2^{12},\ldots,2^{22}$\\
+Повторы & 1 прогревочный и 7 измеряемых\\
+Дата & 25 ноября 2026 года\\\bottomrule
+\end{tabular}\end{center}
+Запуски выполнены на одной машине, без закрепления рангов за ядрами (\texttt{--bind-to none}). Это не измерения сети кластера.
+\end{frame}
+
+\begin{frame}[fragile]{Методика измерения}
+\begin{lstlisting}
+MPI_Barrier(MPI_COMM_WORLD);
+double t0 = MPI_Wtime();
+// Scatter, batcherSort, batcherSortMPI, Gather
+double dt = MPI_Wtime() - t0;
+MPI_Reduce(&dt, &Tp, 1, MPI_DOUBLE, MPI_MAX,
+           0, MPI_COMM_WORLD);
+\end{lstlisting}
+\begin{itemize}
+\item Функции сортировки извлечены из исходника без изменения.
+\item Время включает распределение, сортировку, обмены и сбор.
+\item Генерация, выделение памяти, файловый ввод, печать и проверка исключены.
+\item На графиках — медиана семи повторов, без удаления выбросов.
+\item Данные: \texttt{mt19937}, seed=20261125, значения от $-10^6$ до $10^6$.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Проверка корректности MPI-реализации}
+\small
+\begin{center}\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{@{}lr@{}}\toprule
+Категория входных данных & Число проверок\\\midrule
+Случайные числа & 1032\\
+Массив по возрастанию & 1032\\
+Массив по убыванию & 1032\\
+Одинаковые элементы & 1032\\
+Повторы и отрицательные значения & 1032\\
+\texttt{INT\_MIN}, \texttt{INT\_MAX}, нули & 1032\\\midrule
+\textbf{Всего совпадений с \texttt{std::sort}} & \textbf{6192}\\\bottomrule
+\end{tabular}\end{center}
+Длины $n=1,\ldots,129$, процессы $p=1,\ldots,8$. Проверены $n<p$, неполные блоки и число процессов, не равное степени двойки.
+
+Каждый из 294 измеряемых запусков также прошёл полное сравнение результата с \texttt{std::sort}.
+\end{frame}
+
+\begin{frame}{Измеренное время выполнения}
+\small Все значения в миллисекундах, медиана семи повторов.
+\begin{center}\scriptsize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.5}
+\input{data/timing_table.tex}
+\end{center}
+\begin{block}{Наибольший массив: $n=2^{22}$}
+$T_1=\SingleTime\ms$, $T_{\BestP}=\BestTime\ms$, ускорение $S(\BestP)=\BestSpeed$.
+\end{block}
+Для $p=3$ и $p=6$ дополненный массив содержит на 50\% больше элементов, чем исходный.
+\end{frame}
+
+\begin{frame}{Зависимость времени от размера массива}
+\begin{center}\begin{tikzpicture}\begin{loglogaxis}[courseplot,
+log basis x=2,xlabel={Размер массива $n$},ylabel={Время, мс},
+xtick={1024,16384,262144,4194304},xticklabels={$2^{10}$,$2^{14}$,$2^{18}$,$2^{22}$},
+legend pos=north west,legend columns=2]
+\addplot[red!75!black,mark=*] table[x=n,y=ms]{data/curve_p1.dat};\addlegendentry{$p=1$}
+\addplot[blue,mark=square*] table[x=n,y=ms]{data/curve_p2.dat};\addlegendentry{$p=2$}
+\addplot[violet,mark=triangle*] table[x=n,y=ms]{data/curve_p3.dat};\addlegendentry{$p=3$}
+\addplot[teal!80!black,mark=diamond*] table[x=n,y=ms]{data/curve_p4.dat};\addlegendentry{$p=4$}
+\addplot[orange!80!black,mark=pentagon*] table[x=n,y=ms]{data/curve_p6.dat};\addlegendentry{$p=6$}
+\addplot[black,mark=otimes*] table[x=n,y=ms]{data/curve_p8.dat};\addlegendentry{$p=8$}
+\end{loglogaxis}\end{tikzpicture}\end{center}
+\scriptsize Обе оси логарифмические. При малых $n$ обмены могут перекрывать выигрыш от разделения работы.
+\end{frame}
+
+\begin{frame}{Время при разном числе процессов}
+\begin{center}\begin{tikzpicture}\begin{semilogyaxis}[courseplot,height=5cm,
+xlabel={Число процессов $p$},ylabel={Время, мс},xtick={1,2,3,4,6,8},ytick={1,10,100,1000},
+legend style={at={(.5,1.04)},anchor=south,legend columns=2}]
+\addplot[blue,mark=*] table[x=p,y=ms]{data/scaling_n65536.dat};\addlegendentry{$n=2^{16}$}
+\addplot[teal!80!black,mark=square*] table[x=p,y=ms]{data/scaling_n262144.dat};\addlegendentry{$n=2^{18}$}
+\addplot[orange!80!black,mark=triangle*] table[x=p,y=ms]{data/scaling_n1048576.dat};\addlegendentry{$n=2^{20}$}
+\addplot[red!75!black,mark=diamond*] table[x=p,y=ms]{data/scaling_n4194304.dat};\addlegendentry{$n=2^{22}$}
+\end{semilogyaxis}\end{tikzpicture}\end{center}
+\scriptsize Точки $p=3$ и $6$ включают затраты на дополнительное заполнение блоков.
+\end{frame}
+
+\begin{frame}{Ускорение параллельной программы}
+\vspace{-2mm}\[S(p)=\frac{T_1}{T_p}.\]
+\vspace{-5mm}
+\begin{center}\begin{tikzpicture}\begin{axis}[courseplot,height=4.9cm,
+xlabel={Число процессов $p$},ylabel={Ускорение $S(p)$},xtick={1,2,3,4,6,8},legend pos=north west]
+\addplot[blue,mark=*] table[x=p,y=speed]{data/scaling_n65536.dat};\addlegendentry{$n=2^{16}$}
+\addplot[teal!80!black,mark=square*] table[x=p,y=speed]{data/scaling_n1048576.dat};\addlegendentry{$n=2^{20}$}
+\addplot[red!75!black,mark=diamond*] table[x=p,y=speed]{data/scaling_n4194304.dat};\addlegendentry{$n=2^{22}$}
+\addplot[gray,dashed,domain=1:8]{x};\addlegendentry{Ориентир $S=p$}
+\end{axis}\end{tikzpicture}\end{center}
+\scriptsize Для $n=2^{22}$: $S(4)=\FourSpeed$, $S(8)=\EightSpeed$. Превышение $S=p$ обсуждается далее.
+\end{frame}
+
+\begin{frame}{Эффективность по формуле $E=S/p$}
+\begin{center}\begin{tikzpicture}\begin{axis}[courseplot,height=5cm,
+xlabel={Число процессов $p$},ylabel={$100\,E(p)$, \%},xtick={1,2,3,4,6,8},
+legend style={at={(.5,1.04)},anchor=south,legend columns=2}]
+\addplot[blue,mark=*] table[x=p,y=efficiency]{data/scaling_n1024.dat};\addlegendentry{$n=2^{10}$}
+\addplot[teal!80!black,mark=square*] table[x=p,y=efficiency]{data/scaling_n65536.dat};\addlegendentry{$n=2^{16}$}
+\addplot[red!75!black,mark=diamond*] table[x=p,y=efficiency]{data/scaling_n4194304.dat};\addlegendentry{$n=2^{22}$}
+\addplot[gray,dashed,domain=1:8]{100};\addlegendentry{Ориентир 100\%}
+\end{axis}\end{tikzpicture}\end{center}
+\scriptsize Значения выше 100\% здесь не означают загрузку процессоров выше 100\%: базовый и блочный варианты выполняют разную работу.
+\end{frame}
+
+\begin{frame}{Затраты отдельных этапов при $n=2^{22}$}
+\begin{center}\begin{tikzpicture}\begin{semilogyaxis}[courseplot,height=5cm,
+xlabel={Число процессов $p$},ylabel={Время этапа, мс},xtick={1,2,3,4,6,8},ytick={.001,.1,10,1000},
+legend style={at={(.5,1.04)},anchor=south,legend columns=2}]
+\addplot[blue,mark=*] table[x=p,y=scatter]{data/phase.dat};\addlegendentry{Распределение}
+\addplot[red!75!black,mark=square*] table[x=p,y=local]{data/phase.dat};\addlegendentry{Локальная сортировка}
+\addplot[teal!80!black,mark=triangle*] table[x=p,y=network]{data/phase.dat};\addlegendentry{Сеть обменов}
+\addplot[violet,mark=diamond*] table[x=p,y=gather]{data/phase.dat};\addlegendentry{Сбор}
+\end{semilogyaxis}\end{tikzpicture}\end{center}
+\scriptsize Для каждого этапа отдельно взяты максимум по рангам и медиана повторов. Эти значения не обязаны суммироваться в медиану полного времени.
+\end{frame}
+
+\begin{frame}{Интерпретация результатов и ограничения}
+\small
+\begin{itemize}
+\item Наибольший измеренный выигрыш: \BestSpeed{} раза при $p=\BestP$ и $n=2^{22}$.
+\item Ускорение выше $p$ возможно, поскольку при $p>1$ часть скалярных компараторов заменяется линейным слиянием блоков. Меняется объём работы.
+\item Уменьшение блоков может улучшать использование кэша. Вклад этого эффекта отдельно не профилировался.
+\item Контрольный запуск в обратном порядке ($p=8$, затем $p=1$) также дал $S>8$.
+\item При $p=3,6$ округление увеличивает физический массив на 50\%. Рост числа процессов поэтому не даёт монотонного улучшения.
+\item Результаты относятся к одной машине с WSL2 и выбранной методике. Сетевой кластер и привязка к ядрам не исследовались.
+\end{itemize}
+\end{frame}
+
+\section[Заключение]{Заключение}
+\begin{frame}{Выводы}
+\begin{itemize}
+\item Реализована сортировка по возрастанию на основе чётно-нечётного слияния Бэтчера.
+\item Фиксированная сеть позволяет выполнять независимые сравнения параллельно; в MPI компаратор работает с блоками.
+\item Корректность подтверждена 6192 тестами и проверкой каждого измеряемого запуска.
+\item На $2^{22}$ элементах время уменьшилось с \SingleTime{} до \BestTime{} мс при переходе от одного к \BestP{} процессам.
+\item Практическое поведение зависит от дополнения массива, локальной работы, памяти и коммуникаций.
+\end{itemize}
+Следующее улучшение реализации: заранее построить список партнёров каждого ранга и убрать обход чужих компараторов.
+\end{frame}
+
+\begin{frame}{Источники и воспроизводимость}
+\footnotesize
+\begin{enumerate}
+\item Предоставленный исходный код C++ с MPI. Исходная версия включена в комплект файлов.
+\item R. Sedgewick. \textit{Data Movement in Odd-Even Merging}. SIAM Journal on Computing, 7(3), 1978.\\
+\href{https://sedgewick.io/wp-content/themes/sedgewick/papers/1978Batcher.pdf}{Текст статьи}
+\item C. Rüb. \textit{On the Average Running Time of Odd-Even Merge Sort}. MPI-I-95-1-010, 1995.\\
+\href{https://pure.mpg.de/pubman/item/item_1833350_5/component/file_2060439/MPI-I-95-1-010.pdf}{Технический отчёт}
+\item MPI Forum. \textit{MPI: A Message-Passing Interface Standard}, 4.1.\\
+\href{https://www.mpi-forum.org/docs/mpi-4.1/mpi41-report.pdf}{Стандарт MPI}
+\end{enumerate}
+\textbf{В комплекте:} исходник \LaTeX{}, программы тестирования и замеров, сырые CSV, таблицы для графиков и сведения о среде.
+
+Примеры других работ использованы для структуры и оформления. Их измерения производительности не использовались.
+\end{frame}
+\end{document}

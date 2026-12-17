@@ -36,8 +36,6 @@ struct Statistics {
 };
 
 Input load(const std::filesystem::path& directory);
-State implicit_step(const Mechanism& mechanism, const State& old,
-                    double dt, double energy0,
-                    const Settings& settings, bool explicit_reverse);
+State implicit_step(const Mechanism& mechanism, const State& old, double dt, double energy0, const Settings& settings, bool explicit_reverse);
 
 Statistics integrate(const Input& input);

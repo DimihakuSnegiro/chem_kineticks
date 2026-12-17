@@ -1,0 +1,28 @@
+
+CHEMAR trajectories:   0%|          | 0/5 [00:00<?, ?traj/s]
+CHEMAR trajectories:  20%|##        | 1/5 [00:03<00:14,  3.68s/traj]
+CHEMAR trajectories:  60%|######    | 3/5 [00:03<00:02,  1.02s/traj, new=2, ok=2]
+CHEMAR trajectories:  80%|########  | 4/5 [00:04<00:00,  1.39traj/s, new=3, ok=3]
+CHEMAR trajectories: 100%|##########| 5/5 [00:04<00:00,  1.19traj/s, new=5, ok=5]
+
+CHEMAR trajectories:   0%|          | 0/5 [00:00<?, ?traj/s]
+CHEMAR trajectories:  20%|##        | 1/5 [00:07<00:28,  7.04s/traj]
+CHEMAR trajectories:  40%|####      | 2/5 [00:07<00:08,  2.99s/traj, new=1, ok=1]
+CHEMAR trajectories:  60%|######    | 3/5 [00:07<00:03,  1.79s/traj, new=2, ok=2]
+CHEMAR trajectories: 100%|##########| 5/5 [00:07<00:00,  1.57s/traj, new=5, ok=5]
+
+CHEMAR trajectories:   0%|          | 0/5 [00:00<?, ?traj/s]
+CHEMAR trajectories:  20%|##        | 1/5 [00:15<01:02, 15.60s/traj]
+CHEMAR trajectories:  40%|####      | 2/5 [00:16<00:20,  6.72s/traj, new=1, ok=1]
+CHEMAR trajectories:  60%|######    | 3/5 [00:16<00:07,  3.92s/traj, new=2, ok=2]
+CHEMAR trajectories:  80%|########  | 4/5 [00:17<00:02,  2.52s/traj, new=3, ok=3]
+CHEMAR trajectories: 100%|##########| 5/5 [00:17<00:00,  1.68s/traj, new=4, ok=4]
+CHEMAR trajectories: 100%|##########| 5/5 [00:17<00:00,  3.48s/traj, new=5, ok=5]
+
+CHEMAR trajectories:   0%|          | 0/5 [00:00<?, ?traj/s]
+CHEMAR trajectories:  20%|##        | 1/5 [00:45<03:02, 45.71s/traj]
+CHEMAR trajectories:  40%|####      | 2/5 [00:48<01:01, 20.63s/traj, new=1, ok=1]
+CHEMAR trajectories:  60%|######    | 3/5 [00:51<00:24, 12.32s/traj, new=2, ok=2]
+CHEMAR trajectories:  80%|########  | 4/5 [00:51<00:07,  7.63s/traj, new=3, ok=3]
+CHEMAR trajectories: 100%|##########| 5/5 [00:51<00:00,  4.93s/traj, new=4, ok=4]
+CHEMAR trajectories: 100%|##########| 5/5 [00:51<00:00, 10.39s/traj, new=5, ok=5]

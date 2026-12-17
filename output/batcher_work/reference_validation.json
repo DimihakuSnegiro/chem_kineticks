@@ -1,0 +1,149 @@
+{
+  "schemaVersion": "presentation-finalization.v1",
+  "finalSha256": "c39844b7a655d25bf0c3ca264a0954ada3d2afe033e9641bf1b13286dcc4f6d2",
+  "byteCount": 64337,
+  "packageIntegrity": {
+    "chart_count": 0,
+    "claim_boundary": "Structural package checks only; no slide text, notes, formulas, chart values, or native PowerPoint execution were inspected.",
+    "finding_count": 0,
+    "findings": [],
+    "notes_parts_skipped": 13,
+    "relationship_part_count": 36,
+    "slide_count": 13,
+    "status": "pass",
+    "exitCode": 0,
+    "findingCount": 0,
+    "warnings": []
+  },
+  "presentationLayout": {
+    "finding_count": 0,
+    "findings": [],
+    "font_policy": {
+      "checked_text_script_count": 258,
+      "native_font_rendering_verified": false,
+      "observed_font_families": [
+        "Calibri",
+        "Consolas",
+        "Trebuchet MS"
+      ],
+      "observed_font_use_counts": {
+        "Calibri": 56,
+        "Consolas": 186,
+        "Trebuchet MS": 16
+      },
+      "passed": true,
+      "performed": true
+    },
+    "slide_count": 13,
+    "slide_size_in": [
+      11.6944,
+      8.2639
+    ],
+    "warning_count": 0,
+    "warnings": [],
+    "exitCode": 0,
+    "findingCount": 0,
+    "fontPolicy": {
+      "checked_text_script_count": 258,
+      "native_font_rendering_verified": false,
+      "observed_font_families": [
+        "Calibri",
+        "Consolas",
+        "Trebuchet MS"
+      ],
+      "observed_font_use_counts": {
+        "Calibri": 56,
+        "Consolas": 186,
+        "Trebuchet MS": 16
+      },
+      "passed": true,
+      "performed": true
+    }
+  },
+  "fontSelection": {
+    "basis": "design",
+    "approvedFamilies": [
+      "Trebuchet MS",
+      "Calibri",
+      "Consolas"
+    ],
+    "scriptFonts": {},
+    "referenceSha256": null,
+    "referenceFontsVerifiedInEncodedText": false,
+    "checked_text_script_count": 258,
+    "native_font_rendering_verified": false,
+    "observed_font_families": [
+      "Calibri",
+      "Consolas",
+      "Trebuchet MS"
+    ],
+    "observed_font_use_counts": {
+      "Calibri": 56,
+      "Consolas": 186,
+      "Trebuchet MS": 16
+    },
+    "passed": true,
+    "performed": true
+  },
+  "firstPartyImport": {
+    "performed": true,
+    "passed": true,
+    "slideCount": 13,
+    "sha256": "c39844b7a655d25bf0c3ca264a0954ada3d2afe033e9641bf1b13286dcc4f6d2",
+    "runtimeNodeModules": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\node\\node_modules",
+    "nodeExecutable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe"
+  },
+  "nativeTableArithmetic": {
+    "performed": true,
+    "checked_column_count": 0,
+    "checks": [],
+    "claim_boundary": "Displayed-value arithmetic with rounding tolerance; not source-data verification.",
+    "eligible_table_count": 0,
+    "finding_count": 0,
+    "findings": [],
+    "native_table_count": 0,
+    "passed": true,
+    "schema_version": "presentation-native-table-arithmetic.v1",
+    "skipped_tables": [],
+    "slide_count": 13,
+    "warning_count": 0,
+    "warnings": []
+  },
+  "nativeChartTitles": {
+    "performed": true,
+    "checks": [],
+    "finding_count": 0,
+    "findings": [],
+    "native_chart_count": 0,
+    "native_powerpoint_verified": false,
+    "passed": true,
+    "presentation_sha256": "c39844b7a655d25bf0c3ca264a0954ada3d2afe033e9641bf1b13286dcc4f6d2",
+    "schema_version": "presentation-native-chart-titles.v1",
+    "slide_count": 13,
+    "source_text_emitted": false,
+    "unresolved_linked_title_count": 0
+  },
+  "sourceDerivedPolicyFlags": [
+    "--expected-slide-size-emu",
+    "10693400,7556500",
+    "--validate-heading-fit",
+    "--cover-role",
+    "none",
+    "--expected-slide-count",
+    "13",
+    "--approved-font-family",
+    "Trebuchet MS",
+    "--approved-font-family",
+    "Calibri",
+    "--approved-font-family",
+    "Consolas"
+  ],
+  "nativeChartValidation": {
+    "detectedOwnerSlides": [],
+    "detectedChartCount": 0,
+    "targetApplication": "portable",
+    "sourceChartOwnersExplicitlyDeclared": true,
+    "validatorRan": false,
+    "passed": true
+  }
+}

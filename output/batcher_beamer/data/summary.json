@@ -1,0 +1,11 @@
+{
+  "cases": 6192,
+  "timed_runs": 294,
+  "n_max": 4194304,
+  "best_p": 8,
+  "T1_ms": 3201.915,
+  "Tbest_ms": 227.036,
+  "best_speed": 14.103,
+  "p8_speed": 14.103,
+  "p4_speed": 6.144
+}

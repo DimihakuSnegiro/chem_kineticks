@@ -57,9 +57,7 @@ static std::vector<double> linear_solve(std::vector<std::vector<double>> a, std:
     return x;
 }
 
-static std::vector<double> residual(const State& v, const State& old, double dt,
-                                    const Settings& settings, const std::vector<double>& f0,
-                                    const std::vector<double>& f) {
+static std::vector<double> residual(const State& v, const State& old, double dt, const Settings& settings, const std::vector<double>& f0, const std::vector<double>& f) {
     std::vector<double> r(old.c.size());
 
     for (size_t i = 0; i < old.c.size(); ++i) {
@@ -70,8 +68,7 @@ static std::vector<double> residual(const State& v, const State& old, double dt,
     return r;
 }
 
-static double residual_norm(const std::vector<double>& r, const State& v,
-                            const State& old, const Settings& settings) {
+static double residual_norm(const std::vector<double>& r, const State& v, const State& old, const Settings& settings) {
     double value = 0;
 
     for (size_t i = 0; i < old.c.size(); ++i) {
@@ -82,8 +79,7 @@ static double residual_norm(const std::vector<double>& r, const State& v,
     return value;
 }
 
-State implicit_step(const Mechanism& m, const State& old, double dt, double e0,
-                    const Settings& settings, bool reverse) {
+State implicit_step(const Mechanism& m, const State& old, double dt, double e0, const Settings& settings, bool reverse) {
     State s = old;
     const auto f0 = rates(m, old, reverse).source;
     const size_t n = old.c.size();
@@ -189,8 +185,7 @@ struct CsvDiagnostics {
     Rates reaction_rates;
 };
 
-static CsvDiagnostics csv_diagnostics(const Mechanism& m, const State& s,
-                                      bool explicit_reverse) {
+static CsvDiagnostics csv_diagnostics(const Mechanism& m, const State& s, bool explicit_reverse) {
     const double total_concentration = std::accumulate(s.c.begin(), s.c.end(), 0.0);
     const double total_mass = mass(m, s);
 
@@ -232,8 +227,7 @@ static CsvDiagnostics csv_diagnostics(const Mechanism& m, const State& s,
     return result;
 }
 
-static void csv_row(std::ofstream& out, const Mechanism& m, const State& s,
-                    bool explicit_reverse) {
+static void csv_row(std::ofstream& out, const Mechanism& m, const State& s, bool explicit_reverse) {
     const double p = pressure(s);
 
     if (!std::isfinite(s.time + s.temperature + s.density + p)) {

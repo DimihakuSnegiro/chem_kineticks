@@ -1,0 +1,79 @@
+Internal ctest changing into directory: C:/chem_kineticks/build-cpp17
+Test project C:/chem_kineticks/build-cpp17
+    Start 1: chemistry_checks
+1/3 Test #1: chemistry_checks .................***Failed    0.02 sec
+PASS load supplied mechanism
+METRIC thermo_derivative_error 1.31509347624885e-10
+PASS thermodynamic identities and numerical derivatives
+METRIC temperature_roundtrip_K 3.06954461848363e-12
+PASS temperature inversion away from interval joins
+JOIN_DATA species=H2 T_K=600 enthalpy_jump_J_mol=-0.00242479999542411
+JOIN_DATA species=OH T_K=1000 enthalpy_jump_J_mol=-0.00344799998856615
+JOIN_DATA species=H2O T_K=900 enthalpy_jump_J_mol=0.00190539995674044
+JOIN_DATA species=O2 T_K=700 enthalpy_jump_J_mol=-0.0380385714252043
+JOIN_DATA species=O T_K=700 enthalpy_jump_J_mol=-0.00326248566852883
+JOIN_DATA species=N2 T_K=1000 enthalpy_jump_J_mol=-0.00341800000023795
+JOIN target_K=600 guess_K=500 found_K=600
+JOIN target_K=600 guess_K=1500 found_K=600.000040422277
+JOIN target_K=600 guess_K=6000 found_K=600.000040422277
+JOIN target_K=700 guess_K=500 found_K=700
+JOIN target_K=700 guess_K=1500 found_K=700.000337476426
+JOIN target_K=700 guess_K=6000 found_K=700.000337476426
+JOIN target_K=900 guess_K=500 found_K=900
+JOIN target_K=900 guess_K=1500 found_K=900
+JOIN target_K=900 guess_K=6000 found_K=900
+JOIN target_K=1000 guess_K=500 found_K=1000
+JOIN target_K=1000 guess_K=1500 found_K=1000.00004472568
+JOIN target_K=1000 guess_K=6000 found_K=1000.00004472568
+METRIC join_roundtrip_K 0.00033747642646631
+METRIC join_inversion_errors 0
+FAIL unique temperature inversion at thermodynamic interval joins: interval joins give nonunique roots or prevent convergence
+METRIC reference_forward_relative 3.33066907387547e-15
+METRIC reference_equilibrium_relative 0.00171676451034886
+METRIC reference_reverse_relative 0.00171382228107975
+PASS 18 reference forward rates and thermodynamic equilibrium constants
+PASS source terms and Jacobian preserve atoms and mass
+METRIC jacobian_max_column_relative 8.83260788499023e-09
+PASS energy constrained Jacobian versus finite differences
+PASS third body efficiencies, irreversible and zero rates
+METRIC convergence_ratio_theta_0.5 4.00108055689467
+METRIC convergence_ratio_theta_0.6 1.94699360636597
+METRIC convergence_ratio_theta_1 1.97860326487482
+PASS analytic first order reaction and time convergence
+PASS stationary equilibrium
+SUMMARY assertions=492 failed_suites=1
+
+    Start 2: dataset_infrastructure
+2/3 Test #2: dataset_infrastructure ...........   Passed   21.12 sec
+    Start 3: reference_r1
+3/3 Test #3: reference_r1 .....................***Failed    2.73 sec
+Reference report: C:\chem_kineticks\build-cpp17\reference_runs\r1_fi3lcaks\report.json
+FAIL pressure_Pa: max abs=189244.44, error/tolerance=1067.32037, t=1.4e-05
+FAIL temperature_K: max abs=1974.5189, error/tolerance=1358.77598, t=1.4e-05
+PASS density_kg_m3: max abs=5.04318809e-14, error/tolerance=2.80161552e-08, t=0
+FAIL specific_enthalpy_J_kg: max abs=1078190.63, error/tolerance=480.198917, t=1.4e-05
+FAIL specific_internal_energy_J_kg: max abs=26833.7391, error/tolerance=21.198868, t=1e-06
+FAIL specific_entropy_J_kg_K: max abs=1825.68404, error/tolerance=109.537537, t=1.3e-05
+FAIL mean_molar_mass_kg_mol: max abs=0.00178592675, error/tolerance=146.684415, t=1.4e-05
+FAIL c_H2_mol_m3: max abs=7.45879869, error/tolerance=763.073752, t=1.3e-05
+FAIL c_OH_mol_m3: max abs=1.55167657, error/tolerance=110859.942, t=1.3e-05
+FAIL c_H2O_mol_m3: max abs=5.60683142, error/tolerance=34295.3325, t=1.3e-05
+FAIL c_O2_mol_m3: max abs=3.92631489, error/tolerance=827.039181, t=1.4e-05
+FAIL c_H2O2_mol_m3: max abs=0.000177445144, error/tolerance=1445.44149, t=1.3e-05
+FAIL c_HO2_mol_m3: max abs=0.00249236021, error/tolerance=1616.95296, t=9e-06
+FAIL c_H_mol_m3: max abs=2.36720927, error/tolerance=24875.4422, t=1.3e-05
+FAIL c_O_mol_m3: max abs=0.911557064, error/tolerance=64866.2099, t=1.3e-05
+
+
+33% tests passed, 2 tests failed out of 3
+
+Label Time Summary:
+infrastructure    =  21.12 sec*proc (1 test)
+reference         =   2.73 sec*proc (1 test)
+
+Total Test time (real) =  23.89 sec
+
+The following tests FAILED:
+	  1 - chemistry_checks (Failed)
+	  3 - reference_r1 (Failed)
+Errors while running CTest

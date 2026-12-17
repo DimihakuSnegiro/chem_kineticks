@@ -32,3 +32,24 @@ else()
 endif()
 add_executable(chemar src/main.cpp)
 target_link_libraries(chemar PRIVATE chemistry)
+
+include(CTest)
+option(CHEMAR_ENABLE_HISTORICAL_COMPARISON "Enable archived Fortran/r1 comparison, excluded from dataset acceptance" OFF)
+if(BUILD_TESTING)
+  add_executable(chemistry_checks tests/chemistry_checks.cpp)
+  target_link_libraries(chemistry_checks PRIVATE chemistry)
+  add_test(NAME chemistry_checks COMMAND chemistry_checks ${CMAKE_CURRENT_SOURCE_DIR}/data)
+  find_package(Python3 COMPONENTS Interpreter)
+  if(Python3_Interpreter_FOUND)
+    add_test(NAME dataset_infrastructure COMMAND ${Python3_EXECUTABLE} -m unittest discover
+      -s tests -p "test_*.py" -v)
+    set_tests_properties(dataset_infrastructure PROPERTIES WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}
+      LABELS "infrastructure")
+    if(CHEMAR_ENABLE_HISTORICAL_COMPARISON)
+      add_test(NAME reference_r1 COMMAND ${Python3_EXECUTABLE}
+        ${CMAKE_CURRENT_SOURCE_DIR}/tests/compare_reference.py --executable $<TARGET_FILE:chemar>
+        --output-root ${CMAKE_CURRENT_BINARY_DIR}/reference_runs)
+      set_tests_properties(reference_r1 PROPERTIES LABELS "historical_only" TIMEOUT 150)
+    endif()
+  endif()
+endif()

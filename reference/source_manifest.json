@@ -1,0 +1,35 @@
+{
+  "byte_identical_to_provided_files": true,
+  "files": [
+    {
+      "provided_name": "buferk(1).h2",
+      "project_path": "reference\\original\\buferk.h2",
+      "sha256": "e0f2d0fc554aa62196049d5fe9c27345723e821e3f836735c2dd6f08d1c4c3d9",
+      "bytes": 2552
+    },
+    {
+      "provided_name": "bufermm(1).h2",
+      "project_path": "reference\\original\\bufermm.h2",
+      "sha256": "69878d8aa0b6ed988f5984e3844e0e03db5ea73d1f9d2a89dfa23b5d1e54d9b0",
+      "bytes": 2652
+    },
+    {
+      "provided_name": "main(1).init",
+      "project_path": "reference\\original\\main.init",
+      "sha256": "f001f71880815496194384e81860f3b74b076071d4c46c2c1f2f647d46d1a09d",
+      "bytes": 400
+    },
+    {
+      "provided_name": "r1(1).txt",
+      "project_path": "reference\\original\\r1.txt",
+      "sha256": "9b23efe28e5561b1958dbfe77ff16b7621a24bea82cb47fbba48a8d15e559b55",
+      "bytes": 29114
+    },
+    {
+      "provided_name": "chemain(1).F",
+      "project_path": "reference\\original\\chemain.F",
+      "sha256": "df144f8ae313c2be72bba3de5c9b4166cf10c680ce83905c50b79ecace59ab29",
+      "bytes": 52675
+    }
+  ]
+}

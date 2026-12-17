@@ -83,15 +83,12 @@ Thermo thermo(const Species& species, double T);
 void prepare(Mechanism& mechanism);
 double arrhenius(const Arrhenius& parameters, double T);
 
-RateConstants rate_constants(const Mechanism& mechanism, size_t reaction,
-                             double T, bool explicit_reverse);
+RateConstants rate_constants(const Mechanism& mechanism, size_t reaction, double T, bool explicit_reverse);
 
-Rates rates(const Mechanism& mechanism, const State& state,
-            bool explicit_reverse, bool jacobian = false);
+Rates rates(const Mechanism& mechanism, const State& state, bool explicit_reverse, bool jacobian = false);
 
 double energy(const Mechanism& mechanism, const State& state);
 double mass(const Mechanism& mechanism, const State& state);
 double pressure(const State& state);
 
-double temperature(const Mechanism& mechanism, const std::vector<double>& c,
-                   double target_energy, double guess);
+double temperature(const Mechanism& mechanism, const std::vector<double>& c, double target_energy, double guess);

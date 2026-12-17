@@ -1,0 +1,16 @@
+\frametitle{Методика измерения}
+\begin{lstlisting}
+MPI_Barrier(MPI_COMM_WORLD);
+double t0 = MPI_Wtime();
+// Scatter, batcherSort, batcherSortMPI, Gather
+double dt = MPI_Wtime() - t0;
+MPI_Reduce(&dt, &Tp, 1, MPI_DOUBLE, MPI_MAX,
+           0, MPI_COMM_WORLD);
+\end{lstlisting}
+\begin{itemize}
+\item Функции сортировки извлечены из исходника без изменения.
+\item Время включает распределение, сортировку, обмены и сбор.
+\item Генерация, выделение памяти, файловый ввод, печать и проверка исключены.
+\item На графиках — медиана семи повторов, без удаления выбросов.
+\item Данные: \texttt{mt19937}, seed=20261125, значения от $-10^6$ до $10^6$.
+\end{itemize}

@@ -37,8 +37,7 @@ static int find_species(const std::map<std::string, int>& index, const std::stri
     return it->second;
 }
 
-static std::vector<Term> terms(const YAML::Node& n,
-                               const std::map<std::string, int>& index) {
+static std::vector<Term> terms(const YAML::Node& n, const std::map<std::string, int>& index) {
     std::vector<Term> result;
     std::set<int> seen;
 
@@ -88,9 +87,7 @@ Input load(const std::filesystem::path& directory) {
         Species s;
         s.name = node["name"].as<std::string>();
 
-        if (s.name.empty()
-            || s.name.find_first_of(",\r\n\"") != std::string::npos
-            || index.count(s.name)) {
+        if (s.name.empty()|| s.name.find_first_of(",\r\n\"") != std::string::npos || index.count(s.name)) {
             throw std::runtime_error("Некорректное или повторяющееся имя вещества");
         }
 

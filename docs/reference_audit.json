@@ -1,0 +1,579 @@
+{
+  "matches": false,
+  "differences": [
+    {
+      "field": "species_order",
+      "expected": [
+        "H2",
+        "OH",
+        "H2O",
+        "O2",
+        "H2O2",
+        "HO2",
+        "H",
+        "O"
+      ],
+      "actual": [
+        "H2",
+        "OH",
+        "H2O",
+        "O2",
+        "H2O2",
+        "HO2",
+        "H",
+        "O",
+        "N2"
+      ]
+    },
+    {
+      "field": "reaction_count",
+      "expected": 19,
+      "actual": 18
+    },
+    {
+      "field": "reaction.1.forward",
+      "expected": {
+        "A": 246000000.0,
+        "n": 0.0,
+        "activation_temperature_K": 7784.8648128548075
+      },
+      "actual": {
+        "A": 120000000000.0,
+        "n": -0.91,
+        "activation_temperature_K": 8311.0
+      }
+    },
+    {
+      "field": "reaction.2.forward",
+      "expected": {
+        "A": 15.0,
+        "n": 2.0,
+        "activation_temperature_K": 3797.8266621764656
+      },
+      "actual": {
+        "A": 15.0,
+        "n": 2.0,
+        "activation_temperature_K": 3801.0
+      }
+    },
+    {
+      "field": "reaction.3.forward",
+      "expected": {
+        "A": 6.3,
+        "n": 2.0,
+        "activation_temperature_K": 1490.043779466949
+      },
+      "actual": {
+        "A": 100.0,
+        "n": 1.6,
+        "activation_temperature_K": 1660.0
+      }
+    },
+    {
+      "field": "reaction.4.reactants",
+      "expected": {
+        "O": 1,
+        "H2O": 1
+      },
+      "actual": {
+        "OH": 2
+      }
+    },
+    {
+      "field": "reaction.4.products",
+      "expected": {
+        "OH": 2
+      },
+      "actual": {
+        "H2O": 1,
+        "O": 1
+      }
+    },
+    {
+      "field": "reaction.4.forward",
+      "expected": {
+        "A": 3980.0,
+        "n": 1.32,
+        "activation_temperature_K": 8429.493409025306
+      },
+      "actual": {
+        "A": 1500.0,
+        "n": 1.14,
+        "activation_temperature_K": 0.0
+      }
+    },
+    {
+      "field": "reaction.5.forward",
+      "expected": {
+        "A": 2900000000000.0,
+        "n": -1.0,
+        "activation_temperature_K": 52501.286923891086
+      },
+      "actual": {
+        "A": 220000000.0,
+        "n": 0.0,
+        "activation_temperature_K": 48349.0
+      }
+    },
+    {
+      "field": "reaction.6.reactants",
+      "expected": {
+        "O": 2
+      },
+      "actual": {
+        "H": 1,
+        "OH": 1
+      }
+    },
+    {
+      "field": "reaction.6.products",
+      "expected": {
+        "O2": 1
+      },
+      "actual": {
+        "H2O": 1
+      }
+    },
+    {
+      "field": "reaction.6.forward",
+      "expected": {
+        "A": 6170.0,
+        "n": -0.5,
+        "activation_temperature_K": 0.0
+      },
+      "actual": {
+        "A": 140000000000.0,
+        "n": -2.0,
+        "activation_temperature_K": 0.0
+      }
+    },
+    {
+      "field": "reaction.7.reactants",
+      "expected": {
+        "O": 1,
+        "H": 1
+      },
+      "actual": {
+        "O2": 1
+      }
+    },
+    {
+      "field": "reaction.7.products",
+      "expected": {
+        "OH": 1
+      },
+      "actual": {
+        "O": 2
+      }
+    },
+    {
+      "field": "reaction.7.forward",
+      "expected": {
+        "A": 42000.0,
+        "n": 0.0,
+        "activation_temperature_K": -1398.9608390262679
+      },
+      "actual": {
+        "A": 120000000.0,
+        "n": 0.0,
+        "activation_temperature_K": 54243.0
+      }
+    },
+    {
+      "field": "reaction.8.reactants",
+      "expected": {
+        "H": 1,
+        "OH": 1
+      },
+      "actual": {
+        "H": 1,
+        "O2": 1
+      }
+    },
+    {
+      "field": "reaction.8.products",
+      "expected": {
+        "H2O": 1
+      },
+      "actual": {
+        "HO2": 1
+      }
+    },
+    {
+      "field": "reaction.8.forward",
+      "expected": {
+        "A": 22500000000.0,
+        "n": -2.0,
+        "activation_temperature_K": 0.0
+      },
+      "actual": {
+        "A": 700000.0,
+        "n": -0.8,
+        "activation_temperature_K": 0.0
+      }
+    },
+    {
+      "field": "reaction.9.reactants",
+      "expected": {
+        "H": 1,
+        "O2": 1
+      },
+      "actual": {
+        "H": 1,
+        "HO2": 1
+      }
+    },
+    {
+      "field": "reaction.9.products",
+      "expected": {
+        "HO2": 1
+      },
+      "actual": {
+        "OH": 2
+      }
+    },
+    {
+      "field": "reaction.9.forward",
+      "expected": {
+        "A": 6410000.0,
+        "n": -1.0,
+        "activation_temperature_K": 0.0
+      },
+      "actual": {
+        "A": 150000000.0,
+        "n": 0.0,
+        "activation_temperature_K": 505.0
+      }
+    },
+    {
+      "field": "reaction.9.third_body",
+      "expected": {
+        "default_efficiency": 1.0,
+        "efficiencies": {}
+      },
+      "actual": null
+    },
+    {
+      "field": "reaction.10.forward",
+      "expected": {
+        "A": 66300000.0,
+        "n": 0.0,
+        "activation_temperature_K": 1069.8527855287214
+      },
+      "actual": {
+        "A": 25000000.0,
+        "n": 0.0,
+        "activation_temperature_K": 349.0
+      }
+    },
+    {
+      "field": "reaction.11.reactants",
+      "expected": {
+        "HO2": 1,
+        "H": 1
+      },
+      "actual": {
+        "O": 1,
+        "HO2": 1
+      }
+    },
+    {
+      "field": "reaction.11.products",
+      "expected": {
+        "OH": 2
+      },
+      "actual": {
+        "OH": 1,
+        "O2": 1
+      }
+    },
+    {
+      "field": "reaction.11.forward",
+      "expected": {
+        "A": 169000000.0,
+        "n": 0.0,
+        "activation_temperature_K": 439.8171846435101
+      },
+      "actual": {
+        "A": 20000000.0,
+        "n": 0.0,
+        "activation_temperature_K": 0.0
+      }
+    },
+    {
+      "field": "reaction.12.reactants",
+      "expected": {
+        "HO2": 1,
+        "O": 1
+      },
+      "actual": {
+        "OH": 1,
+        "HO2": 1
+      }
+    },
+    {
+      "field": "reaction.12.products",
+      "expected": {
+        "OH": 1,
+        "O2": 1
+      },
+      "actual": {
+        "H2O": 1,
+        "O2": 1
+      }
+    },
+    {
+      "field": "reaction.12.forward",
+      "expected": {
+        "A": 63000000.0,
+        "n": 0.0,
+        "activation_temperature_K": 348.7337631097855
+      },
+      "actual": {
+        "A": 20000000.0,
+        "n": 0.0,
+        "activation_temperature_K": 0.0
+      }
+    },
+    {
+      "field": "reaction.13.reactants",
+      "expected": {
+        "HO2": 1,
+        "OH": 1
+      },
+      "actual": {
+        "HO2": 2
+      }
+    },
+    {
+      "field": "reaction.13.products",
+      "expected": {
+        "H2O": 1,
+        "O2": 1
+      },
+      "actual": {
+        "H2O2": 1,
+        "O2": 1
+      }
+    },
+    {
+      "field": "reaction.13.forward",
+      "expected": {
+        "A": 14500000000.0,
+        "n": -1.0,
+        "activation_temperature_K": 0.0
+      },
+      "actual": {
+        "A": 2000000.0,
+        "n": 0.0,
+        "activation_temperature_K": 0.0
+      }
+    },
+    {
+      "field": "reaction.14.reactants",
+      "expected": {
+        "HO2": 2
+      },
+      "actual": {
+        "OH": 2
+      }
+    },
+    {
+      "field": "reaction.14.products",
+      "expected": {
+        "H2O2": 1,
+        "O2": 1
+      },
+      "actual": {
+        "H2O2": 1
+      }
+    },
+    {
+      "field": "reaction.14.forward",
+      "expected": {
+        "A": 2000000.0,
+        "n": 0.0,
+        "activation_temperature_K": 0.0
+      },
+      "actual": {
+        "A": 13000000000.0,
+        "n": -2.0,
+        "activation_temperature_K": 0.0
+      }
+    },
+    {
+      "field": "reaction.14.third_body",
+      "expected": null,
+      "actual": {
+        "default_efficiency": 1.0,
+        "efficiencies": {}
+      }
+    },
+    {
+      "field": "reaction.15.reactants",
+      "expected": {
+        "H2O2": 1
+      },
+      "actual": {
+        "H": 1,
+        "H2O2": 1
+      }
+    },
+    {
+      "field": "reaction.15.products",
+      "expected": {
+        "OH": 2
+      },
+      "actual": {
+        "H2": 1,
+        "HO2": 1
+      }
+    },
+    {
+      "field": "reaction.15.forward",
+      "expected": {
+        "A": 319000000000.0,
+        "n": 0.0,
+        "activation_temperature_K": 23701.818531704033
+      },
+      "actual": {
+        "A": 1700000.0,
+        "n": 0.0,
+        "activation_temperature_K": 1888.0
+      }
+    },
+    {
+      "field": "reaction.15.third_body",
+      "expected": {
+        "default_efficiency": 1.0,
+        "efficiencies": {}
+      },
+      "actual": null
+    },
+    {
+      "field": "reaction.16.forward",
+      "expected": {
+        "A": 2200000000.0,
+        "n": 0.0,
+        "activation_temperature_K": 5901.3001539497745
+      },
+      "actual": {
+        "A": 10000000.0,
+        "n": 0.0,
+        "activation_temperature_K": 1804.0
+      }
+    },
+    {
+      "field": "reaction.17.reactants",
+      "expected": {
+        "H2O2": 1,
+        "H": 1
+      },
+      "actual": {
+        "O": 1,
+        "H2O2": 1
+      }
+    },
+    {
+      "field": "reaction.17.products",
+      "expected": {
+        "H2": 1,
+        "HO2": 1
+      },
+      "actual": {
+        "OH": 1,
+        "HO2": 1
+      }
+    },
+    {
+      "field": "reaction.17.forward",
+      "expected": {
+        "A": 48200000.0,
+        "n": 0.0,
+        "activation_temperature_K": 3999.6187337631104
+      },
+      "actual": {
+        "A": 28000000.0,
+        "n": 0.0,
+        "activation_temperature_K": 3223.0
+      }
+    },
+    {
+      "field": "reaction.18.reactants",
+      "expected": {
+        "H2O2": 1,
+        "O": 1
+      },
+      "actual": {
+        "OH": 1,
+        "H2O2": 1
+      }
+    },
+    {
+      "field": "reaction.18.products",
+      "expected": {
+        "OH": 1,
+        "HO2": 1
+      },
+      "actual": {
+        "H2O": 1,
+        "HO2": 1
+      }
+    },
+    {
+      "field": "reaction.18.forward",
+      "expected": {
+        "A": 9.54,
+        "n": 2.0,
+        "activation_temperature_K": 1997.7965938612529
+      },
+      "actual": {
+        "A": 7000000.0,
+        "n": 0.0,
+        "activation_temperature_K": 722.0
+      }
+    },
+    {
+      "field": "initial.density_kg_m3",
+      "expected": 0.18000000000005043,
+      "actual": 0.18
+    },
+    {
+      "field": "initial.mole_fractions",
+      "expected": {
+        "H2": 0.6667,
+        "OH": 0.0,
+        "H2O": 0.0,
+        "O2": 0.3333,
+        "H2O2": 0.0,
+        "HO2": 0.0,
+        "H": 0.0,
+        "O": 0.0
+      },
+      "actual": {
+        "H2": 0.6667,
+        "O2": 0.3333,
+        "N2": 0.5
+      }
+    }
+  ],
+  "source_sha256": {
+    "buferk.h2": "e0f2d0fc554aa62196049d5fe9c27345723e821e3f836735c2dd6f08d1c4c3d9",
+    "bufermm.h2": "69878d8aa0b6ed988f5984e3844e0e03db5ea73d1f9d2a89dfa23b5d1e54d9b0",
+    "chemain.F": "df144f8ae313c2be72bba3de5c9b4166cf10c680ce83905c50b79ecace59ab29",
+    "main.init": "f001f71880815496194384e81860f3b74b076071d4c46c2c1f2f647d46d1a09d",
+    "r1.txt": "9b23efe28e5561b1958dbfe77ff16b7621a24bea82cb47fbba48a8d15e559b55"
+  },
+  "yaml_sha256": {
+    "initial.yaml": "767cb796f1d7ed0c51b50020a06c80f25c7ee3b07fd383c25e2e2c6af6865e20",
+    "reactions.yaml": "ac6d96dc5825a7452790a09698a125e8376fead10b5a78aff9b3fedd21e841bc",
+    "species.yaml": "c7494accf728a36301d1724ae416d3121df13fc506db1deba41d98d3feb86655"
+  },
+  "interpretation": "10-field thermo records; opaque eighth interval value retained, unused by C++",
+  "ambiguities": [
+    "Fortran VVODD reads 9 values from 10-field thermo rows; last temperature is discarded",
+    "Last two reaction fields are not read by VVODR; their meaning is not established",
+    "b[0] absent and unused; purpose of eighth interval value unresolved; retained but unused by C++",
+    "NNN/DLX define output times, not the internal integration step"
+  ]
+}

@@ -1,0 +1,14 @@
+\frametitle{Пример запуска и результат}
+\begin{lstlisting}[language=bash,numbers=none]
+mpic++ -O2 -std=c++11 src/batcher.cpp -o batcher
+mpirun -np 4 ./batcher input.txt
+\end{lstlisting}
+\textbf{Файл input.txt:}
+\begin{lstlisting}[language={},numbers=none]
+9 -3 7 1 8 2 2 -1 6 0 5 4 3 -2 10 1
+\end{lstlisting}
+\textbf{Вывод программы:}
+\begin{lstlisting}[language={},numbers=none]
+-3 -2 -1 0 1 1 2 2 3 4 5 6 7 8 9 10
+\end{lstlisting}
+Имя файла передаётся аргументом. Число элементов в начале файла указывать не нужно.

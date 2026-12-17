@@ -1,0 +1,71 @@
+schema_version: 1
+purpose: dataset
+initial_yaml: ../data/reference/initial.yaml
+species_yaml: ../data/reference/species.yaml
+reactions_yaml: ../data/reference/reactions.yaml
+solver_executable: ../build-cpp17/chemar.exe
+verification:
+  baseline: cpp_solver
+  thermo_interpretation: explicit_intervals
+  historical_comparison_used: false
+  basis: User identifies the existing C++ solver as verified and excludes erroneous
+    historical Fortran/r1 from acceptance.
+seed: 42
+profiles:
+  pilot: 100
+  medium: 1000
+  full: 10000
+include_control: true
+split_fractions:
+  train: 0.8
+  validation: 0.1
+  test: 0.1
+sampling:
+  ranges:
+    temperature_K:
+      bounds:
+      - 1000.0
+      - 1200.0
+      source: User specified preliminary pilot domain; not a validated applicability
+        range.
+    density_kg_m3:
+      bounds:
+      - 0.15
+      - 0.21
+      source: User specified preliminary pilot domain.
+    equivalence_ratio:
+      bounds:
+      - 0.8
+      - 1.2
+      source: User specified preliminary pilot domain; phi=(X_H2/X_O2)/2.
+simulation:
+  time_end_s: 0.001
+  solver:
+    max_step_s: 1.0e-06
+execution:
+  workers: 6
+  timeout_s: 180
+export:
+  csv_block_bytes: 4194304
+  row_group_rows: 8192
+validation:
+  directory: convergence_v2
+  nonlinear_tolerance: 0.001
+  max_step_s: 1.0e-06
+  retry_failed: false
+  subset_size: 5
+  tolerance_factors:
+  - 0.1
+  - 0.01
+  - 0.001
+  max_temperature_error_K: 5.0
+  max_concentration_scaled_error: 0.01
+  max_ignition_relative_error: 0.005
+  tail_fraction: 0.05
+  tail_temperature_relative_limit: 0.0001
+  tail_concentration_scaled_limit: 0.0001
+  max_temperature_step_K: 5.0
+  minimum_transition_steps: 100
+mechanism_sha256:
+  species_yaml: 8bdb3f00bc76e2aefc1012bcf555f40ba713f22d6b3ea60934dbfc03e67df517
+  reactions_yaml: 02c285afde1dad65f96d912ee4115044ad7215a9eb1f0d3f4aa67b62f067de3d

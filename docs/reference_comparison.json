@@ -1,0 +1,224 @@
+{
+  "passed": false,
+  "executable_sha256": "ee1f21c96420631a4641fae559aa6d3339b46d52f4c6d0f8afda3abc7fb4e752",
+  "input_sha256": {
+    "species.yaml": "8bdb3f00bc76e2aefc1012bcf555f40ba713f22d6b3ea60934dbfc03e67df517",
+    "reactions.yaml": "02c285afde1dad65f96d912ee4115044ad7215a9eb1f0d3f4aa67b62f067de3d",
+    "initial.yaml": "8a348a03f75452535fd2079d57b332e1f9847eb98ceb33350dcfedd93076072b"
+  },
+  "source_sha256": {
+    "buferk.h2": "e0f2d0fc554aa62196049d5fe9c27345723e821e3f836735c2dd6f08d1c4c3d9",
+    "bufermm.h2": "69878d8aa0b6ed988f5984e3844e0e03db5ea73d1f9d2a89dfa23b5d1e54d9b0",
+    "chemain.F": "df144f8ae313c2be72bba3de5c9b4166cf10c680ce83905c50b79ecace59ab29",
+    "main.init": "f001f71880815496194384e81860f3b74b076071d4c46c2c1f2f647d46d1a09d",
+    "r1.txt": "9b23efe28e5561b1958dbfe77ff16b7621a24bea82cb47fbba48a8d15e559b55"
+  },
+  "source_audit": {
+    "matches": true,
+    "differences": [],
+    "source_sha256": {
+      "buferk.h2": "e0f2d0fc554aa62196049d5fe9c27345723e821e3f836735c2dd6f08d1c4c3d9",
+      "bufermm.h2": "69878d8aa0b6ed988f5984e3844e0e03db5ea73d1f9d2a89dfa23b5d1e54d9b0",
+      "chemain.F": "df144f8ae313c2be72bba3de5c9b4166cf10c680ce83905c50b79ecace59ab29",
+      "main.init": "f001f71880815496194384e81860f3b74b076071d4c46c2c1f2f647d46d1a09d",
+      "r1.txt": "9b23efe28e5561b1958dbfe77ff16b7621a24bea82cb47fbba48a8d15e559b55"
+    },
+    "yaml_sha256": {
+      "initial.yaml": "8a348a03f75452535fd2079d57b332e1f9847eb98ceb33350dcfedd93076072b",
+      "reactions.yaml": "02c285afde1dad65f96d912ee4115044ad7215a9eb1f0d3f4aa67b62f067de3d",
+      "species.yaml": "8bdb3f00bc76e2aefc1012bcf555f40ba713f22d6b3ea60934dbfc03e67df517"
+    },
+    "interpretation": "10-field thermo records; opaque eighth interval value retained, unused by C++",
+    "ambiguities": [
+      "Fortran VVODD reads 9 values from 10-field thermo rows; last temperature is discarded",
+      "Last two reaction fields are not read by VVODR; their meaning is not established",
+      "b[0] absent and unused; purpose of eighth interval value unresolved; retained but unused by C++",
+      "NNN/DLX define output times, not the internal integration step"
+    ]
+  },
+  "returncode": 0,
+  "rows": 101,
+  "metrics": {
+    "pressure_Pa": {
+      "passed": false,
+      "rtol": 0.001,
+      "atol": 1.0,
+      "max_absolute_error": 189244.43998716865,
+      "max_tolerance_ratio": 1067.3203690029138,
+      "worst_time_s": 1.4e-05,
+      "initial_solver": 137083.2579359,
+      "initial_reference": 137083.0,
+      "final_solver": 367073.2719333471,
+      "final_reference": 381651.0
+    },
+    "temperature_K": {
+      "passed": false,
+      "rtol": 0.001,
+      "atol": 0.02,
+      "max_absolute_error": 1974.5189022066545,
+      "max_tolerance_ratio": 1358.7759793874413,
+      "worst_time_s": 1.4e-05,
+      "initial_solver": 1100.0,
+      "initial_reference": 1100.0,
+      "final_solver": 3427.454446130343,
+      "final_reference": 3444.1
+    },
+    "density_kg_m3": {
+      "passed": true,
+      "rtol": 1e-05,
+      "atol": 1e-10,
+      "max_absolute_error": 5.0431880893597736e-14,
+      "max_tolerance_ratio": 2.8016155154490158e-08,
+      "worst_time_s": 0.0,
+      "initial_solver": 0.18000000000005043,
+      "initial_reference": 0.18,
+      "final_solver": 0.18000000000005043,
+      "final_reference": 0.18
+    },
+    "specific_enthalpy_J_kg": {
+      "passed": false,
+      "rtol": 0.001,
+      "atol": 10.0,
+      "max_absolute_error": 1078190.6278752135,
+      "max_tolerance_ratio": 480.19891679295125,
+      "worst_time_s": 1.4e-05,
+      "initial_solver": 2044217.394257433,
+      "initial_reference": 2017390.0,
+      "final_solver": 3321939.6942428676,
+      "final_reference": 3376090.0
+    },
+    "specific_internal_energy_J_kg": {
+      "passed": false,
+      "rtol": 0.001,
+      "atol": 10.0,
+      "max_absolute_error": 26833.739058202365,
+      "max_tolerance_ratio": 21.198867964546313,
+      "worst_time_s": 1e-06,
+      "initial_solver": 1282643.739058202,
+      "initial_reference": 1255810.0,
+      "final_solver": 1282643.7390581917,
+      "final_reference": 1255810.0
+    },
+    "specific_entropy_J_kg_K": {
+      "passed": false,
+      "rtol": 0.001,
+      "atol": 0.1,
+      "max_absolute_error": 1825.6840412647834,
+      "max_tolerance_ratio": 109.53753727469422,
+      "worst_time_s": 1.3e-05,
+      "initial_solver": 16463.547887590703,
+      "initial_reference": 16435.5,
+      "final_solver": 18514.815460020047,
+      "final_reference": 18325.6
+    },
+    "mean_molar_mass_kg_mol": {
+      "passed": false,
+      "rtol": 0.001,
+      "atol": 1e-08,
+      "max_absolute_error": 0.0017859267547265436,
+      "max_tolerance_ratio": 146.6844147352873,
+      "worst_time_s": 1.4e-05,
+      "initial_solver": 0.0120091339,
+      "initial_reference": 0.0120091,
+      "final_solver": 0.013974051767451987,
+      "final_reference": 0.0135056
+    },
+    "c_H2_mol_m3": {
+      "passed": false,
+      "rtol": 0.001,
+      "atol": 1e-07,
+      "max_absolute_error": 7.458798691590607,
+      "max_tolerance_ratio": 763.0737521725126,
+      "worst_time_s": 1.3e-05,
+      "initial_solver": 9.992893825593336,
+      "initial_reference": 9.992898,
+      "final_solver": 2.1963883712939247,
+      "final_reference": 2.3713379999999997
+    },
+    "c_OH_mol_m3": {
+      "passed": false,
+      "rtol": 0.001,
+      "atol": 1e-07,
+      "max_absolute_error": 1.5516765656357945,
+      "max_tolerance_ratio": 110859.94226487346,
+      "worst_time_s": 1.3e-05,
+      "initial_solver": 0.0,
+      "initial_reference": 0.0,
+      "final_solver": 1.7246998286565534,
+      "final_reference": 2.00178
+    },
+    "c_H2O_mol_m3": {
+      "passed": false,
+      "rtol": 0.001,
+      "atol": 1e-07,
+      "max_absolute_error": 5.606831421560927,
+      "max_tolerance_ratio": 34295.33249893892,
+      "worst_time_s": 1.3e-05,
+      "initial_solver": 0.0,
+      "initial_reference": 0.0,
+      "final_solver": 6.239126344666756,
+      "final_reference": 5.7803580000000006
+    },
+    "c_O2_mol_m3": {
+      "passed": false,
+      "rtol": 0.001,
+      "atol": 1e-07,
+      "max_absolute_error": 3.9263148909962133,
+      "max_tolerance_ratio": 827.039181214411,
+      "worst_time_s": 1.4e-05,
+      "initial_solver": 4.995697483231226,
+      "initial_reference": 4.9957020000000005,
+      "final_solver": 0.6931872430733671,
+      "final_reference": 0.7136658
+    },
+    "c_H2O2_mol_m3": {
+      "passed": false,
+      "rtol": 0.001,
+      "atol": 1e-07,
+      "max_absolute_error": 0.00017744514413638076,
+      "max_tolerance_ratio": 1445.441493951957,
+      "worst_time_s": 1.3e-05,
+      "initial_solver": 0.0,
+      "initial_reference": 0.0,
+      "final_solver": 8.59070438492532e-05,
+      "final_reference": 2.545308e-05
+    },
+    "c_HO2_mol_m3": {
+      "passed": false,
+      "rtol": 0.001,
+      "atol": 1e-07,
+      "max_absolute_error": 0.0024923602133244986,
+      "max_tolerance_ratio": 1616.9529621274492,
+      "worst_time_s": 9e-06,
+      "initial_solver": 0.0,
+      "initial_reference": 0.0,
+      "final_solver": 0.001689823950223765,
+      "final_reference": 0.0008742294
+    },
+    "c_H_mol_m3": {
+      "passed": false,
+      "rtol": 0.001,
+      "atol": 1e-07,
+      "max_absolute_error": 2.3672092721287927,
+      "max_tolerance_ratio": 24875.44223963003,
+      "worst_time_s": 1.3e-05,
+      "initial_solver": 0.0,
+      "initial_reference": 0.0,
+      "final_solver": 1.388196752570941,
+      "final_reference": 1.67967
+    },
+    "c_O_mol_m3": {
+      "passed": false,
+      "rtol": 0.001,
+      "atol": 1e-07,
+      "max_absolute_error": 0.9115570639900117,
+      "max_tolerance_ratio": 64866.20991497911,
+      "worst_time_s": 1.3e-05,
+      "initial_solver": 0.0,
+      "initial_reference": 0.0,
+      "final_solver": 0.6376428450043324,
+      "final_reference": 0.7801092
+    }
+  },
+  "interpolation": "linear solver CSV -> reference times; no extrapolation"
+}

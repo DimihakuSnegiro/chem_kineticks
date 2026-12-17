@@ -1,0 +1,6 @@
+\xpg@aux {}{russian}
+\beamer@sectionintoc {1}{Постановка задачи и алгоритм}{2}{0}{1}
+\beamer@sectionintoc {2}{Распараллеливание}{5}{0}{2}
+\beamer@sectionintoc {3}{Основные фрагменты кода}{6}{0}{3}
+\beamer@sectionintoc {4}{Результаты}{12}{0}{4}
+\beamer@sectionintoc {5}{Выводы}{16}{0}{5}

@@ -1,0 +1,23 @@
+{
+  "matches": true,
+  "differences": [],
+  "source_sha256": {
+    "buferk.h2": "e0f2d0fc554aa62196049d5fe9c27345723e821e3f836735c2dd6f08d1c4c3d9",
+    "bufermm.h2": "69878d8aa0b6ed988f5984e3844e0e03db5ea73d1f9d2a89dfa23b5d1e54d9b0",
+    "chemain.F": "df144f8ae313c2be72bba3de5c9b4166cf10c680ce83905c50b79ecace59ab29",
+    "main.init": "f001f71880815496194384e81860f3b74b076071d4c46c2c1f2f647d46d1a09d",
+    "r1.txt": "9b23efe28e5561b1958dbfe77ff16b7621a24bea82cb47fbba48a8d15e559b55"
+  },
+  "yaml_sha256": {
+    "initial.yaml": "8a348a03f75452535fd2079d57b332e1f9847eb98ceb33350dcfedd93076072b",
+    "reactions.yaml": "02c285afde1dad65f96d912ee4115044ad7215a9eb1f0d3f4aa67b62f067de3d",
+    "species.yaml": "8bdb3f00bc76e2aefc1012bcf555f40ba713f22d6b3ea60934dbfc03e67df517"
+  },
+  "interpretation": "10-field thermo records; opaque eighth interval value retained, unused by C++",
+  "ambiguities": [
+    "Fortran VVODD reads 9 values from 10-field thermo rows; last temperature is discarded",
+    "Last two reaction fields are not read by VVODR; their meaning is not established",
+    "b[0] absent and unused; purpose of eighth interval value unresolved; retained but unused by C++",
+    "NNN/DLX define output times, not the internal integration step"
+  ]
+}

@@ -1,0 +1,169 @@
+
+CHEMAR trajectories:   0%|          | 0/101 [00:00<?, ?traj/s]
+CHEMAR trajectories:   1%|          | 1/101 [00:04<07:07,  4.27s/traj]
+CHEMAR trajectories:   3%|2         | 3/101 [00:04<01:58,  1.21s/traj, new=2, ok=2]
+CHEMAR trajectories:   4%|3         | 4/101 [00:04<01:21,  1.19traj/s, new=3, ok=3]
+CHEMAR trajectories:   6%|5         | 6/101 [00:04<00:43,  2.16traj/s, new=5, ok=5]
+CHEMAR trajectories:   7%|6         | 7/101 [00:06<01:16,  1.23traj/s, new=6, ok=6]
+CHEMAR trajectories:   9%|8         | 9/101 [00:06<00:48,  1.91traj/s, new=8, ok=8]
+CHEMAR trajectories:  10%|9         | 10/101 [00:07<00:39,  2.28traj/s, new=9, ok=9]
+CHEMAR trajectories:  12%|#1        | 12/101 [00:07<00:26,  3.37traj/s, new=11, ok=11]
+CHEMAR trajectories:  13%|#2        | 13/101 [00:09<00:55,  1.58traj/s, new=12, ok=12]
+CHEMAR trajectories:  14%|#3        | 14/101 [00:09<00:45,  1.93traj/s, new=13, ok=13]
+CHEMAR trajectories:  16%|#5        | 16/101 [00:09<00:30,  2.83traj/s, new=15, ok=15]
+CHEMAR trajectories:  17%|#6        | 17/101 [00:09<00:24,  3.38traj/s, new=16, ok=16]
+CHEMAR trajectories:  18%|#7        | 18/101 [00:09<00:22,  3.64traj/s, new=17, ok=17]
+CHEMAR trajectories:  19%|#8        | 19/101 [00:11<00:51,  1.59traj/s, new=18, ok=18]
+CHEMAR trajectories:  20%|#9        | 20/101 [00:11<00:42,  1.90traj/s, new=19, ok=19]
+CHEMAR trajectories:  21%|##        | 21/101 [00:11<00:36,  2.20traj/s, new=20, ok=20]
+CHEMAR trajectories:  23%|##2       | 23/101 [00:12<00:22,  3.40traj/s, new=22, ok=22]
+CHEMAR trajectories:  24%|##3       | 24/101 [00:12<00:31,  2.48traj/s, new=23, ok=23]
+CHEMAR trajectories:  25%|##4       | 25/101 [00:13<00:40,  1.90traj/s, new=24, ok=24]
+CHEMAR trajectories:  26%|##5       | 26/101 [00:14<00:35,  2.11traj/s, new=25, ok=25]
+CHEMAR trajectories:  27%|##6       | 27/101 [00:14<00:29,  2.55traj/s, new=26, ok=26]
+CHEMAR trajectories:  28%|##7       | 28/101 [00:14<00:22,  3.22traj/s, new=27, ok=27]
+CHEMAR trajectories:  29%|##8       | 29/101 [00:14<00:20,  3.48traj/s, new=28, ok=28]
+CHEMAR trajectories:  30%|##9       | 30/101 [00:15<00:40,  1.77traj/s, new=29, ok=29]
+CHEMAR trajectories:  31%|###       | 31/101 [00:16<00:33,  2.07traj/s, new=30, ok=30]
+CHEMAR trajectories:  32%|###1      | 32/101 [00:16<00:29,  2.34traj/s, new=31, ok=31]
+CHEMAR trajectories:  33%|###2      | 33/101 [00:16<00:24,  2.83traj/s, new=32, ok=32]
+CHEMAR trajectories:  35%|###4      | 35/101 [00:16<00:18,  3.50traj/s, new=34, ok=34]
+CHEMAR trajectories:  36%|###5      | 36/101 [00:18<00:34,  1.87traj/s, new=35, ok=35]
+CHEMAR trajectories:  37%|###6      | 37/101 [00:18<00:29,  2.19traj/s, new=36, ok=36]
+CHEMAR trajectories:  38%|###7      | 38/101 [00:18<00:27,  2.30traj/s, new=37, ok=37]
+CHEMAR trajectories:  39%|###8      | 39/101 [00:19<00:22,  2.81traj/s, new=38, ok=38]
+CHEMAR trajectories:  40%|###9      | 40/101 [00:19<00:19,  3.21traj/s, new=39, ok=39]
+CHEMAR trajectories:  41%|####      | 41/101 [00:19<00:17,  3.49traj/s, new=40, ok=40]
+CHEMAR trajectories:  42%|####1     | 42/101 [00:20<00:32,  1.82traj/s, new=41, ok=41]
+CHEMAR trajectories:  43%|####2     | 43/101 [00:21<00:32,  1.79traj/s, new=42, ok=42]
+CHEMAR trajectories:  44%|####3     | 44/101 [00:21<00:25,  2.21traj/s, new=43, ok=43]
+CHEMAR trajectories:  45%|####4     | 45/101 [00:21<00:23,  2.42traj/s, new=44, ok=44]
+CHEMAR trajectories:  46%|####5     | 46/101 [00:21<00:18,  2.96traj/s, new=45, ok=45]
+CHEMAR trajectories:  47%|####6     | 47/101 [00:23<00:32,  1.66traj/s, new=46, ok=46]
+CHEMAR trajectories:  48%|####7     | 48/101 [00:23<00:29,  1.82traj/s, new=47, ok=47]
+CHEMAR trajectories:  49%|####8     | 49/101 [00:23<00:25,  2.05traj/s, new=48, ok=48]
+CHEMAR trajectories:  50%|####9     | 50/101 [00:24<00:19,  2.65traj/s, new=49, ok=49]
+CHEMAR trajectories:  50%|#####     | 51/101 [00:24<00:19,  2.57traj/s, new=50, ok=50]
+CHEMAR trajectories:  51%|#####1    | 52/101 [00:25<00:31,  1.56traj/s, new=51, ok=51]
+CHEMAR trajectories:  52%|#####2    | 53/101 [00:25<00:25,  1.86traj/s, new=52, ok=52]
+CHEMAR trajectories:  53%|#####3    | 54/101 [00:26<00:22,  2.12traj/s, new=53, ok=53]
+CHEMAR trajectories:  55%|#####5    | 56/101 [00:26<00:12,  3.59traj/s, new=55, ok=55]
+CHEMAR trajectories:  56%|#####6    | 57/101 [00:26<00:13,  3.22traj/s, new=56, ok=56]
+CHEMAR trajectories:  57%|#####7    | 58/101 [00:28<00:25,  1.67traj/s, new=57, ok=57]
+CHEMAR trajectories:  58%|#####8    | 59/101 [00:28<00:20,  2.10traj/s, new=58, ok=58]
+CHEMAR trajectories:  59%|#####9    | 60/101 [00:28<00:18,  2.21traj/s, new=59, ok=59]
+CHEMAR trajectories:  61%|######1   | 62/101 [00:28<00:11,  3.48traj/s, new=61, ok=61]
+CHEMAR trajectories:  62%|######2   | 63/101 [00:29<00:10,  3.54traj/s, new=62, ok=62]
+CHEMAR trajectories:  63%|######3   | 64/101 [00:30<00:21,  1.69traj/s, new=63, ok=63]
+CHEMAR trajectories:  64%|######4   | 65/101 [00:30<00:17,  2.12traj/s, new=64, ok=64]
+CHEMAR trajectories:  65%|######5   | 66/101 [00:31<00:15,  2.31traj/s, new=65, ok=65]
+CHEMAR trajectories:  66%|######6   | 67/101 [00:31<00:11,  2.95traj/s, new=66, ok=66]
+CHEMAR trajectories:  67%|######7   | 68/101 [00:31<00:09,  3.53traj/s, new=67, ok=67]
+CHEMAR trajectories:  68%|######8   | 69/101 [00:31<00:09,  3.23traj/s, new=68, ok=68]
+CHEMAR trajectories:  69%|######9   | 70/101 [00:33<00:18,  1.70traj/s, new=69, ok=69]
+CHEMAR trajectories:  70%|#######   | 71/101 [00:33<00:13,  2.15traj/s, new=70, ok=70]
+CHEMAR trajectories:  71%|#######1  | 72/101 [00:33<00:11,  2.53traj/s, new=71, ok=71]
+CHEMAR trajectories:  72%|#######2  | 73/101 [00:33<00:08,  3.23traj/s, new=72, ok=72]
+CHEMAR trajectories:  73%|#######3  | 74/101 [00:33<00:07,  3.53traj/s, new=73, ok=73]
+CHEMAR trajectories:  74%|#######4  | 75/101 [00:34<00:08,  3.08traj/s, new=74, ok=74]
+CHEMAR trajectories:  75%|#######5  | 76/101 [00:35<00:14,  1.75traj/s, new=75, ok=75]
+CHEMAR trajectories:  76%|#######6  | 77/101 [00:35<00:10,  2.26traj/s, new=76, ok=76]
+CHEMAR trajectories:  77%|#######7  | 78/101 [00:36<00:11,  2.04traj/s, new=77, ok=77]
+CHEMAR trajectories:  78%|#######8  | 79/101 [00:36<00:08,  2.65traj/s, new=78, ok=78]
+CHEMAR trajectories:  80%|########  | 81/101 [00:36<00:05,  3.41traj/s, new=80, ok=80]
+CHEMAR trajectories:  81%|########1 | 82/101 [00:37<00:10,  1.79traj/s, new=81, ok=81]
+CHEMAR trajectories:  82%|########2 | 83/101 [00:38<00:07,  2.25traj/s, new=82, ok=82]
+CHEMAR trajectories:  83%|########3 | 84/101 [00:38<00:08,  2.05traj/s, new=83, ok=83]
+CHEMAR trajectories:  85%|########5 | 86/101 [00:38<00:04,  3.35traj/s, new=85, ok=85]
+CHEMAR trajectories:  86%|########6 | 87/101 [00:40<00:08,  1.67traj/s, new=86, ok=86]
+CHEMAR trajectories:  88%|########8 | 89/101 [00:40<00:05,  2.08traj/s, new=88, ok=88]
+CHEMAR trajectories:  90%|######### | 91/101 [00:41<00:03,  2.92traj/s, new=90, ok=90]
+CHEMAR trajectories:  91%|#########1| 92/101 [00:42<00:04,  1.83traj/s, new=91, ok=91]
+CHEMAR trajectories:  92%|#########2| 93/101 [00:42<00:03,  2.11traj/s, new=92, ok=92]
+CHEMAR trajectories:  93%|#########3| 94/101 [00:43<00:03,  1.92traj/s, new=93, ok=93]
+CHEMAR trajectories:  96%|#########6| 97/101 [00:43<00:01,  3.46traj/s, new=96, ok=96]
+CHEMAR trajectories:  97%|#########7| 98/101 [00:44<00:01,  2.02traj/s, new=97, ok=97]
+CHEMAR trajectories:  98%|#########8| 99/101 [00:45<00:00,  2.22traj/s, new=98, ok=98]
+CHEMAR trajectories:  99%|#########9| 100/101 [00:45<00:00,  2.23traj/s, new=99, ok=99]
+CHEMAR trajectories: 100%|##########| 101/101 [00:45<00:00,  2.20traj/s, new=101, ok=101]
+
+CHEMAR trajectories:   0%|          | 0/5 [00:00<?, ?traj/s]
+CHEMAR trajectories:  20%|##        | 1/5 [00:19<01:18, 19.51s/traj]
+CHEMAR trajectories:  40%|####      | 2/5 [00:22<00:28,  9.60s/traj, new=1, ok=1]
+CHEMAR trajectories:  60%|######    | 3/5 [00:28<00:15,  7.89s/traj, new=2, ok=2]
+CHEMAR trajectories:  80%|########  | 4/5 [00:31<00:06,  6.28s/traj, new=3, ok=3]
+CHEMAR trajectories: 100%|##########| 5/5 [00:32<00:00,  4.13s/traj, new=4, ok=4]
+CHEMAR trajectories: 100%|##########| 5/5 [00:32<00:00,  6.46s/traj, new=5, ok=5]
+
+CHEMAR trajectories:   0%|          | 0/5 [00:00<?, ?traj/s]
+CHEMAR trajectories:  20%|##        | 1/5 [03:01<12:04, 181.13s/traj]
+CHEMAR trajectories:  60%|######    | 3/5 [03:01<01:34, 47.03s/traj, new=2, ok=0]
+CHEMAR trajectories: 100%|##########| 5/5 [03:01<00:00, 22.88s/traj, new=4, ok=0]
+CHEMAR trajectories: 100%|##########| 5/5 [03:01<00:00, 36.31s/traj, new=5, ok=0]
+C:\Users\sneg2\AppData\Roaming\Python\Python310\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Could not set permissions on C:\Users\sneg2\.ipython\profile_default\security
+[IPKernelApp] WARNING | Could not set permissions on C:\Users\sneg2\.ipython\profile_default\pid
+[IPKernelApp] WARNING | Could not set permissions on C:\Users\sneg2\.ipython\profile_default\security
+[IPKernelApp] WARNING | Could not set permissions on C:\Users\sneg2\.ipython\profile_default\pid
+{
+  "campaign_id": "b4f846c76eb332eb2d70673e23236f7eae3d082d4994ecbe5acb0078f98fe403",
+  "updated_utc": "2026-12-15T20:40:35.637075+00:00",
+  "experiments": 101,
+  "status_counts": {
+    "success": 101
+  },
+  "planned_split_counts": {
+    "train": 80,
+    "validation": 10,
+    "test": 10,
+    "control": 1
+  },
+  "actual_split_status_counts": {
+    "train": {
+      "success": 80
+    },
+    "validation": {
+      "success": 10
+    },
+    "test": {
+      "success": 10
+    },
+    "control": {
+      "success": 1
+    }
+  },
+  "successful_rows": 633093,
+  "successful_csv_bytes": 1160350227,
+  "exported_trajectories": 101,
+  "export_failures": 0,
+  "parquet_bytes": 356308902,
+  "latest_attempt_solver_seconds_total": 234.57943860000114,
+  "last_session": {
+    "started_utc": "2026-12-15T20:39:49.326076+00:00",
+    "workers": 6,
+    "timeout_s": 180,
+    "resume": false,
+    "retry_failed": false,
+    "export_only": false,
+    "simulations": 101,
+    "successful_simulations": 101,
+    "solver_seconds": 234.57943860000114,
+    "exports": 101,
+    "export_seconds": 10.161588100001609,
+    "processed": 101,
+    "busy_trajectories": 0,
+    "worker_errors": 0,
+    "finished_utc": "2026-12-15T20:40:35.250408+00:00",
+    "wall_seconds": 45.917665599999964,
+    "interrupted": false,
+    "simulations_per_wall_second": 2.1995891707526196,
+    "mean_solver_seconds": 2.322568699009912
+  },
+  "validation": {
+    "physical_checks_passed": true,
+    "temporal_resolution_passed": true,
+    "stationary_tail_all": true,
+    "convergence_passed": false
+  }
+}

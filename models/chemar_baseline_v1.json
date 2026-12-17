@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "model_id": "local_clock_correction",
+  "bundle": "pilot_v1",
+  "description": "CHEMAR pilot tabulated heat release with eight-species dissociation and the frozen local clock correction",
+  "coefficient_registry_sha256": "da6132719357e2a67f887fa78d50876f695a8ebe146cc2f552bffb6aa622f933",
+  "tabulated_coefficients_sha256": "5a02e4808e40c44fb262296dab511e25550d601fab73461c111e57b3d81dac92",
+  "detailed_initial_sha256": "d33d3e89d192f16c5224735499aac597b8ff24828da23c15e71083baf3db41a2",
+  "detailed_species_sha256": "8bdb3f00bc76e2aefc1012bcf555f40ba713f22d6b3ea60934dbfc03e67df517",
+  "detailed_reactions_sha256": "02c285afde1dad65f96d912ee4115044ad7215a9eb1f0d3f4aa67b62f067de3d",
+  "detailed_solver_sha256": "ee1f21c96420631a4641fae559aa6d3339b46d52f4c6d0f8afda3abc7fb4e752"
+}

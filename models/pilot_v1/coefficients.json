@@ -1,0 +1,444 @@
+{
+  "schema_version": 1,
+  "name": "CHEMAR pilot v1",
+  "pilot_campaign_id": "b4f846c76eb332eb2d70673e23236f7eae3d082d4994ecbe5acb0078f98fe403",
+  "pilot_manifest_sha256": "7623f377ce7e78ab65ead0d974ce3f80c76b8a7dc5c9ba2e0d56681a02bbbd87",
+  "plan_sha256": "659530d5e1f71b4dc425c88e30e64a0070205e16b85d28fb9fec8cc83e9a37bf",
+  "split_ids": {
+    "train": [
+      0,
+      1,
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      31,
+      32,
+      33,
+      34,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      63,
+      64,
+      66,
+      67,
+      68,
+      69,
+      71,
+      72,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      87,
+      90,
+      91,
+      92,
+      93,
+      95,
+      96,
+      97,
+      98,
+      99
+    ],
+    "validation": [
+      2,
+      11,
+      16,
+      70,
+      73,
+      84,
+      86,
+      88,
+      89,
+      94
+    ],
+    "test": [
+      5,
+      6,
+      14,
+      30,
+      35,
+      36,
+      51,
+      62,
+      65,
+      85
+    ],
+    "control": [
+      100
+    ]
+  },
+  "constants": {
+    "R_J_mol_K": 8.3144,
+    "standard_pressure_Pa": 101325,
+    "reference_temperature_K": 1100,
+    "reference_density_kg_m3": 0.18,
+    "reference_equivalence_ratio": 1
+  },
+  "units": {
+    "induction_A_k_ref": "s^-1",
+    "heat_k_ref": "(m^3/mol)^0.5 s^-1",
+    "heat_A": "(m^3/mol)^0.5 s^-1 K^-beta",
+    "E_over_R_K": "K",
+    "Ea_kJ_mol": "kJ/mol"
+  },
+  "detailed_reference": {
+    "reactions": "chemar/reactions.yaml",
+    "species_thermodynamics": "chemar/species.yaml",
+    "effective_initial": "chemar/initial.yaml",
+    "solver_sha256": "ee1f21c96420631a4641fae559aa6d3339b46d52f4c6d0f8afda3abc7fb4e752",
+    "copied_input_sha256": {
+      "initial.yaml": "d33d3e89d192f16c5224735499aac597b8ff24828da23c15e71083baf3db41a2",
+      "species.yaml": "8bdb3f00bc76e2aefc1012bcf555f40ba713f22d6b3ea60934dbfc03e67df517",
+      "reactions.yaml": "02c285afde1dad65f96d912ee4115044ad7215a9eb1f0d3f4aa67b62f067de3d"
+    }
+  },
+  "models": {
+    "one_stage_beta_fixed": {
+      "family": "one",
+      "coefficients": {
+        "heat_release": {
+          "A": 3124418902.535832,
+          "beta": 0.0,
+          "Ea_kJ_mol": 142.08711483340616,
+          "E_over_R_K": 17089.280625590083,
+          "k_ref": 559.3662754954408
+        }
+      },
+      "active_bounds": []
+    },
+    "one_stage_beta_fitted": {
+      "family": "one",
+      "coefficients": {
+        "heat_release": {
+          "A": 8.718089467219372e-27,
+          "beta": 9.999991576590231,
+          "Ea_kJ_mol": 33.51902249047328,
+          "E_over_R_K": 4031.4421353883968,
+          "k_ref": 578.9700838858919
+        }
+      },
+      "active_bounds": [
+        "beta"
+      ]
+    },
+    "two_stage_beta_fixed": {
+      "family": "two",
+      "coefficients": {
+        "induction": {
+          "k_ref_s_inv": 91470.53739334765,
+          "tau_ref_s": 1.0932481960827821e-05,
+          "A_s_inv": 1690719215.9629052,
+          "E_over_R_K": 10807.112407538076,
+          "Ea_kJ_mol": 89.85465540123457,
+          "density_order": 0.8430408500702063,
+          "phi_order": 0.02182187438086392
+        },
+        "heat_release": {
+          "k_ref": 9905.963349559766,
+          "beta": 0.0,
+          "A": 8798910.864464505,
+          "E_over_R_K": 7468.17092237493,
+          "Ea_kJ_mol": 62.093360316994115
+        }
+      },
+      "active_bounds": []
+    },
+    "two_stage_beta_fitted": {
+      "family": "two",
+      "coefficients": {
+        "induction": {
+          "k_ref_s_inv": 89335.15032338118,
+          "tau_ref_s": 1.119380217506922e-05,
+          "A_s_inv": 1719416644.7054045,
+          "E_over_R_K": 10851.610660143131,
+          "Ea_kJ_mol": 90.22463167269404,
+          "density_order": 0.8376594350410059,
+          "phi_order": 0.030196056574021992
+        },
+        "heat_release": {
+          "k_ref": 17036.424089151533,
+          "beta": 4.014773714429408,
+          "A": 1.0492416410578986e-08,
+          "E_over_R_K": 0.0012238449877199995,
+          "Ea_kJ_mol": 1.0175536765899162e-05
+        }
+      },
+      "active_bounds": [
+        "E_heat/(10000 R)"
+      ]
+    },
+    "dissociation_beta_fixed": {
+      "family": "dissociation",
+      "coefficients": {
+        "induction": {
+          "k_ref_s_inv": 90312.10964339391,
+          "tau_ref_s": 1.1072712219309201e-05,
+          "A_s_inv": 1967328412.1754594,
+          "E_over_R_K": 10987.807037205164,
+          "Ea_kJ_mol": 91.3570228301386,
+          "density_order": 0.8216904462739028,
+          "phi_order": -0.0252443625216308
+        },
+        "heat_release": {
+          "k_ref": 10175.165464806933,
+          "beta": 0.0,
+          "A": 12278543.577089928,
+          "E_over_R_K": 7805.2244603952895,
+          "Ea_kJ_mol": 64.89575825351059
+        }
+      },
+      "active_bounds": []
+    },
+    "dissociation_beta_fitted": {
+      "family": "dissociation",
+      "coefficients": {
+        "induction": {
+          "k_ref_s_inv": 88195.43209767406,
+          "tau_ref_s": 1.133845570247365e-05,
+          "A_s_inv": 1988169074.1911218,
+          "E_over_R_K": 11025.486492423033,
+          "Ea_kJ_mol": 91.67030489260206,
+          "density_order": 0.8186129347227048,
+          "phi_order": -0.014349190601780871
+        },
+        "heat_release": {
+          "k_ref": 19075.58800547042,
+          "beta": 4.0117986896915,
+          "A": 1.1996340225244377e-08,
+          "E_over_R_K": 0.06592830931026515,
+          "Ea_kJ_mol": 0.0005481543349292685
+        }
+      },
+      "active_bounds": [
+        "E_heat/(10000 R)"
+      ]
+    },
+    "tabulated_heat_release": {
+      "family": "table",
+      "induction_from": "dissociation_beta_fitted",
+      "file": "heat_release_coefficients.npz",
+      "sha256": "5a02e4808e40c44fb262296dab511e25550d601fab73461c111e57b3d81dac92",
+      "array_shapes": {
+        "grid": [
+          253
+        ],
+        "temperature_knots": [
+          16
+        ],
+        "induction_log_rate": [],
+        "induction_slopes": [
+          3
+        ],
+        "clock": [
+          20,
+          15
+        ],
+        "composition": [
+          10,
+          251,
+          8
+        ]
+      },
+      "polynomial_feature_order": [
+        "1",
+        "a",
+        "b",
+        "c",
+        "a^2",
+        "b^2",
+        "c^2",
+        "ab",
+        "ac",
+        "bc",
+        "a^3",
+        "b^3",
+        "c^3",
+        "a^2b",
+        "a^2c",
+        "ab^2",
+        "b^2c",
+        "ac^2",
+        "bc^2",
+        "abc"
+      ],
+      "feature_scales": [
+        1,
+        0.17,
+        0.2
+      ],
+      "clock_degree": 3,
+      "composition_degree": 2,
+      "clock_anchor": "absolute time",
+      "ridge_penalty": 0.001,
+      "composition_prior_equilibrium_weight": 0.001
+    },
+    "local_clock_correction": {
+      "family": "edge",
+      "base_model": "tabulated_heat_release",
+      "progress_anchor": 0.03,
+      "parameter_order": [
+        "temperature_K",
+        "density_kg_m3",
+        "equivalence_ratio"
+      ],
+      "calibration_bounds": [
+        [
+          1000.0,
+          1025.0
+        ],
+        [
+          0.195,
+          0.21
+        ],
+        [
+          1.15,
+          1.2
+        ]
+      ],
+      "support_bounds": [
+        [
+          1000.0,
+          1050.0
+        ],
+        [
+          0.18,
+          0.21
+        ],
+        [
+          1.1,
+          1.2
+        ]
+      ],
+      "interpolation": "quadratic",
+      "calibrated_quantity": "log ratio",
+      "normalized_axis_nodes": [
+        0,
+        0.5,
+        1
+      ],
+      "coefficients": [
+        [
+          [
+            0.01515748092785446,
+            0.017038569888516663,
+            0.01904695275950626
+          ],
+          [
+            0.02087398139147718,
+            0.02344551755666829,
+            0.02617603594791092
+          ],
+          [
+            0.02767612444608634,
+            0.031046088642536725,
+            0.03461107653533118
+          ]
+        ],
+        [
+          [
+            0.002290271973720482,
+            0.0030217616839416693,
+            0.0038286455271613474
+          ],
+          [
+            0.004395195611749078,
+            0.005561263796094684,
+            0.006823619956115296
+          ],
+          [
+            0.006952826590734754,
+            0.008620582059960143,
+            0.010407152730269967
+          ]
+        ],
+        [
+          [
+            -0.002910361122874405,
+            -0.0028083135866246675,
+            -0.002661400609977608
+          ],
+          [
+            -0.0027185110634460165,
+            -0.0023330938454686925,
+            -0.0018873790905965019
+          ],
+          [
+            -0.002435216355993354,
+            -0.0017199159525584306,
+            -0.0009282829227122551
+          ]
+        ]
+      ]
+    }
+  },
+  "artifact_sha256": {
+    "one": {
+      "dataset_pilot_arrhenius_fit/fit.json": "93c30c354c2838b300653f183d669e1922d545106ab8ec00c19541da87a2a0f6",
+      "dataset_pilot_arrhenius_fit/predictions.csv": "c236fa167392c841cde1bc14f0d3e2754d650bdcabb7776c4cf085ba89d72dbd"
+    },
+    "two": {
+      "dataset_pilot_two_stage_fit/comparison.json": "a4cdc40619e7dc571d7668a79ec80743585285001eb7afc9677f72a48222e337",
+      "dataset_pilot_two_stage_fit/predictions.csv": "0e430f27dc2a5e325193997421366ed0df6475888e9fa2b53045fef83d79e519"
+    },
+    "dissociation": {
+      "dataset_pilot_dissociation_fit/comparison.json": "833afdda1d354ffd5af3a12d82e38f22f1e1314296ce16d3b9cf2540c4b774d8",
+      "dataset_pilot_dissociation_fit/test_predictions.csv": "0aec26f350c4ed3cdeea81151faf5c729b0ff843d2323db72fdc63d2d977792b"
+    },
+    "table": {
+      "dataset_pilot_heat_release_fit/comparison.json": "50b902cf9614b2d50cc832f499ae7976912c35099e389a6b8d5ebf8d170fea8b",
+      "dataset_pilot_heat_release_fit/test_predictions.csv": "bff01f7de4875b1446c8a8880bdeec84a8250325aac0fb526d3283a9405ba6d3"
+    },
+    "edge": {
+      "dataset_pilot_edge_correction/comparison.json": "be68202185ef187e318b87e5ae80937874c204dac9e79d32dd1e3b6d98525ae5",
+      "dataset_pilot_edge_correction/test_predictions.csv": "7d875d7092a653f1ae724ce58663b5e164271f6719caa32d3dc53397b0c1b3c7"
+    }
+  }
+}
