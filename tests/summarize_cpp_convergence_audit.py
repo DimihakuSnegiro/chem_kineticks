@@ -1,5 +1,6 @@
 """Reproducible analysis of C++ results only; no solver or model reimplementation."""
-from pathlib import Path
+import argparse
+from pathlib import Path, PurePosixPath
 import sys
 import json
 
@@ -12,15 +13,26 @@ import matplotlib.pyplot as plt
 from chemar_dataset.analysis import values, trajectory_path, compare_trajectories
 from chemar_dataset.pipeline import read_plan
 from chemar_dataset.storage import atomic_json, read_json, sha256
+from chemar_research.paths import archive_path
 
 PROJECT = Path(__file__).resolve().parents[1]
-ROOT = PROJECT / "output/dataset_convergence_audit"
-PILOT = PROJECT / "output/dataset_pilot_42"
+ARCHIVE = PROJECT / "datasets/raw/dataset_convergence_audit"
+PILOT = PROJECT / "datasets/raw/dataset_pilot_42"
+PILOT_PLAN = PROJECT / "datasets/splits/dataset_pilot_42/plan.jsonl"
 NAMES = ["H2", "OH", "H2O", "O2", "H2O2", "HO2", "H", "O"]
 
 
-def summarize():
-    plan = {e["experiment_id"]: e for e in read_plan(PILOT)}
+def recorded_input(name: str) -> Path:
+    """Translate a provenance filename recorded on the original workstation."""
+    path = PurePosixPath(name.replace("\\", "/"))
+    start = next(i for i, part in enumerate(path.parts)
+                 if part in {"src", "include", "data", "build-cpp17", "build"})
+    return archive_path(PurePosixPath(*path.parts[start:]))
+
+
+def summarize(output: Path, source: Path = ARCHIVE):
+    ROOT = source
+    plan = {e["experiment_id"]: e for e in read_plan(PILOT, plan_path=PILOT_PLAN)}
     report = dict(reference="existing unchanged C++ solver; all chemistry trajectories produced by C++",
                   acceptance_uses_physical_time=True, main_pilot_modified=False,
                   old_pairs=[], ladders=[], nonlinear_isolation=[], step_isolation=[], strict_cap_isolation=[], old_timeouts=[])
@@ -70,7 +82,7 @@ def summarize():
             cases=[dict(case=r["case"],settings=r["settings"],status_counts=r["summary"]["status_counts"],
                         wall_seconds=r["summary"]["last_session"]["wall_seconds"],
                         rows=r["summary"]["successful_rows"]) for r in runs["runs"]])
-        assert all(sha256(PROJECT / p)==digest for p,digest in runs["immutable_sha256"].items())
+        assert all(sha256(recorded_input(p))==digest for p,digest in runs["immutable_sha256"].items())
     original_metadata=read_json(PILOT/"metadata.json")
     assert all(sha256(PILOT/n)==original_metadata["files"][n]["sha256"] for n in ["experiments.parquet","trajectories.parquet"])
     report["immutable_inputs_solver_and_pilot_verified"]=True
@@ -88,10 +100,10 @@ def summarize():
         tested_rtol_range=[1e-9,1e-6],
         exact_solution_error_certified=False,
         completed_cpp_full_runs=30)
-    report["newton_probe_output"]=(PROJECT/"output/convergence_newton_probe_39.txt").read_text(encoding="utf-8")
+    report["newton_probe_output"]=(PROJECT/"notebooks/archive/convergence_newton_probe_39.txt").read_text(encoding="utf-8")
     report["analysis_sha256"]={p.name:sha256(p) for p in [Path(__file__),PROJECT/"chemar_dataset/analysis.py",PROJECT/"tests/cpp_newton_probe.cpp"]}
-    atomic_json(ROOT/"audit_report.json",report)
-    figures=ROOT/"figures";figures.mkdir(exist_ok=True)
+    atomic_json(output/"audit_report.json",report)
+    figures=output/"figures";figures.mkdir(parents=True,exist_ok=True)
     e=plan[39];a=values(trajectory_path(PILOT,e));b=values(trajectory_path(PILOT/"convergence/factor_0.1",e));old=next(r for r in report["old_pairs"] if r["experiment_id"]==39)
     shift=old["ignition_shift_s"];grid=np.union1d(a["time_s"],b["time_s"])
     fig,axes=plt.subplots(1,3,figsize=(14,4))
@@ -108,8 +120,13 @@ def summarize():
         axes[2].loglog([1e-6,1e-7,1e-8],[m["max_temperature_error_K"] for m in adjacent],marker="o",label=f"ID{r['experiment_id']}")
     axes[2].set(xlabel="Coarser rtol",ylabel="Adjacent-level max |ΔT| [K]",title="Fixed Newton tolerance and step cap");axes[2].legend(fontsize=8)
     fig.tight_layout();fig.savefig(figures/"convergence_diagnosis.png",dpi=160);plt.close(fig)
-    print(json.dumps(dict(completed_cpp_runs=30,immutable=True,report=str(ROOT/"audit_report.json"))))
+    print(json.dumps(dict(completed_cpp_runs=30,immutable=True,report=str(output/"audit_report.json"))))
     return report
 
 
-if __name__ == "__main__": summarize()
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--source", type=Path, default=ARCHIVE)
+    parser.add_argument("--output", type=Path, default=PROJECT / "output/convergence_summary")
+    args = parser.parse_args()
+    summarize(args.output, args.source)

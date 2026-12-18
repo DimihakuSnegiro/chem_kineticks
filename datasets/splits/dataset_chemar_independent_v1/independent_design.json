@@ -1,0 +1,2172 @@
+{
+  "baseline": "local_clock_correction",
+  "baseline_manifest_sha256": "33d7515b40048c716c8d77eeb60a538f94ae1e349f775fb44fc53ffb5c051e91",
+  "seed": 20261217,
+  "scipy_version": "1.15.3",
+  "sobol_block": 128,
+  "sobol_scrambled": true,
+  "sobol_count": 100,
+  "boundary_count": 18,
+  "skipped_sobol_indices": [],
+  "parameter_order": [
+    "temperature_K",
+    "density_kg_m3",
+    "equivalence_ratio"
+  ],
+  "parameter_bounds": [
+    [
+      1000.0,
+      1200.0
+    ],
+    [
+      0.15,
+      0.21
+    ],
+    [
+      0.8,
+      1.2
+    ]
+  ],
+  "duplicate_tolerance_normalized": 1e-08,
+  "prior_unique_states": 144,
+  "overlap_sources": [
+    {
+      "plan": "output/dataset_convergence_audit/ladder/rtol_1e-06_nl_0.001/plan.jsonl",
+      "sha256": "17617ca42688b52aba9c8aa153866e48f5a6c317b20f3b90e119594a57788053",
+      "records": 5
+    },
+    {
+      "plan": "output/dataset_convergence_audit/ladder/rtol_1e-07_nl_0.001/plan.jsonl",
+      "sha256": "17617ca42688b52aba9c8aa153866e48f5a6c317b20f3b90e119594a57788053",
+      "records": 5
+    },
+    {
+      "plan": "output/dataset_convergence_audit/ladder/rtol_1e-08_nl_0.001/plan.jsonl",
+      "sha256": "17617ca42688b52aba9c8aa153866e48f5a6c317b20f3b90e119594a57788053",
+      "records": 5
+    },
+    {
+      "plan": "output/dataset_convergence_audit/ladder/rtol_1e-09_nl_0.001/plan.jsonl",
+      "sha256": "17617ca42688b52aba9c8aa153866e48f5a6c317b20f3b90e119594a57788053",
+      "records": 5
+    },
+    {
+      "plan": "output/dataset_convergence_audit/nonlinear/rtol_1e-8_nl_0.0001/plan.jsonl",
+      "sha256": "738ba7b81f892a6c4e1349209c4a9f5f9589987c2062e9ca163e87dda3ae4742",
+      "records": 2
+    },
+    {
+      "plan": "output/dataset_convergence_audit/nonlinear/rtol_1e-8_nl_1e-05/plan.jsonl",
+      "sha256": "738ba7b81f892a6c4e1349209c4a9f5f9589987c2062e9ca163e87dda3ae4742",
+      "records": 2
+    },
+    {
+      "plan": "output/dataset_convergence_audit/step/rtol_1e-7_maxstep_1e-06/plan.jsonl",
+      "sha256": "738ba7b81f892a6c4e1349209c4a9f5f9589987c2062e9ca163e87dda3ae4742",
+      "records": 2
+    },
+    {
+      "plan": "output/dataset_convergence_audit/step/rtol_1e-7_maxstep_1e-07/plan.jsonl",
+      "sha256": "738ba7b81f892a6c4e1349209c4a9f5f9589987c2062e9ca163e87dda3ae4742",
+      "records": 2
+    },
+    {
+      "plan": "output/dataset_convergence_audit/strict_cap/rtol_1e-8_nl_0.001_cap_1e-7/plan.jsonl",
+      "sha256": "738ba7b81f892a6c4e1349209c4a9f5f9589987c2062e9ca163e87dda3ae4742",
+      "records": 2
+    },
+    {
+      "plan": "output/dataset_pilot_42/convergence/factor_0.01/plan.jsonl",
+      "sha256": "17617ca42688b52aba9c8aa153866e48f5a6c317b20f3b90e119594a57788053",
+      "records": 5
+    },
+    {
+      "plan": "output/dataset_pilot_42/convergence/factor_0.1/plan.jsonl",
+      "sha256": "17617ca42688b52aba9c8aa153866e48f5a6c317b20f3b90e119594a57788053",
+      "records": 5
+    },
+    {
+      "plan": "output/dataset_pilot_42/plan.jsonl",
+      "sha256": "659530d5e1f71b4dc425c88e30e64a0070205e16b85d28fb9fec8cc83e9a37bf",
+      "records": 101
+    },
+    {
+      "plan": "output/dataset_pilot_boundary_convergence/rtol_1e-08/plan.jsonl",
+      "sha256": "bc1f0a69ed6a368f12bea88de8595ac2a5f5748037bbebf681d45a1cf4185593",
+      "records": 8
+    },
+    {
+      "plan": "output/dataset_pilot_boundary_convergence/rtol_1e-09/plan.jsonl",
+      "sha256": "bc1f0a69ed6a368f12bea88de8595ac2a5f5748037bbebf681d45a1cf4185593",
+      "records": 8
+    },
+    {
+      "plan": "output/dataset_pilot_edge_study/centers/plan.jsonl",
+      "sha256": "ae2741a8129db90f0c484a0d92a2c5c8b8ad34d50da291f3ee51ede91c7eaf6e",
+      "records": 8
+    },
+    {
+      "plan": "output/dataset_pilot_edge_study/diagnostic_51/plan.jsonl",
+      "sha256": "84ca7beb82cd079fbff97d8243c1170200cd9500b9f7a57214fde348e7fe6aea",
+      "records": 1
+    },
+    {
+      "plan": "output/dataset_pilot_edge_study/grid/plan.jsonl",
+      "sha256": "f114acb76a0df67f01bf878ae6010617d8b490a554fd46ddca60a8554f92873f",
+      "records": 27
+    },
+    {
+      "plan": "output/dataset_reference_final/plan.jsonl",
+      "sha256": "85a470de31f8a1d0594ce4942edb6e6c4c92762b8048320a9df66733c1d9b2b6",
+      "records": 3
+    },
+    {
+      "plan": "output/dataset_reference_smoke/plan.jsonl",
+      "sha256": "85a470de31f8a1d0594ce4942edb6e6c4c92762b8048320a9df66733c1d9b2b6",
+      "records": 3
+    },
+    {
+      "plan": "output/dataset_smoke/plan.jsonl",
+      "sha256": "3f13329f5b67cc67cb3f14fe8efbe5d0ad08d630cfcfd52538cb6e870cb9e1bc",
+      "records": 3
+    },
+    {
+      "plan": "output/dataset_verified/plan.jsonl",
+      "sha256": "3f13329f5b67cc67cb3f14fe8efbe5d0ad08d630cfcfd52538cb6e870cb9e1bc",
+      "records": 3
+    }
+  ],
+  "benchmark_ids": [
+    0,
+    14,
+    28,
+    42,
+    57,
+    71,
+    85,
+    99
+  ],
+  "disk_preflight": {
+    "volume": "C:\\",
+    "free_bytes_before": 199318487040,
+    "estimate_bytes": 15906014966,
+    "budget_bytes": 33959513580,
+    "basis": "output\\dataset_pilot_boundary_convergence\\rtol_1e-08",
+    "sample_count": 8,
+    "settings": {
+      "relative_tolerance": 1e-08,
+      "absolute_tolerance_mol_m3": 1e-13,
+      "nonlinear_tolerance": 0.001,
+      "max_step_s": 1e-06
+    }
+  },
+  "minimum_distance_to_prior_normalized": 0.027107026144103652,
+  "cases": [
+    {
+      "experiment_id": 0,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 0,
+      "parameters": {
+        "temperature_K": 1186.600753851235,
+        "density_kg_m3": 0.1664151668921113,
+        "equivalence_ratio": 0.8138855122029782
+      },
+      "mole_fractions": {
+        "H2": 0.619449339112009,
+        "O2": 0.38055066088799105
+      },
+      "nearest_existing_linf": 0.04828914815444714
+    },
+    {
+      "experiment_id": 1,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 1,
+      "parameters": {
+        "temperature_K": 1056.7601645365357,
+        "density_kg_m3": 0.20480780789628625,
+        "equivalence_ratio": 1.1327305395156144
+      },
+      "mole_fractions": {
+        "H2": 0.6937645325429289,
+        "O2": 0.30623546745707103
+      },
+      "nearest_existing_linf": 0.08709943480600713
+    },
+    {
+      "experiment_id": 2,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 2,
+      "parameters": {
+        "temperature_K": 1012.7919157966971,
+        "density_kg_m3": 0.1625932782702148,
+        "equivalence_ratio": 0.9377886768430471
+      },
+      "mole_fractions": {
+        "H2": 0.6522437489924805,
+        "O2": 0.34775625100751945
+      },
+      "nearest_existing_linf": 0.1061414213066948
+    },
+    {
+      "experiment_id": 3,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 3,
+      "parameters": {
+        "temperature_K": 1142.290805093944,
+        "density_kg_m3": 0.18619099371135234,
+        "equivalence_ratio": 1.0066335961222648
+      },
+      "mole_fractions": {
+        "H2": 0.6681343086422026,
+        "O2": 0.3318656913577975
+      },
+      "nearest_existing_linf": 0.06371342473821995
+    },
+    {
+      "experiment_id": 4,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 4,
+      "parameters": {
+        "temperature_K": 1114.0257043763995,
+        "density_kg_m3": 0.15527922313660383,
+        "equivalence_ratio": 1.1978420428931713
+      },
+      "mole_fractions": {
+        "H2": 0.7055085294342307,
+        "O2": 0.2944914705657693
+      },
+      "nearest_existing_linf": 0.17330843285151787
+    },
+    {
+      "experiment_id": 5,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 5,
+      "parameters": {
+        "temperature_K": 1043.4007545933127,
+        "density_kg_m3": 0.1934393166191876,
+        "equivalence_ratio": 0.8540032017976046
+      },
+      "mole_fractions": {
+        "H2": 0.6307246546121982,
+        "O2": 0.3692753453878019
+      },
+      "nearest_existing_linf": 0.06574079432222074
+    },
+    {
+      "experiment_id": 6,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 6,
+      "parameters": {
+        "temperature_K": 1087.075843848288,
+        "density_kg_m3": 0.17372026657685638,
+        "equivalence_ratio": 1.0723769154399634
+      },
+      "mole_fractions": {
+        "H2": 0.6820100860739894,
+        "O2": 0.3179899139260106
+      },
+      "nearest_existing_linf": 0.10095424347673465
+    },
+    {
+      "experiment_id": 7,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 7,
+      "parameters": {
+        "temperature_K": 1157.0663126185536,
+        "density_kg_m3": 0.1975541916489601,
+        "equivalence_ratio": 0.9785379663109779
+      },
+      "mole_fractions": {
+        "H2": 0.661828095461408,
+        "O2": 0.338171904538592
+      },
+      "nearest_existing_linf": 0.1256732075552428
+    },
+    {
+      "experiment_id": 8,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 8,
+      "parameters": {
+        "temperature_K": 1162.7152014523745,
+        "density_kg_m3": 0.1586428484134376,
+        "equivalence_ratio": 1.0805111728608607
+      },
+      "mole_fractions": {
+        "H2": 0.6836466526870816,
+        "O2": 0.3163533473129185
+      },
+      "nearest_existing_linf": 0.06587486702446843
+    },
+    {
+      "experiment_id": 9,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 9,
+      "parameters": {
+        "temperature_K": 1092.3613797873259,
+        "density_kg_m3": 0.18262325428426265,
+        "equivalence_ratio": 0.9743614573031664
+      },
+      "mole_fractions": {
+        "H2": 0.6608701363405302,
+        "O2": 0.3391298636594698
+      },
+      "nearest_existing_linf": 0.06447139424583437
+    },
+    {
+      "experiment_id": 10,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 10,
+      "parameters": {
+        "temperature_K": 1036.5248441696167,
+        "density_kg_m3": 0.17046638879925013,
+        "equivalence_ratio": 1.155143552646041
+      },
+      "mole_fractions": {
+        "H2": 0.6979113991649478,
+        "O2": 0.3020886008350522
+      },
+      "nearest_existing_linf": 0.08962687186810626
+    },
+    {
+      "experiment_id": 11,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 11,
+      "parameters": {
+        "temperature_K": 1106.829934567213,
+        "density_kg_m3": 0.20824562648311257,
+        "equivalence_ratio": 0.8989939436316491
+      },
+      "mole_fractions": {
+        "H2": 0.6426003112622134,
+        "O2": 0.35739968873778666
+      },
+      "nearest_existing_linf": 0.07892612901944884
+    },
+    {
+      "experiment_id": 12,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 12,
+      "parameters": {
+        "temperature_K": 1137.0487324893475,
+        "density_kg_m3": 0.17728972082957625,
+        "equivalence_ratio": 0.9093476168811322
+      },
+      "mole_fractions": {
+        "H2": 0.6452259229653409,
+        "O2": 0.3547740770346591
+      },
+      "nearest_existing_linf": 0.08924111775801419
+    },
+    {
+      "experiment_id": 13,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 13,
+      "parameters": {
+        "temperature_K": 1007.0873081684113,
+        "density_kg_m3": 0.20150267422199247,
+        "equivalence_ratio": 1.0404911447316407
+      },
+      "mole_fractions": {
+        "H2": 0.6754281894381796,
+        "O2": 0.32457181056182044
+      },
+      "nearest_existing_linf": 0.19433542044764635
+    },
+    {
+      "experiment_id": 14,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 14,
+      "parameters": {
+        "temperature_K": 1063.9978718012571,
+        "density_kg_m3": 0.1518431193754077,
+        "equivalence_ratio": 0.8331529643386603
+      },
+      "mole_fractions": {
+        "H2": 0.6249492643568956,
+        "O2": 0.37505073564310454
+      },
+      "nearest_existing_linf": 0.09278287772765703
+    },
+    {
+      "experiment_id": 15,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 15,
+      "parameters": {
+        "temperature_K": 1193.4224713593721,
+        "density_kg_m3": 0.18938614742830395,
+        "equivalence_ratio": 1.1142965987324716
+      },
+      "mole_fractions": {
+        "H2": 0.6902675751205852,
+        "O2": 0.30973242487941477
+      },
+      "nearest_existing_linf": 0.1310881387351105
+    },
+    {
+      "experiment_id": 16,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 16,
+      "parameters": {
+        "temperature_K": 1195.26496976614,
+        "density_kg_m3": 0.15255485968664287,
+        "equivalence_ratio": 0.9536082312464714
+      },
+      "mole_fractions": {
+        "H2": 0.656028364966502,
+        "O2": 0.34397163503349815
+      },
+      "nearest_existing_linf": 0.18354422143231658
+    },
+    {
+      "experiment_id": 17,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 17,
+      "parameters": {
+        "temperature_K": 1074.6523208916187,
+        "density_kg_m3": 0.18872276555746792,
+        "equivalence_ratio": 1.0974532838910818
+      },
+      "mole_fractions": {
+        "H2": 0.6870018015286817,
+        "O2": 0.3129981984713183
+      },
+      "nearest_existing_linf": 0.07995974440491865
+    },
+    {
+      "experiment_id": 18,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 18,
+      "parameters": {
+        "temperature_K": 1005.8307472616434,
+        "density_kg_m3": 0.1784363794326782,
+        "equivalence_ratio": 0.8789270240813494
+      },
+      "mole_fractions": {
+        "H2": 0.6373992305117789,
+        "O2": 0.36260076948822106
+      },
+      "nearest_existing_linf": 0.14515986418093985
+    },
+    {
+      "experiment_id": 19,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 19,
+      "parameters": {
+        "temperature_K": 1125.8083458989859,
+        "density_kg_m3": 0.20027811711654067,
+        "equivalence_ratio": 1.172771968692541
+      },
+      "mole_fractions": {
+        "H2": 0.7010949433886042,
+        "O2": 0.2989050566113958
+      },
+      "nearest_existing_linf": 0.09943514947793919
+    },
+    {
+      "experiment_id": 20,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 20,
+      "parameters": {
+        "temperature_K": 1105.3551729768515,
+        "density_kg_m3": 0.17119031706824897,
+        "equivalence_ratio": 1.0315573707222938
+      },
+      "mole_fractions": {
+        "H2": 0.6735349197110414,
+        "O2": 0.3264650802889586
+      },
+      "nearest_existing_linf": 0.09610788871515014
+    },
+    {
+      "experiment_id": 21,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 21,
+      "parameters": {
+        "temperature_K": 1025.5026582628489,
+        "density_kg_m3": 0.2075907704606652,
+        "equivalence_ratio": 0.9127185549587011
+      },
+      "mole_fractions": {
+        "H2": 0.6460724620307569,
+        "O2": 0.35392753796924314
+      },
+      "nearest_existing_linf": 0.11243455995779453
+    },
+    {
+      "experiment_id": 22,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 22,
+      "parameters": {
+        "temperature_K": 1094.0314538776875,
+        "density_kg_m3": 0.15981073580682276,
+        "equivalence_ratio": 1.1078008521348237
+      },
+      "mole_fractions": {
+        "H2": 0.6890162115935538,
+        "O2": 0.31098378840644625
+      },
+      "nearest_existing_linf": 0.11473058849333154
+    },
+    {
+      "experiment_id": 23,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 23,
+      "parameters": {
+        "temperature_K": 1173.5420748591423,
+        "density_kg_m3": 0.18141626385971904,
+        "equivalence_ratio": 0.8389619283378125
+      },
+      "mole_fractions": {
+        "H2": 0.6265763877090217,
+        "O2": 0.3734236122909783
+      },
+      "nearest_existing_linf": 0.07535081237134267
+    },
+    {
+      "experiment_id": 24,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 24,
+      "parameters": {
+        "temperature_K": 1155.8097517117858,
+        "density_kg_m3": 0.17438907712697982,
+        "equivalence_ratio": 1.1393241867423058
+      },
+      "mole_fractions": {
+        "H2": 0.6949962648976656,
+        "O2": 0.30500373510233436
+      },
+      "nearest_existing_linf": 0.1366629866227672
+    },
+    {
+      "experiment_id": 25,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 25,
+      "parameters": {
+        "temperature_K": 1075.8354572579265,
+        "density_kg_m3": 0.19684421813115477,
+        "equivalence_ratio": 0.8081744488328696
+      },
+      "mole_fractions": {
+        "H2": 0.6177879789304161,
+        "O2": 0.3822120210695838
+      },
+      "nearest_existing_linf": 0.10023700718198214
+    },
+    {
+      "experiment_id": 26,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 26,
+      "parameters": {
+        "temperature_K": 1045.2432530000806,
+        "density_kg_m3": 0.15650199936702847,
+        "equivalence_ratio": 1.0154698509722948
+      },
+      "mole_fractions": {
+        "H2": 0.6700693189777348,
+        "O2": 0.3299306810222652
+      },
+      "nearest_existing_linf": 0.1266515565537102
+    },
+    {
+      "experiment_id": 27,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 27,
+      "parameters": {
+        "temperature_K": 1124.680153466761,
+        "density_kg_m3": 0.19228721480816602,
+        "equivalence_ratio": 0.9343202196061611
+      },
+      "mole_fractions": {
+        "H2": 0.6514028086857123,
+        "O2": 0.3485971913142876
+      },
+      "nearest_existing_linf": 0.10084838889288339
+    },
+    {
+      "experiment_id": 28,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 28,
+      "parameters": {
+        "temperature_K": 1143.9608791843057,
+        "density_kg_m3": 0.16324269108474254,
+        "equivalence_ratio": 0.8739726975560189
+      },
+      "mole_fractions": {
+        "H2": 0.6360917499384195,
+        "O2": 0.36390825006158045
+      },
+      "nearest_existing_linf": 0.17806731516347218
+    },
+    {
+      "experiment_id": 29,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 29,
+      "parameters": {
+        "temperature_K": 1023.618789203465,
+        "density_kg_m3": 0.1854652845673263,
+        "equivalence_ratio": 1.1801162030547858
+      },
+      "mole_fractions": {
+        "H2": 0.7024015368157867,
+        "O2": 0.29759846318421335
+      },
+      "nearest_existing_linf": 0.06248604610338171
+    },
+    {
+      "experiment_id": 30,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 30,
+      "parameters": {
+        "temperature_K": 1055.2854029461741,
+        "density_kg_m3": 0.16762392411008475,
+        "equivalence_ratio": 0.9993889976292849
+      },
+      "mole_fractions": {
+        "H2": 0.6665308330322816,
+        "O2": 0.33346916696771844
+      },
+      "nearest_existing_linf": 0.12131138512798467
+    },
+    {
+      "experiment_id": 31,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 31,
+      "parameters": {
+        "temperature_K": 1175.578567944467,
+        "density_kg_m3": 0.20364534918218852,
+        "equivalence_ratio": 1.0555326096713542
+      },
+      "mole_fractions": {
+        "H2": 0.6785666871325586,
+        "O2": 0.3214333128674414
+      },
+      "nearest_existing_linf": 0.07622856762916885
+    },
+    {
+      "experiment_id": 32,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 32,
+      "parameters": {
+        "temperature_K": 1180.2768277004361,
+        "density_kg_m3": 0.16148270035162568,
+        "equivalence_ratio": 1.1593876797705889
+      },
+      "mole_fractions": {
+        "H2": 0.6986840350236148,
+        "O2": 0.3013159649763853
+      },
+      "nearest_existing_linf": 0.0951059678135725
+    },
+    {
+      "experiment_id": 33,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 33,
+      "parameters": {
+        "temperature_K": 1050.5840549245477,
+        "density_kg_m3": 0.18730880934745073,
+        "equivalence_ratio": 0.8907440446317196
+      },
+      "mole_fractions": {
+        "H2": 0.6404802149396196,
+        "O2": 0.35951978506038046
+      },
+      "nearest_existing_linf": 0.07879672034451574
+    },
+    {
+      "experiment_id": 34,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 34,
+      "parameters": {
+        "temperature_K": 1018.9695125445724,
+        "density_kg_m3": 0.1657732815295458,
+        "equivalence_ratio": 1.0856344386935235
+      },
+      "mole_fractions": {
+        "H2": 0.684668806505002,
+        "O2": 0.315331193494998
+      },
+      "nearest_existing_linf": 0.05093163464855932
+    },
+    {
+      "experiment_id": 35,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 35,
+      "parameters": {
+        "temperature_K": 1148.613172583282,
+        "density_kg_m3": 0.2054568160884082,
+        "equivalence_ratio": 0.9669909115880728
+      },
+      "mole_fractions": {
+        "H2": 0.6591662592791858,
+        "O2": 0.3408337407208141
+      },
+      "nearest_existing_linf": 0.03865793452386468
+    },
+    {
+      "experiment_id": 36,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 36,
+      "parameters": {
+        "temperature_K": 1120.2506182715297,
+        "density_kg_m3": 0.17260416688397526,
+        "equivalence_ratio": 0.825777529552579
+      },
+      "mole_fractions": {
+        "H2": 0.6228628190970026,
+        "O2": 0.37713718090299747
+      },
+      "nearest_existing_linf": 0.11177322835175796
+    },
+    {
+      "experiment_id": 37,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 37,
+      "parameters": {
+        "temperature_K": 1049.6758287772536,
+        "density_kg_m3": 0.1986628234013915,
+        "equivalence_ratio": 1.1194271378219127
+      },
+      "mole_fractions": {
+        "H2": 0.6912488445312291,
+        "O2": 0.30875115546877085
+      },
+      "nearest_existing_linf": 0.051677756009596565
+    },
+    {
+      "experiment_id": 38,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 38,
+      "parameters": {
+        "temperature_K": 1080.8022806420922,
+        "density_kg_m3": 0.15463193044066428,
+        "equivalence_ratio": 0.9010934963822365
+      },
+      "mole_fractions": {
+        "H2": 0.6431358783043031,
+        "O2": 0.356864121695697
+      },
+      "nearest_existing_linf": 0.07095402756689057
+    },
+    {
+      "experiment_id": 39,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 39,
+      "parameters": {
+        "temperature_K": 1150.8398639038205,
+        "density_kg_m3": 0.19407925536856055,
+        "equivalence_ratio": 1.044743212684989
+      },
+      "mole_fractions": {
+        "H2": 0.6763216074399012,
+        "O2": 0.3236783925600988
+      },
+      "nearest_existing_linf": 0.06775760288191679
+    },
+    {
+      "experiment_id": 40,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 40,
+      "parameters": {
+        "temperature_K": 1169.0393183380365,
+        "density_kg_m3": 0.16924059905111788,
+        "equivalence_ratio": 0.9459465045481921
+      },
+      "mole_fractions": {
+        "H2": 0.6542057410649279,
+        "O2": 0.34579425893507215
+      },
+      "nearest_existing_linf": 0.09455143464226695
+    },
+    {
+      "experiment_id": 41,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 41,
+      "parameters": {
+        "temperature_K": 1098.5372986644506,
+        "density_kg_m3": 0.20947894318029284,
+        "equivalence_ratio": 1.0022854529321195
+      },
+      "mole_fractions": {
+        "H2": 0.6671737724517576,
+        "O2": 0.3328262275482424
+      },
+      "nearest_existing_linf": 0.12962684639279642
+    },
+    {
+      "experiment_id": 42,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 42,
+      "parameters": {
+        "temperature_K": 1030.3474381566048,
+        "density_kg_m3": 0.1578857516683638,
+        "equivalence_ratio": 0.8213602885603906
+      },
+      "mole_fractions": {
+        "H2": 0.6216020684678323,
+        "O2": 0.37839793153216766
+      },
+      "nearest_existing_linf": 0.06929843824775163
+    },
+    {
+      "experiment_id": 43,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 43,
+      "parameters": {
+        "temperature_K": 1100.5073763430119,
+        "density_kg_m3": 0.18338776398450135,
+        "equivalence_ratio": 1.1276991304010153
+      },
+      "mole_fractions": {
+        "H2": 0.6928179227589712,
+        "O2": 0.30718207724102875
+      },
+      "nearest_existing_linf": 0.08817903721576026
+    },
+    {
+      "experiment_id": 44,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 44,
+      "parameters": {
+        "temperature_K": 1130.8240093290806,
+        "density_kg_m3": 0.1506080885231495,
+        "equivalence_ratio": 1.0673496294766665
+      },
+      "mole_fractions": {
+        "H2": 0.6809901309850384,
+        "O2": 0.31900986901496164
+      },
+      "nearest_existing_linf": 0.07516963316808384
+    },
+    {
+      "experiment_id": 45,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 45,
+      "parameters": {
+        "temperature_K": 1000.8120432496071,
+        "density_kg_m3": 0.19061388513073324,
+        "equivalence_ratio": 0.9860047094523907
+      },
+      "mole_fractions": {
+        "H2": 0.6635273113069369,
+        "O2": 0.3364726886930631
+      },
+      "nearest_existing_linf": 0.13632999580884203
+    },
+    {
+      "experiment_id": 46,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 46,
+      "parameters": {
+        "temperature_K": 1070.2716257423162,
+        "density_kg_m3": 0.17652349742129445,
+        "equivalence_ratio": 1.1934988811612128
+      },
+      "mole_fractions": {
+        "H2": 0.7047532740871044,
+        "O2": 0.29524672591289564
+      },
+      "nearest_existing_linf": 0.07242210922055525
+    },
+    {
+      "experiment_id": 47,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 47,
+      "parameters": {
+        "temperature_K": 1199.648729339242,
+        "density_kg_m3": 0.20226171936839818,
+        "equivalence_ratio": 0.8621538545936347
+      },
+      "mole_fractions": {
+        "H2": 0.6329342692722748,
+        "O2": 0.36706573072772514
+      },
+      "nearest_existing_linf": 0.10550264581468172
+    },
+    {
+      "experiment_id": 48,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 48,
+      "parameters": {
+        "temperature_K": 1188.9897018671036,
+        "density_kg_m3": 0.17907806541770696,
+        "equivalence_ratio": 1.0198135253041982
+      },
+      "mole_fractions": {
+        "H2": 0.6710122711271946,
+        "O2": 0.3289877288728053
+      },
+      "nearest_existing_linf": 0.10412803833504725
+    },
+    {
+      "experiment_id": 49,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 49,
+      "parameters": {
+        "temperature_K": 1068.427600711584,
+        "density_kg_m3": 0.1996289095468819,
+        "equivalence_ratio": 0.9261699125170708
+      },
+      "mole_fractions": {
+        "H2": 0.6494106378127542,
+        "O2": 0.3505893621872458
+      },
+      "nearest_existing_linf": 0.10017552152290249
+    },
+    {
+      "experiment_id": 50,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 50,
+      "parameters": {
+        "temperature_K": 1012.0570082217455,
+        "density_kg_m3": 0.1536653526686132,
+        "equivalence_ratio": 1.1443509124219418
+      },
+      "mole_fractions": {
+        "H2": 0.6959286511030928,
+        "O2": 0.30407134889690723
+      },
+      "nearest_existing_linf": 0.053648862049229216
+    },
+    {
+      "experiment_id": 51,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 51,
+      "parameters": {
+        "temperature_K": 1132.0820968598127,
+        "density_kg_m3": 0.18760486498475074,
+        "equivalence_ratio": 0.800707407668233
+      },
+      "mole_fractions": {
+        "H2": 0.6155937937676962,
+        "O2": 0.38440620623230376
+      },
+      "nearest_existing_linf": 0.11356048648067696
+    },
+    {
+      "experiment_id": 52,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 52,
+      "parameters": {
+        "temperature_K": 1111.531088873744,
+        "density_kg_m3": 0.1604580007866025,
+        "equivalence_ratio": 0.9919147338718176
+      },
+      "mole_fractions": {
+        "H2": 0.6648602037045376,
+        "O2": 0.3351397962954625
+      },
+      "nearest_existing_linf": 0.027107026144103652
+    },
+    {
+      "experiment_id": 53,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 53,
+      "parameters": {
+        "temperature_K": 1031.8267781287432,
+        "density_kg_m3": 0.18077629739418624,
+        "equivalence_ratio": 1.0605643644928933
+      },
+      "mole_fractions": {
+        "H2": 0.6796030901535577,
+        "O2": 0.32039690984644226
+      },
+      "nearest_existing_linf": 0.12100155188989536
+    },
+    {
+      "experiment_id": 54,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 54,
+      "parameters": {
+        "temperature_K": 1087.7088986337185,
+        "density_kg_m3": 0.1723062746040523,
+        "equivalence_ratio": 0.8658143095672131
+      },
+      "mole_fractions": {
+        "H2": 0.6339180249484753,
+        "O2": 0.36608197505152473
+      },
+      "nearest_existing_linf": 0.0991614001507784
+    },
+    {
+      "experiment_id": 55,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 55,
+      "parameters": {
+        "temperature_K": 1167.3646658658981,
+        "density_kg_m3": 0.20648199655115604,
+        "equivalence_ratio": 1.1844640482217073
+      },
+      "mole_fractions": {
+        "H2": 0.7031696814616785,
+        "O2": 0.29683031853832154
+      },
+      "nearest_existing_linf": 0.11315920257901968
+    },
+    {
+      "experiment_id": 56,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 56,
+      "parameters": {
+        "temperature_K": 1162.084828875959,
+        "density_kg_m3": 0.1572591828368604,
+        "equivalence_ratio": 0.8871813949197531
+      },
+      "mole_fractions": {
+        "H2": 0.6395568727845254,
+        "O2": 0.36044312721547456
+      },
+      "nearest_existing_linf": 0.14992781247858367
+    },
+    {
+      "experiment_id": 57,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 57,
+      "parameters": {
+        "temperature_K": 1082.0603681728244,
+        "density_kg_m3": 0.19152279183268545,
+        "equivalence_ratio": 1.1685203179717063
+      },
+      "mole_fractions": {
+        "H2": 0.7003332865566707,
+        "O2": 0.2996667134433293
+      },
+      "nearest_existing_linf": 0.06183797481604303
+    },
+    {
+      "experiment_id": 58,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 58,
+      "parameters": {
+        "temperature_K": 1039.0168013051152,
+        "density_kg_m3": 0.17561506804078816,
+        "equivalence_ratio": 0.9609834633767604
+      },
+      "mole_fractions": {
+        "H2": 0.6577647779500846,
+        "O2": 0.34223522204991536
+      },
+      "nearest_existing_linf": 0.08002263307869073
+    },
+    {
+      "experiment_id": 59,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 59,
+      "parameters": {
+        "temperature_K": 1118.4065932407975,
+        "density_kg_m3": 0.19561110259965062,
+        "equivalence_ratio": 1.0923222798854113
+      },
+      "mole_fractions": {
+        "H2": 0.6859932148685494,
+        "O2": 0.3140067851314507
+      },
+      "nearest_existing_linf": 0.06791316395971658
+    },
+    {
+      "experiment_id": 60,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 60,
+      "parameters": {
+        "temperature_K": 1137.7847725525498,
+        "density_kg_m3": 0.1683902914635837,
+        "equivalence_ratio": 1.1026778366416692
+      },
+      "mole_fractions": {
+        "H2": 0.6880221410887388,
+        "O2": 0.31197785891126123
+      },
+      "nearest_existing_linf": 0.09755080563604018
+    },
+    {
+      "experiment_id": 61,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 61,
+      "parameters": {
+        "temperature_K": 1017.294860072434,
+        "density_kg_m3": 0.20288644798099995,
+        "equivalence_ratio": 0.8463328912854196
+      },
+      "mole_fractions": {
+        "H2": 0.628620823841998,
+        "O2": 0.37137917615800203
+      },
+      "nearest_existing_linf": 0.053529599225409646
+    },
+    {
+      "experiment_id": 62,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 62,
+      "parameters": {
+        "temperature_K": 1061.6077674552798,
+        "density_kg_m3": 0.16447775144129992,
+        "equivalence_ratio": 1.0273130409419537
+      },
+      "mole_fractions": {
+        "H2": 0.6726276888910537,
+        "O2": 0.3273723111089462
+      },
+      "nearest_existing_linf": 0.12952347348770665
+    },
+    {
+      "experiment_id": 63,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 63,
+      "parameters": {
+        "temperature_K": 1181.7561676725745,
+        "density_kg_m3": 0.18423757636919616,
+        "equivalence_ratio": 0.9209679890424013
+      },
+      "mole_fractions": {
+        "H2": 0.6481271894541741,
+        "O2": 0.3518728105458258
+      },
+      "nearest_existing_linf": 0.10202804697072848
+    },
+    {
+      "experiment_id": 64,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 64,
+      "parameters": {
+        "temperature_K": 1183.195886388421,
+        "density_kg_m3": 0.1540821523591876,
+        "equivalence_ratio": 1.0408527705818416
+      },
+      "mole_fractions": {
+        "H2": 0.6755043638522356,
+        "O2": 0.32449563614776444
+      },
+      "nearest_existing_linf": 0.15488735685089072
+    },
+    {
+      "experiment_id": 65,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 65,
+      "parameters": {
+        "temperature_K": 1059.3868102878332,
+        "density_kg_m3": 0.19470318334177136,
+        "equivalence_ratio": 0.9096970476210118
+      },
+      "mole_fractions": {
+        "H2": 0.6453138631142101,
+        "O2": 0.35468613688578987
+      },
+      "nearest_existing_linf": 0.037983332565058925
+    },
+    {
+      "experiment_id": 66,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 66,
+      "parameters": {
+        "temperature_K": 1016.3919761776924,
+        "density_kg_m3": 0.17316675430163742,
+        "equivalence_ratio": 1.1170477390289306
+      },
+      "mole_fractions": {
+        "H2": 0.6907945338087174,
+        "O2": 0.30920546619128264
+      },
+      "nearest_existing_linf": 0.062009047538150536
+    },
+    {
+      "experiment_id": 67,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 67,
+      "parameters": {
+        "temperature_K": 1139.4689179956913,
+        "density_kg_m3": 0.19805536687374115,
+        "equivalence_ratio": 0.8358919333666563
+      },
+      "mole_fractions": {
+        "H2": 0.6257182280157034,
+        "O2": 0.3742817719842966
+      },
+      "nearest_existing_linf": 0.06061454500249641
+    },
+    {
+      "experiment_id": 68,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 68,
+      "parameters": {
+        "temperature_K": 1116.6718043386936,
+        "density_kg_m3": 0.16544414553791284,
+        "equivalence_ratio": 0.9692879024893045
+      },
+      "mole_fractions": {
+        "H2": 0.6596990969891691,
+        "O2": 0.3403009030108309
+      },
+      "nearest_existing_linf": 0.07596856847280434
+    },
+    {
+      "experiment_id": 69,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 69,
+      "parameters": {
+        "temperature_K": 1039.9703279137611,
+        "density_kg_m3": 0.20582897404208778,
+        "equivalence_ratio": 1.0754498369991778
+      },
+      "mole_fractions": {
+        "H2": 0.6826303267437763,
+        "O2": 0.3173696732562237
+      },
+      "nearest_existing_linf": 0.11043009617058486
+    },
+    {
+      "experiment_id": 70,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 70,
+      "parameters": {
+        "temperature_K": 1084.2345025390387,
+        "density_kg_m3": 0.16179901091381907,
+        "equivalence_ratio": 0.8946558505296708
+      },
+      "mole_fractions": {
+        "H2": 0.6414886154099544,
+        "O2": 0.35851138459004567
+      },
+      "nearest_existing_linf": 0.09246134798919364
+    },
+    {
+      "experiment_id": 71,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 71,
+      "parameters": {
+        "temperature_K": 1160.6919322162867,
+        "density_kg_m3": 0.18692016385495663,
+        "equivalence_ratio": 1.1508177023380994
+      },
+      "mole_fractions": {
+        "H2": 0.6971197974847035,
+        "O2": 0.3028802025152965
+      },
+      "nearest_existing_linf": 0.0763660383193987
+    },
+    {
+      "experiment_id": 72,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 72,
+      "parameters": {
+        "temperature_K": 1166.3160489872098,
+        "density_kg_m3": 0.1770732674561441,
+        "equivalence_ratio": 0.8519570026546717
+      },
+      "mole_fractions": {
+        "H2": 0.6301657530393263,
+        "O2": 0.3698342469606737
+      },
+      "nearest_existing_linf": 0.027865800972308508
+    },
+    {
+      "experiment_id": 73,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 73,
+      "parameters": {
+        "temperature_K": 1089.538753964007,
+        "density_kg_m3": 0.20163778334856033,
+        "equivalence_ratio": 1.1958080388605594
+      },
+      "mole_fractions": {
+        "H2": 0.7051553073566287,
+        "O2": 0.2948446926433714
+      },
+      "nearest_existing_linf": 0.13178462311265904
+    },
+    {
+      "experiment_id": 74,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 74,
+      "parameters": {
+        "temperature_K": 1033.1192379817367,
+        "density_kg_m3": 0.1500454930588603,
+        "equivalence_ratio": 0.9774225652217865
+      },
+      "mole_fractions": {
+        "H2": 0.661572787792813,
+        "O2": 0.3384272122071869
+      },
+      "nearest_existing_linf": 0.20886765679056665
+    },
+    {
+      "experiment_id": 75,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 75,
+      "parameters": {
+        "temperature_K": 1109.4573674723506,
+        "density_kg_m3": 0.19122133361175656,
+        "equivalence_ratio": 1.071273685619235
+      },
+      "mole_fractions": {
+        "H2": 0.681786817550533,
+        "O2": 0.31821318244946695
+      },
+      "nearest_existing_linf": 0.08672920710655851
+    },
+    {
+      "experiment_id": 76,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 76,
+      "parameters": {
+        "temperature_K": 1134.2066524550319,
+        "density_kg_m3": 0.1582148796133697,
+        "equivalence_ratio": 1.1363148335367441
+      },
+      "mole_fractions": {
+        "H2": 0.6944353312991144,
+        "O2": 0.3055646687008856
+      },
+      "nearest_existing_linf": 0.13268179743270325
+    },
+    {
+      "experiment_id": 77,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 77,
+      "parameters": {
+        "temperature_K": 1010.7137149199843,
+        "density_kg_m3": 0.18301559798419476,
+        "equivalence_ratio": 0.8174575872719289
+      },
+      "mole_fractions": {
+        "H2": 0.620481141229484,
+        "O2": 0.379518858770516
+      },
+      "nearest_existing_linf": 0.15710483063641018
+    },
+    {
+      "experiment_id": 78,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 78,
+      "parameters": {
+        "temperature_K": 1066.6447589173913,
+        "density_kg_m3": 0.16892428044229746,
+        "equivalence_ratio": 1.012412115931511
+      },
+      "mole_fractions": {
+        "H2": 0.6694022781667254,
+        "O2": 0.3305977218332747
+      },
+      "nearest_existing_linf": 0.1184305186116717
+    },
+    {
+      "experiment_id": 79,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 79,
+      "parameters": {
+        "temperature_K": 1189.9913059547544,
+        "density_kg_m3": 0.2098675806261599,
+        "equivalence_ratio": 0.9435549538582564
+      },
+      "mole_fractions": {
+        "H2": 0.6536328605546836,
+        "O2": 0.34636713944531644
+      },
+      "nearest_existing_linf": 0.1688519844735059
+    },
+    {
+      "experiment_id": 80,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 80,
+      "parameters": {
+        "temperature_K": 1197.9144325479865,
+        "density_kg_m3": 0.1719194675423205,
+        "equivalence_ratio": 1.1758391808718442
+      },
+      "mole_fractions": {
+        "H2": 0.7016420157094798,
+        "O2": 0.29835798429052024
+      },
+      "nearest_existing_linf": 0.11759242154266869
+    },
+    {
+      "experiment_id": 81,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 81,
+      "parameters": {
+        "temperature_K": 1071.2246848270297,
+        "density_kg_m3": 0.20679648343473672,
+        "equivalence_ratio": 0.8696834325790406
+      },
+      "mole_fractions": {
+        "H2": 0.6349521443370847,
+        "O2": 0.3650478556629153
+      },
+      "nearest_existing_linf": 0.08619010094567442
+    },
+    {
+      "experiment_id": 82,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 82,
+      "parameters": {
+        "temperature_K": 1002.9859008267522,
+        "density_kg_m3": 0.1608319967240095,
+        "equivalence_ratio": 1.0504224456846714
+      },
+      "mole_fractions": {
+        "H2": 0.6775072488200475,
+        "O2": 0.3224927511799524
+      },
+      "nearest_existing_linf": 0.08574026365023713
+    },
+    {
+      "experiment_id": 83,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 83,
+      "parameters": {
+        "temperature_K": 1129.4314140453935,
+        "density_kg_m3": 0.18044533727690576,
+        "equivalence_ratio": 0.994266614690423
+      },
+      "mole_fractions": {
+        "H2": 0.6653876924744194,
+        "O2": 0.3346123075255805
+      },
+      "nearest_existing_linf": 0.12305637676521303
+    },
+    {
+      "experiment_id": 84,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 84,
+      "parameters": {
+        "temperature_K": 1101.9477540627122,
+        "density_kg_m3": 0.15305607246235012,
+        "equivalence_ratio": 0.8108645897358656
+      },
+      "mole_fractions": {
+        "H2": 0.6185723499474892,
+        "O2": 0.3814276500525109
+      },
+      "nearest_existing_linf": 0.1766813946699904
+    },
+    {
+      "experiment_id": 85,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 85,
+      "parameters": {
+        "temperature_K": 1028.1257988885045,
+        "density_kg_m3": 0.18816929083317518,
+        "equivalence_ratio": 1.142026498913765
+      },
+      "mole_fractions": {
+        "H2": 0.6954982149613539,
+        "O2": 0.30450178503864617
+      },
+      "nearest_existing_linf": 0.08593669034851303
+    },
+    {
+      "experiment_id": 86,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 86,
+      "parameters": {
+        "temperature_K": 1097.6343048736453,
+        "density_kg_m3": 0.17970016926527022,
+        "equivalence_ratio": 0.9347184784710407
+      },
+      "mole_fractions": {
+        "H2": 0.6514995746532498,
+        "O2": 0.34850042534675024
+      },
+      "nearest_existing_linf": 0.07801794197931616
+    },
+    {
+      "experiment_id": 87,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 87,
+      "parameters": {
+        "temperature_K": 1170.723550580442,
+        "density_kg_m3": 0.19908096944913267,
+        "equivalence_ratio": 1.0158803049474954
+      },
+      "mole_fractions": {
+        "H2": 0.6701586541047394,
+        "O2": 0.32984134589526065
+      },
+      "nearest_existing_linf": 0.11004249598097882
+    },
+    {
+      "experiment_id": 88,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 88,
+      "parameters": {
+        "temperature_K": 1152.9641181230545,
+        "density_kg_m3": 0.16486456476151942,
+        "equivalence_ratio": 0.9186313163489104
+      },
+      "mole_fractions": {
+        "H2": 0.6475476085732865,
+        "O2": 0.35245239142671353
+      },
+      "nearest_existing_linf": 0.11713176580975981
+    },
+    {
+      "experiment_id": 89,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 89,
+      "parameters": {
+        "temperature_K": 1079.4592641294003,
+        "density_kg_m3": 0.18392309574410318,
+        "equivalence_ratio": 1.0374823749065398
+      },
+      "mole_fractions": {
+        "H2": 0.6747930199652572,
+        "O2": 0.3252069800347428
+      },
+      "nearest_existing_linf": 0.049878544089824284
+    },
+    {
+      "experiment_id": 90,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 90,
+      "parameters": {
+        "temperature_K": 1047.8934545069933,
+        "density_kg_m3": 0.1680163017846644,
+        "equivalence_ratio": 0.8423875190317631
+      },
+      "mole_fractions": {
+        "H2": 0.6275293140682358,
+        "O2": 0.3724706859317642
+      },
+      "nearest_existing_linf": 0.07929355296879886
+    },
+    {
+      "experiment_id": 91,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 91,
+      "parameters": {
+        "temperature_K": 1121.251730248332,
+        "density_kg_m3": 0.20321741435676813,
+        "equivalence_ratio": 1.1112386617809533
+      },
+      "mole_fractions": {
+        "H2": 0.6896797402767545,
+        "O2": 0.3103202597232455
+      },
+      "nearest_existing_linf": 0.11689289779658318
+    },
+    {
+      "experiment_id": 92,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 92,
+      "parameters": {
+        "temperature_K": 1147.5644689053297,
+        "density_kg_m3": 0.17622435450553894,
+        "equivalence_ratio": 1.0962035696953536
+      },
+      "mole_fractions": {
+        "H2": 0.6867567461364414,
+        "O2": 0.31324325386355856
+      },
+      "nearest_existing_linf": 0.09848793309620074
+    },
+    {
+      "experiment_id": 93,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 93,
+      "parameters": {
+        "temperature_K": 1020.7994777709246,
+        "density_kg_m3": 0.1950466830097139,
+        "equivalence_ratio": 0.95234634578228
+      },
+      "mole_fractions": {
+        "H2": 0.6557295018147451,
+        "O2": 0.3442704981852549
+      },
+      "nearest_existing_linf": 0.07413675173170475
+    },
+    {
+      "experiment_id": 94,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 94,
+      "parameters": {
+        "temperature_K": 1051.8771968781948,
+        "density_kg_m3": 0.15663708524778486,
+        "equivalence_ratio": 1.1708844490349293
+      },
+      "mole_fractions": {
+        "H2": 0.700757284389839,
+        "O2": 0.2992427156101611
+      },
+      "nearest_existing_linf": 0.13743410463950567
+    },
+    {
+      "experiment_id": 95,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 95,
+      "parameters": {
+        "temperature_K": 1178.202447295189,
+        "density_kg_m3": 0.1920707381889224,
+        "equivalence_ratio": 0.8770273093134165
+      },
+      "mole_fractions": {
+        "H2": 0.6368989949449156,
+        "O2": 0.3631010050550843
+      },
+      "nearest_existing_linf": 0.10898626012559309
+    },
+    {
+      "experiment_id": 96,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 96,
+      "parameters": {
+        "temperature_K": 1176.8735099583864,
+        "density_kg_m3": 0.1742846861667931,
+        "equivalence_ratio": 0.9824478663504124
+      },
+      "mole_fractions": {
+        "H2": 0.6627200110376004,
+        "O2": 0.33727998896239963
+      },
+      "nearest_existing_linf": 0.11177202694084293
+    },
+    {
+      "experiment_id": 97,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 97,
+      "parameters": {
+        "temperature_K": 1053.2091986387968,
+        "density_kg_m3": 0.19694490518420935,
+        "equivalence_ratio": 1.063805029168725
+      },
+      "mole_fractions": {
+        "H2": 0.6802670469311728,
+        "O2": 0.31973295306882726
+      },
+      "nearest_existing_linf": 0.13257750173448735
+    },
+    {
+      "experiment_id": 98,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 98,
+      "parameters": {
+        "temperature_K": 1022.5680708885193,
+        "density_kg_m3": 0.15473127678036688,
+        "equivalence_ratio": 0.8562990497797728
+      },
+      "mole_fractions": {
+        "H2": 0.6313497380380921,
+        "O2": 0.3686502619619079
+      },
+      "nearest_existing_linf": 0.06739613301535223
+    },
+    {
+      "experiment_id": 99,
+      "split": "test",
+      "kind": "sobol",
+      "group": "sobol",
+      "sobol_index": 99,
+      "parameters": {
+        "temperature_K": 1145.7928352057934,
+        "density_kg_m3": 0.19406141420826314,
+        "equivalence_ratio": 1.18765629529953
+      },
+      "mole_fractions": {
+        "H2": 0.7037311439582794,
+        "O2": 0.29626885604172065
+      },
+      "nearest_existing_linf": 0.05867989277816965
+    },
+    {
+      "experiment_id": 100,
+      "split": "test",
+      "kind": "face_center",
+      "group": "boundary",
+      "sobol_index": null,
+      "parameters": {
+        "temperature_K": 1000.0,
+        "density_kg_m3": 0.18,
+        "equivalence_ratio": 1.0
+      },
+      "mole_fractions": {
+        "H2": 0.6666666666666666,
+        "O2": 0.3333333333333333
+      },
+      "nearest_existing_linf": 0.15659422634691916
+    },
+    {
+      "experiment_id": 101,
+      "split": "test",
+      "kind": "face_center",
+      "group": "boundary",
+      "sobol_index": null,
+      "parameters": {
+        "temperature_K": 1100.0,
+        "density_kg_m3": 0.15,
+        "equivalence_ratio": 1.0
+      },
+      "mole_fractions": {
+        "H2": 0.6666666666666666,
+        "O2": 0.3333333333333333
+      },
+      "nearest_existing_linf": 0.053652816799994174
+    },
+    {
+      "experiment_id": 102,
+      "split": "test",
+      "kind": "face_center",
+      "group": "boundary",
+      "sobol_index": null,
+      "parameters": {
+        "temperature_K": 1100.0,
+        "density_kg_m3": 0.18,
+        "equivalence_ratio": 0.8
+      },
+      "mole_fractions": {
+        "H2": 0.6153846153846154,
+        "O2": 0.3846153846153846
+      },
+      "nearest_existing_linf": 0.21302631970940633
+    },
+    {
+      "experiment_id": 103,
+      "split": "test",
+      "kind": "face_center",
+      "group": "boundary",
+      "sobol_index": null,
+      "parameters": {
+        "temperature_K": 1100.0,
+        "density_kg_m3": 0.18,
+        "equivalence_ratio": 1.2
+      },
+      "mole_fractions": {
+        "H2": 0.7058823529411765,
+        "O2": 0.29411764705882354
+      },
+      "nearest_existing_linf": 0.1440061720847916
+    },
+    {
+      "experiment_id": 104,
+      "split": "test",
+      "kind": "face_center",
+      "group": "boundary",
+      "sobol_index": null,
+      "parameters": {
+        "temperature_K": 1100.0,
+        "density_kg_m3": 0.21,
+        "equivalence_ratio": 1.0
+      },
+      "mole_fractions": {
+        "H2": 0.6666666666666666,
+        "O2": 0.3333333333333333
+      },
+      "nearest_existing_linf": 0.138311126721249
+    },
+    {
+      "experiment_id": 105,
+      "split": "test",
+      "kind": "face_center",
+      "group": "boundary",
+      "sobol_index": null,
+      "parameters": {
+        "temperature_K": 1200.0,
+        "density_kg_m3": 0.18,
+        "equivalence_ratio": 1.0
+      },
+      "mole_fractions": {
+        "H2": 0.6666666666666666,
+        "O2": 0.3333333333333333
+      },
+      "nearest_existing_linf": 0.08876246196349669
+    },
+    {
+      "experiment_id": 106,
+      "split": "test",
+      "kind": "edge_midpoint",
+      "group": "boundary",
+      "sobol_index": null,
+      "parameters": {
+        "temperature_K": 1000.0,
+        "density_kg_m3": 0.15,
+        "equivalence_ratio": 1.0
+      },
+      "mole_fractions": {
+        "H2": 0.6666666666666666,
+        "O2": 0.3333333333333333
+      },
+      "nearest_existing_linf": 0.2119563908438704
+    },
+    {
+      "experiment_id": 107,
+      "split": "test",
+      "kind": "edge_midpoint",
+      "group": "boundary",
+      "sobol_index": null,
+      "parameters": {
+        "temperature_K": 1000.0,
+        "density_kg_m3": 0.18,
+        "equivalence_ratio": 0.8
+      },
+      "mole_fractions": {
+        "H2": 0.6153846153846154,
+        "O2": 0.3846153846153846
+      },
+      "nearest_existing_linf": 0.20074879881623214
+    },
+    {
+      "experiment_id": 108,
+      "split": "test",
+      "kind": "edge_midpoint",
+      "group": "boundary",
+      "sobol_index": null,
+      "parameters": {
+        "temperature_K": 1000.0,
+        "density_kg_m3": 0.18,
+        "equivalence_ratio": 1.2
+      },
+      "mole_fractions": {
+        "H2": 0.7058823529411765,
+        "O2": 0.29411764705882354
+      },
+      "nearest_existing_linf": 0.13312366641382023
+    },
+    {
+      "experiment_id": 109,
+      "split": "test",
+      "kind": "edge_midpoint",
+      "group": "boundary",
+      "sobol_index": null,
+      "parameters": {
+        "temperature_K": 1000.0,
+        "density_kg_m3": 0.21,
+        "equivalence_ratio": 1.0
+      },
+      "mole_fractions": {
+        "H2": 0.6666666666666666,
+        "O2": 0.3333333333333333
+      },
+      "nearest_existing_linf": 0.261564250484023
+    },
+    {
+      "experiment_id": 110,
+      "split": "test",
+      "kind": "edge_midpoint",
+      "group": "boundary",
+      "sobol_index": null,
+      "parameters": {
+        "temperature_K": 1100.0,
+        "density_kg_m3": 0.15,
+        "equivalence_ratio": 0.8
+      },
+      "mole_fractions": {
+        "H2": 0.6153846153846154,
+        "O2": 0.3846153846153846
+      },
+      "nearest_existing_linf": 0.19584097968912717
+    },
+    {
+      "experiment_id": 111,
+      "split": "test",
+      "kind": "edge_midpoint",
+      "group": "boundary",
+      "sobol_index": null,
+      "parameters": {
+        "temperature_K": 1100.0,
+        "density_kg_m3": 0.15,
+        "equivalence_ratio": 1.2
+      },
+      "mole_fractions": {
+        "H2": 0.7058823529411765,
+        "O2": 0.29411764705882354
+      },
+      "nearest_existing_linf": 0.13875004942234592
+    },
+    {
+      "experiment_id": 112,
+      "split": "test",
+      "kind": "edge_midpoint",
+      "group": "boundary",
+      "sobol_index": null,
+      "parameters": {
+        "temperature_K": 1100.0,
+        "density_kg_m3": 0.21,
+        "equivalence_ratio": 0.8
+      },
+      "mole_fractions": {
+        "H2": 0.6153846153846154,
+        "O2": 0.3846153846153846
+      },
+      "nearest_existing_linf": 0.14096390962153466
+    },
+    {
+      "experiment_id": 113,
+      "split": "test",
+      "kind": "edge_midpoint",
+      "group": "boundary",
+      "sobol_index": null,
+      "parameters": {
+        "temperature_K": 1100.0,
+        "density_kg_m3": 0.21,
+        "equivalence_ratio": 1.2
+      },
+      "mole_fractions": {
+        "H2": 0.7058823529411765,
+        "O2": 0.29411764705882354
+      },
+      "nearest_existing_linf": 0.1050104477510333
+    },
+    {
+      "experiment_id": 114,
+      "split": "test",
+      "kind": "edge_midpoint",
+      "group": "boundary",
+      "sobol_index": null,
+      "parameters": {
+        "temperature_K": 1200.0,
+        "density_kg_m3": 0.15,
+        "equivalence_ratio": 1.0
+      },
+      "mole_fractions": {
+        "H2": 0.6666666666666666,
+        "O2": 0.3333333333333333
+      },
+      "nearest_existing_linf": 0.226125216209698
+    },
+    {
+      "experiment_id": 115,
+      "split": "test",
+      "kind": "edge_midpoint",
+      "group": "boundary",
+      "sobol_index": null,
+      "parameters": {
+        "temperature_K": 1200.0,
+        "density_kg_m3": 0.18,
+        "equivalence_ratio": 0.8
+      },
+      "mole_fractions": {
+        "H2": 0.6153846153846154,
+        "O2": 0.3846153846153846
+      },
+      "nearest_existing_linf": 0.1256490293999696
+    },
+    {
+      "experiment_id": 116,
+      "split": "test",
+      "kind": "edge_midpoint",
+      "group": "boundary",
+      "sobol_index": null,
+      "parameters": {
+        "temperature_K": 1200.0,
+        "density_kg_m3": 0.18,
+        "equivalence_ratio": 1.2
+      },
+      "mole_fractions": {
+        "H2": 0.7058823529411765,
+        "O2": 0.29411764705882354
+      },
+      "nearest_existing_linf": 0.07408528643724599
+    },
+    {
+      "experiment_id": 117,
+      "split": "test",
+      "kind": "edge_midpoint",
+      "group": "boundary",
+      "sobol_index": null,
+      "parameters": {
+        "temperature_K": 1200.0,
+        "density_kg_m3": 0.21,
+        "equivalence_ratio": 1.0
+      },
+      "mole_fractions": {
+        "H2": 0.6666666666666666,
+        "O2": 0.3333333333333333
+      },
+      "nearest_existing_linf": 0.17105897403750747
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+% Build with XeLaTeX twice from this directory.
+\documentclass[10pt,aspectratio=43]{beamer}
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{english}
+\setsansfont{Arial}
+\setmainfont{Arial}
+\setmonofont{Consolas}
+\newfontfamily\cyrillicfont{Arial}
+\newfontfamily\cyrillicfontsf{Arial}
+\newfontfamily\cyrillicfonttt{Consolas}
+\usepackage{amsmath,amssymb,booktabs,array}
+\usepackage{tikz,pgfplots,listings}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\pgfplotsset{compat=1.18}
+\usetheme{Frankfurt}
+\usecolortheme{default}
+\definecolor{courseblue}{RGB}{51,48,169}
+\setbeamercolor{structure}{fg=courseblue}
+\setbeamercolor{frametitle}{bg=courseblue,fg=white}
+\setbeamercolor{section in head/foot}{bg=black,fg=white}
+\setbeamercolor{subsection in head/foot}{bg=black,fg=white}
+\setbeamercolor{title}{bg=courseblue,fg=white}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{\hfill\usebeamerfont{page number in head/foot}\color{gray}\insertframenumber/\inserttotalframenumber\hspace{2mm}\vspace{1mm}}
+\setbeamertemplate{blocks}[rounded][shadow=false]
+\setbeamersize{text margin left=7mm,text margin right=7mm}
+\setbeamerfont{frametitle}{size=\large}
+\setbeamerfont{title}{size=\Large}
+\setlength{\parskip}{4pt}
+\lstset{language=C++,basicstyle=\ttfamily\scriptsize,
+ keywordstyle=\color{courseblue}\bfseries,commentstyle=\color{gray},
+ stringstyle=\color{teal!70!black},numbers=left,numberstyle=\tiny\color{gray},
+ numbersep=5pt,showstringspaces=false,breaklines=true,columns=fullflexible,
+ keepspaces=true,tabsize=4,aboveskip=3pt,belowskip=2pt,frame=none}
+\newcommand{\src}[1]{\vfill{\tiny\color{gray}#1\par}}
+\newcommand{\ms}{\,\text{мс}}
+
+\pgfplotsset{courseplot/.style={width=10.8cm,height=5.5cm,
+ tick label style={font=\scriptsize},label style={font=\small},
+ legend style={font=\tiny,fill=white,draw=gray!40},grid=major,
+ grid style={gray!20},mark size=1.6pt,thick,legend cell align=left}}
+\title[Сортировка Бэтчера]{Сортировка элементов массива\newline по возрастанию чисел\\[2mm]Чётно-нечётное слияние Бэтчера}
+\author[Снегирёв Д.А.]{Снегирёв Дмитрий Андреевич\\Группа М8О-102СВ}
+\institute{Московский авиационный институт\\Архитектура суперкомпьютеров и вычислительных кластеров}
+\date{Москва, 2026}
+

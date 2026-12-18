@@ -1,0 +1,11 @@
+# Byte-level checkpoints include the original line endings.
+/src/*.cpp text eol=crlf
+/include/*.hpp text eol=crlf
+/data/**/*.yaml text eol=crlf
+/models/chemar_baseline_v1.json text eol=crlf
+/models/pilot_v1/chemar/*.yaml text eol=crlf
+/models/pilot_v1/coefficients.json -text
+/chemar_research/frozen/** -text
+/datasets/** -text
+/models/archive/** -text
+/notebooks/archive/** -text

@@ -27,6 +27,7 @@ import yaml
 
 
 ROOT = Path(__file__).resolve().parents[1]
+EXE_SUFFIX = ".exe" if os.name == "nt" else ""
 R = 8.3144
 P0 = 101325.0
 
@@ -274,7 +275,7 @@ class Validation:
         return result
 
     def debug_validation(self):
-        debug_executable = ROOT / 'build-cpp17' / 'debug' / 'chemar.exe'
+        debug_executable = ROOT / 'build/chemar-debug' / f'chemar{EXE_SUFFIX}'
         assert debug_executable.is_file(), 'build Debug with _GLIBCXX_DEBUG and _GLIBCXX_ASSERTIONS first'
         original_executable = self.executable
         try:
@@ -286,7 +287,7 @@ class Validation:
         b = self.trajectories['debug_baseline']
         assert np.max(abs(a['concentration'][-1] - b['concentration'][-1])) < 1e-8
         assert abs(a['temperature'][-1] - b['temperature'][-1]) < 1e-6
-        checks = self.command('debug_cpp_checks', [debug_executable.with_name('chemistry_checks.exe'), ROOT / 'data'])
+        checks = self.command('debug_cpp_checks', [debug_executable.with_name(f'chemistry_checks{EXE_SUFFIX}'), ROOT / 'data'])
         # Both builds must reproduce exactly the same known interval-join defect.
         known = 'FAIL unique temperature inversion at thermodynamic interval joins:'
         failing_suites = [line for line in checks.stdout.splitlines() if line.startswith('FAIL ')]
@@ -356,8 +357,8 @@ def set_solver(**values):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--exe', type=Path, default=ROOT / 'build-cpp17' / 'chemar.exe')
-    parser.add_argument('--checks', type=Path, default=ROOT / 'build-cpp17' / 'chemistry_checks.exe')
+    parser.add_argument('--exe', type=Path, default=ROOT / 'build/chemar' / f'chemar{EXE_SUFFIX}')
+    parser.add_argument('--checks', type=Path, default=ROOT / 'build/chemar' / f'chemistry_checks{EXE_SUFFIX}')
     parser.add_argument('--output', type=Path, default=ROOT / 'output' / 'validation')
     args = parser.parse_args()
     validation = Validation(args.exe, args.checks, args.output)

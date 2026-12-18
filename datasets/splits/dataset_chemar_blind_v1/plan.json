@@ -1,0 +1,1949 @@
+{
+  "cases": [
+    {
+      "experiment_id": 0,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.1284018661826849,
+        0.91611182782799,
+        0.3411144493147731
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1025.680373236537,
+        "density_kg_m3": 0.2049667096696794,
+        "equivalence_ratio": 0.9364457797259093
+      },
+      "mole_fractions": {
+        "H2": 0.6519186403990788,
+        "O2": 0.34808135960092135
+      },
+      "nearest_previous_linf": 0.032118745148181915,
+      "nearest_new_linf": 0.09907315328717231,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 1,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.9537335755303502,
+        0.3284150715917349,
+        0.5786071168258786
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1190.74671510607,
+        "density_kg_m3": 0.16970490429550408,
+        "equivalence_ratio": 1.0314428467303514
+      },
+      "mole_fractions": {
+        "H2": 0.6735105060776471,
+        "O2": 0.326489493922353
+      },
+      "nearest_previous_linf": 0.06546003837138398,
+      "nearest_new_linf": 0.2021816074848175,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 2,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.5923378607258201,
+        0.6080772811546922,
+        0.24715339299291372
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1118.467572145164,
+        "density_kg_m3": 0.18648463686928152,
+        "equivalence_ratio": 0.8988613571971655
+      },
+      "mole_fractions": {
+        "H2": 0.6425664363180157,
+        "O2": 0.35743356368198426
+      },
+      "nearest_previous_linf": 0.05897963605821116,
+      "nearest_new_linf": 0.22717908583581448,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 3,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.26309822872281075,
+        0.14550396613776684,
+        0.9845227906480432
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1052.6196457445621,
+        "density_kg_m3": 0.158730237968266,
+        "equivalence_ratio": 1.1938091162592173
+      },
+      "mole_fractions": {
+        "H2": 0.7048073509580279,
+        "O2": 0.29519264904197207
+      },
+      "nearest_previous_linf": 0.028375313617289177,
+      "nearest_new_linf": 0.20775340218096972,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 4,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.4032844975590706,
+        0.7138539431616664,
+        0.7080991277471185
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1080.6568995118141,
+        "density_kg_m3": 0.19283123658969997,
+        "equivalence_ratio": 1.0832396510988473
+      },
+      "mole_fractions": {
+        "H2": 0.6841918406648198,
+        "O2": 0.31580815933518025
+      },
+      "nearest_previous_linf": 0.04240305349230766,
+      "nearest_new_linf": 0.20868156850337982,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 5,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.7022202489897609,
+        0.03189738467335701,
+        0.4610768770799041
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1140.4440497979522,
+        "density_kg_m3": 0.15191384308040143,
+        "equivalence_ratio": 0.9844307508319616
+      },
+      "mole_fractions": {
+        "H2": 0.6631705455308233,
+        "O2": 0.33682945446917667
+      },
+      "nearest_previous_linf": 0.05484485414898932,
+      "nearest_new_linf": 0.24179664254188538,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 6,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.8134786346927285,
+        0.7795961005613208,
+        0.8645598338916898
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1162.6957269385457,
+        "density_kg_m3": 0.19677576603367924,
+        "equivalence_ratio": 1.145823933556676
+      },
+      "mole_fractions": {
+        "H2": 0.6962007965703326,
+        "O2": 0.3037992034296674
+      },
+      "nearest_previous_linf": 0.045378454960882664,
+      "nearest_new_linf": 0.09578791446983814,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 7,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.01845080591738224,
+        0.47276024147868156,
+        0.1176617918536067
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1003.6901611834764,
+        "density_kg_m3": 0.1783656144887209,
+        "equivalence_ratio": 0.8470647167414427
+      },
+      "mole_fractions": {
+        "H2": 0.6288225845529509,
+        "O2": 0.37117741544704913
+      },
+      "nearest_previous_linf": 0.02029022853821516,
+      "nearest_new_linf": 0.19936088752001524,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 8,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.10388740058988333,
+        0.5377387208864093,
+        0.7971450285986066
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1020.7774801179767,
+        "density_kg_m3": 0.18226432325318453,
+        "equivalence_ratio": 1.1188580114394426
+      },
+      "mole_fractions": {
+        "H2": 0.6911402998491423,
+        "O2": 0.3088597001508577
+      },
+      "nearest_previous_linf": 0.04220840893685829,
+      "nearest_new_linf": 0.17853997576981784,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 9,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.8061722926795483,
+        0.2157660834491253,
+        0.060019257478415966
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1161.2344585359097,
+        "density_kg_m3": 0.16294596500694752,
+        "equivalence_ratio": 0.8240077029913664
+      },
+      "mole_fractions": {
+        "H2": 0.6223586925738147,
+        "O2": 0.3776413074261853
+      },
+      "nearest_previous_linf": 0.0484487665817141,
+      "nearest_new_linf": 0.1622396670281887,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 10,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.6792884301394224,
+        0.970787244848907,
+        0.6407397547736764
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1135.8576860278845,
+        "density_kg_m3": 0.20824723469093442,
+        "equivalence_ratio": 1.0562959019094706
+      },
+      "mole_fractions": {
+        "H2": 0.6787243355286526,
+        "O2": 0.32127566447134737
+      },
+      "nearest_previous_linf": 0.04049702174961578,
+      "nearest_new_linf": 0.20867682993412018,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 11,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.47309561539441347,
+        0.2736940272152424,
+        0.4034935897216201
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1094.6191230788827,
+        "density_kg_m3": 0.16642164163291454,
+        "equivalence_ratio": 0.961397435888648
+      },
+      "mole_fractions": {
+        "H2": 0.6578617234975785,
+        "O2": 0.3421382765024215
+      },
+      "nearest_previous_linf": 0.027014879509806633,
+      "nearest_new_linf": 0.22700772620737553,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 12,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.3651587748900056,
+        0.8342333668842912,
+        0.1797948246821761
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1073.0317549780011,
+        "density_kg_m3": 0.20005400201305745,
+        "equivalence_ratio": 0.8719179298728705
+      },
+      "mole_fractions": {
+        "H2": 0.6355467122976279,
+        "O2": 0.36445328770237206
+      },
+      "nearest_previous_linf": 0.045399620197713375,
+      "nearest_new_linf": 0.1672260882332921,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 13,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.537141339853406,
+        0.4180468302220106,
+        0.9269384602084756
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1107.4282679706812,
+        "density_kg_m3": 0.17508280981332064,
+        "equivalence_ratio": 1.1707753840833903
+      },
+      "mole_fractions": {
+        "H2": 0.7007377504102345,
+        "O2": 0.29926224958976555
+      },
+      "nearest_previous_linf": 0.05641531851142656,
+      "nearest_new_linf": 0.2478696946054697,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 14,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.9141625314950943,
+        0.643507749773562,
+        0.27370068710297346
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1182.8325062990189,
+        "density_kg_m3": 0.1886104649864137,
+        "equivalence_ratio": 0.9094802748411894
+      },
+      "mole_fractions": {
+        "H2": 0.6452593137166559,
+        "O2": 0.3547406862833441
+      },
+      "nearest_previous_linf": 0.029162957333028316,
+      "nearest_new_linf": 0.0858374685049057,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 15,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.24608788918703794,
+        0.10219765268266201,
+        0.5209637777879834
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1049.2175778374076,
+        "density_kg_m3": 0.1561318591609597,
+        "equivalence_ratio": 1.0083855111151934
+      },
+      "mole_fractions": {
+        "H2": 0.6685197541904686,
+        "O2": 0.33148024580953145
+      },
+      "nearest_previous_linf": 0.019871624186635017,
+      "nearest_new_linf": 0.2094130665063858,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 16,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.21781169343739748,
+        0.6670072786509991,
+        0.025598173029720783
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1043.5623386874795,
+        "density_kg_m3": 0.19002043671905994,
+        "equivalence_ratio": 0.8102392692118884
+      },
+      "mole_fractions": {
+        "H2": 0.6183903110301746,
+        "O2": 0.38160968896982533
+      },
+      "nearest_previous_linf": 0.06254230439662933,
+      "nearest_new_linf": 0.08515904512256389,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 17,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.8876277338713408,
+        0.07943258713930845,
+        0.7724802671000361
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1177.5255467742682,
+        "density_kg_m3": 0.1547659552283585,
+        "equivalence_ratio": 1.1089921068400144
+      },
+      "mole_fractions": {
+        "H2": 0.689246455669707,
+        "O2": 0.31075354433029306
+      },
+      "nearest_previous_linf": 0.013461276888847434,
+      "nearest_new_linf": 0.12045730330049986,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 18,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.5029146783053875,
+        0.8590736873447895,
+        0.4320629248395562
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1100.5829356610775,
+        "density_kg_m3": 0.20154442124068736,
+        "equivalence_ratio": 0.9728251699358225
+      },
+      "mole_fractions": {
+        "H2": 0.6605163937945281,
+        "O2": 0.3394836062054719
+      },
+      "nearest_previous_linf": 0.0368423517793417,
+      "nearest_new_linf": 0.20867682993412018,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 19,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.32919453736394644,
+        0.3963782964274287,
+        0.6790687656030059
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1065.8389074727893,
+        "density_kg_m3": 0.17378269778564573,
+        "equivalence_ratio": 1.0716275062412024
+      },
+      "mole_fractions": {
+        "H2": 0.6818584569088959,
+        "O2": 0.3181415430911041
+      },
+      "nearest_previous_linf": 0.04468573536723852,
+      "nearest_new_linf": 0.16556037869304419,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 20,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.43801636528223753,
+        0.9647456984966993,
+        0.8929920708760619
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1087.6032730564475,
+        "density_kg_m3": 0.20788474190980194,
+        "equivalence_ratio": 1.1571968283504248
+      },
+      "mole_fractions": {
+        "H2": 0.6982856885517332,
+        "O2": 0.30171431144826677
+      },
+      "nearest_previous_linf": 0.06466003600507986,
+      "nearest_new_linf": 0.13298533089458942,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 21,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.6439326256513596,
+        0.2829112047329545,
+        0.1556395599618554
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1128.786525130272,
+        "density_kg_m3": 0.16697467228397728,
+        "equivalence_ratio": 0.8622558239847422
+      },
+      "mole_fractions": {
+        "H2": 0.6329617453662653,
+        "O2": 0.3670382546337348
+      },
+      "nearest_previous_linf": 0.020992004312574863,
+      "nearest_new_linf": 0.1622396670281887,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 22,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.7787524927407503,
+        0.5305966790765524,
+        0.5490279076620936
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1155.75049854815,
+        "density_kg_m3": 0.18183580074459313,
+        "equivalence_ratio": 1.0196111630648375
+      },
+      "mole_fractions": {
+        "H2": 0.6709684607794195,
+        "O2": 0.3290315392205805
+      },
+      "nearest_previous_linf": 0.035894909873604774,
+      "nearest_new_linf": 0.17983096651732922,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 23,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.07674033287912607,
+        0.22363874409347773,
+        0.3115507112815976
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1015.3480665758252,
+        "density_kg_m3": 0.16341832464560865,
+        "equivalence_ratio": 0.924620284512639
+      },
+      "mole_fractions": {
+        "H2": 0.6490292849009591,
+        "O2": 0.3509707150990409
+      },
+      "nearest_previous_linf": 0.03292098082602013,
+      "nearest_new_linf": 0.2094130665063858,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 24,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.052798110991716385,
+        0.7888115402311087,
+        0.6164464084431529
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1010.5596221983433,
+        "density_kg_m3": 0.19732869241386652,
+        "equivalence_ratio": 1.046578563377261
+      },
+      "mole_fractions": {
+        "H2": 0.6767057220112046,
+        "O2": 0.32329427798879534
+      },
+      "nearest_previous_linf": 0.05804403778165601,
+      "nearest_new_linf": 0.21118845976889133,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 25,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.8495673378929496,
+        0.4667168268933892,
+        0.3691969411447644
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1169.91346757859,
+        "density_kg_m3": 0.17800300961360335,
+        "equivalence_ratio": 0.9476787764579058
+      },
+      "mole_fractions": {
+        "H2": 0.6546195135751246,
+        "O2": 0.34538048642487545
+      },
+      "nearest_previous_linf": 0.043748632489146067,
+      "nearest_new_linf": 0.15043266210705042,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 26,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.7303719939664006,
+        0.721728352829814,
+        0.9603477483615279
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1146.0743987932801,
+        "density_kg_m3": 0.19330370116978884,
+        "equivalence_ratio": 1.1841390993446113
+      },
+      "mole_fractions": {
+        "H2": 0.7031124090672933,
+        "O2": 0.29688759093270667
+      },
+      "nearest_previous_linf": 0.012628550641238578,
+      "nearest_new_linf": 0.09578791446983814,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 27,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.42969866655766964,
+        0.0247571999207139,
+        0.21321915183216333
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1085.939733311534,
+        "density_kg_m3": 0.15148543199524284,
+        "equivalence_ratio": 0.8852876607328654
+      },
+      "mole_fractions": {
+        "H2": 0.6390641350725073,
+        "O2": 0.36093586492749286
+      },
+      "nearest_previous_linf": 0.05244164075702426,
+      "nearest_new_linf": 0.21321915183216333,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 28,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.290641525760293,
+        0.5853101201355457,
+        0.49941755924373865
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1058.1283051520586,
+        "density_kg_m3": 0.18511860720813272,
+        "equivalence_ratio": 0.9997670236974955
+      },
+      "mole_fractions": {
+        "H2": 0.666614886112571,
+        "O2": 0.33338511388742903
+      },
+      "nearest_previous_linf": 0.05438533425331116,
+      "nearest_new_linf": 0.188931823708117,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 29,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.6196046033874154,
+        0.16900150757282972,
+        0.7366491621360183
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1123.920920677483,
+        "density_kg_m3": 0.16014009045436978,
+        "equivalence_ratio": 1.0946596648544074
+      },
+      "mole_fractions": {
+        "H2": 0.6864534727880949,
+        "O2": 0.3135465272119052
+      },
+      "nearest_previous_linf": 0.03321125637739919,
+      "nearest_new_linf": 0.16900150757282972,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 30,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.9886931357905269,
+        0.894445400685072,
+        0.09301586914807558
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1197.7386271581054,
+        "density_kg_m3": 0.2036667240411043,
+        "equivalence_ratio": 0.8372063476592303
+      },
+      "mole_fractions": {
+        "H2": 0.6260861303304114,
+        "O2": 0.37391386966958856
+      },
+      "nearest_previous_linf": 0.011306864209473133,
+      "nearest_new_linf": 0.10555459931492805,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 31,
+      "group": "blind",
+      "split": "test",
+      "cohort": "sobol",
+      "kind": "sobol",
+      "normalized": [
+        0.16363415867090225,
+        0.35325736831873655,
+        0.8301275400444865
+      ],
+      "axis": null,
+      "wall": null,
+      "parameters": {
+        "temperature_K": 1032.7268317341805,
+        "density_kg_m3": 0.17119544209912418,
+        "equivalence_ratio": 1.1320510160177946
+      },
+      "mole_fractions": {
+        "H2": 0.6936370278301714,
+        "O2": 0.30636297216982855
+      },
+      "nearest_previous_linf": 0.04065523669123655,
+      "nearest_new_linf": 0.16556037869304419,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 32,
+      "group": "blind",
+      "split": "test",
+      "cohort": "boundary",
+      "kind": "boundary_face",
+      "normalized": [
+        0.0,
+        0.35919874511659144,
+        0.6243323467299342
+      ],
+      "axis": 0,
+      "wall": 0.0,
+      "parameters": {
+        "temperature_K": 1000.0,
+        "density_kg_m3": 0.17155192470699548,
+        "equivalence_ratio": 1.0497329386919736
+      },
+      "mole_fractions": {
+        "H2": 0.6773637653839786,
+        "O2": 0.3226362346160215
+      },
+      "nearest_previous_linf": 0.01548744879590147,
+      "nearest_new_linf": 0.17853997576981784,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 33,
+      "group": "blind",
+      "split": "test",
+      "cohort": "boundary",
+      "kind": "boundary_face",
+      "normalized": [
+        1.0,
+        0.5685238884389401,
+        0.2460580351576209
+      ],
+      "axis": 0,
+      "wall": 1.0,
+      "parameters": {
+        "temperature_K": 1200.0,
+        "density_kg_m3": 0.1841114333063364,
+        "equivalence_ratio": 0.8984232140630484
+      },
+      "mole_fractions": {
+        "H2": 0.6424544480012777,
+        "O2": 0.3575455519987223
+      },
+      "nearest_previous_linf": 0.029638215899467468,
+      "nearest_new_linf": 0.0858374685049057,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 34,
+      "group": "blind",
+      "split": "test",
+      "cohort": "boundary",
+      "kind": "boundary_face",
+      "normalized": [
+        0.7671704305708409,
+        0.0,
+        0.8096455384418368
+      ],
+      "axis": 1,
+      "wall": 0.0,
+      "parameters": {
+        "temperature_K": 1153.4340861141682,
+        "density_kg_m3": 0.15,
+        "equivalence_ratio": 1.1238582153767347
+      },
+      "mole_fractions": {
+        "H2": 0.6920913443887093,
+        "O2": 0.3079086556112906
+      },
+      "nearest_previous_linf": 0.05388663057237879,
+      "nearest_new_linf": 0.12045730330049986,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 35,
+      "group": "blind",
+      "split": "test",
+      "cohort": "boundary",
+      "kind": "boundary_face",
+      "normalized": [
+        0.21045515052974223,
+        1.0,
+        0.4401876026019454
+      ],
+      "axis": 1,
+      "wall": 1.0,
+      "parameters": {
+        "temperature_K": 1042.0910301059484,
+        "density_kg_m3": 0.21,
+        "equivalence_ratio": 0.9760750410407781
+      },
+      "mole_fractions": {
+        "H2": 0.6612638340883734,
+        "O2": 0.33873616591162653
+      },
+      "nearest_previous_linf": 0.047611806327017836,
+      "nearest_new_linf": 0.09907315328717231,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 36,
+      "group": "blind",
+      "split": "test",
+      "cohort": "boundary",
+      "kind": "boundary_face",
+      "normalized": [
+        0.263165263235569,
+        0.752166323773563,
+        0.0
+      ],
+      "axis": 2,
+      "wall": 0.0,
+      "parameters": {
+        "temperature_K": 1052.6330526471138,
+        "density_kg_m3": 0.19512997942641377,
+        "equivalence_ratio": 0.8
+      },
+      "mole_fractions": {
+        "H2": 0.6153846153846154,
+        "O2": 0.3846153846153846
+      },
+      "nearest_previous_linf": 0.03612434770911944,
+      "nearest_new_linf": 0.08515904512256389,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 37,
+      "group": "blind",
+      "split": "test",
+      "cohort": "boundary",
+      "kind": "boundary_face",
+      "normalized": [
+        0.8555055461078882,
+        0.3794845109805465,
+        1.0
+      ],
+      "axis": 2,
+      "wall": 1.0,
+      "parameters": {
+        "temperature_K": 1171.1011092215776,
+        "density_kg_m3": 0.1727690706588328,
+        "equivalence_ratio": 1.2
+      },
+      "mole_fractions": {
+        "H2": 0.7058823529411765,
+        "O2": 0.29411764705882354
+      },
+      "nearest_previous_linf": 0.04331357590854146,
+      "nearest_new_linf": 0.1444944538921118,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 38,
+      "group": "blind",
+      "split": "test",
+      "cohort": "boundary",
+      "kind": "boundary_edge",
+      "normalized": [
+        0.4873872157558799,
+        0.0,
+        0.0
+      ],
+      "axis": 0,
+      "wall": [
+        0.0,
+        0.0
+      ],
+      "parameters": {
+        "temperature_K": 1097.477443151176,
+        "density_kg_m3": 0.15,
+        "equivalence_ratio": 0.8
+      },
+      "mole_fractions": {
+        "H2": 0.6153846153846154,
+        "O2": 0.3846153846153846
+      },
+      "nearest_previous_linf": 0.012612784244120101,
+      "nearest_new_linf": 0.21321915183216333,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 39,
+      "group": "blind",
+      "split": "test",
+      "cohort": "boundary",
+      "kind": "boundary_edge",
+      "normalized": [
+        0.8131884061917662,
+        0.0,
+        1.0
+      ],
+      "axis": 0,
+      "wall": [
+        0.0,
+        1.0
+      ],
+      "parameters": {
+        "temperature_K": 1162.6376812383533,
+        "density_kg_m3": 0.15,
+        "equivalence_ratio": 1.2
+      },
+      "mole_fractions": {
+        "H2": 0.7058823529411765,
+        "O2": 0.29411764705882354
+      },
+      "nearest_previous_linf": 0.10215023811906587,
+      "nearest_new_linf": 0.19035446155816316,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 40,
+      "group": "blind",
+      "split": "test",
+      "cohort": "boundary",
+      "kind": "boundary_edge",
+      "normalized": [
+        0.6333776960149408,
+        1.0,
+        0.0
+      ],
+      "axis": 0,
+      "wall": [
+        1.0,
+        0.0
+      ],
+      "parameters": {
+        "temperature_K": 1126.6755392029881,
+        "density_kg_m3": 0.21,
+        "equivalence_ratio": 0.8
+      },
+      "mole_fractions": {
+        "H2": 0.6153846153846154,
+        "O2": 0.3846153846153846
+      },
+      "nearest_previous_linf": 0.0873021176084875,
+      "nearest_new_linf": 0.2682189211249352,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 41,
+      "group": "blind",
+      "split": "test",
+      "cohort": "boundary",
+      "kind": "boundary_edge",
+      "normalized": [
+        0.3050310343876481,
+        1.0,
+        1.0
+      ],
+      "axis": 0,
+      "wall": [
+        1.0,
+        1.0
+      ],
+      "parameters": {
+        "temperature_K": 1061.0062068775296,
+        "density_kg_m3": 0.21,
+        "equivalence_ratio": 1.2
+      },
+      "mole_fractions": {
+        "H2": 0.7058823529411765,
+        "O2": 0.29411764705882354
+      },
+      "nearest_previous_linf": 0.024855441190302363,
+      "nearest_new_linf": 0.13298533089458942,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 42,
+      "group": "blind",
+      "split": "test",
+      "cohort": "boundary",
+      "kind": "boundary_edge",
+      "normalized": [
+        0.0,
+        0.14144485626369716,
+        0.0
+      ],
+      "axis": 1,
+      "wall": [
+        0.0,
+        0.0
+      ],
+      "parameters": {
+        "temperature_K": 1000.0,
+        "density_kg_m3": 0.15848669137582183,
+        "equivalence_ratio": 0.8
+      },
+      "mole_fractions": {
+        "H2": 0.6153846153846154,
+        "O2": 0.3846153846153846
+      },
+      "nearest_previous_linf": 0.05575249806046509,
+      "nearest_new_linf": 0.3115507112815976,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 43,
+      "group": "blind",
+      "split": "test",
+      "cohort": "boundary",
+      "kind": "boundary_edge",
+      "normalized": [
+        0.0,
+        0.5639196038618683,
+        1.0
+      ],
+      "axis": 1,
+      "wall": [
+        0.0,
+        1.0
+      ],
+      "parameters": {
+        "temperature_K": 1000.0,
+        "density_kg_m3": 0.18383517623171208,
+        "equivalence_ratio": 1.2
+      },
+      "mole_fractions": {
+        "H2": 0.7058823529411765,
+        "O2": 0.29411764705882354
+      },
+      "nearest_previous_linf": 0.06391960386186835,
+      "nearest_new_linf": 0.2028549714013934,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 44,
+      "group": "blind",
+      "split": "test",
+      "cohort": "boundary",
+      "kind": "boundary_edge",
+      "normalized": [
+        1.0,
+        0.7377322485670448,
+        0.0
+      ],
+      "axis": 1,
+      "wall": [
+        1.0,
+        0.0
+      ],
+      "parameters": {
+        "temperature_K": 1200.0,
+        "density_kg_m3": 0.19426393491402266,
+        "equivalence_ratio": 0.8
+      },
+      "mole_fractions": {
+        "H2": 0.6153846153846154,
+        "O2": 0.3846153846153846
+      },
+      "nearest_previous_linf": 0.0673945676884764,
+      "nearest_new_linf": 0.15671315211802717,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 45,
+      "group": "blind",
+      "split": "test",
+      "cohort": "boundary",
+      "kind": "boundary_edge",
+      "normalized": [
+        1.0,
+        0.31791893895715473,
+        1.0
+      ],
+      "axis": 1,
+      "wall": [
+        1.0,
+        1.0
+      ],
+      "parameters": {
+        "temperature_K": 1200.0,
+        "density_kg_m3": 0.16907513633742927,
+        "equivalence_ratio": 1.2
+      },
+      "mole_fractions": {
+        "H2": 0.7058823529411765,
+        "O2": 0.29411764705882354
+      },
+      "nearest_previous_linf": 0.06040204782038927,
+      "nearest_new_linf": 0.1444944538921118,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 46,
+      "group": "blind",
+      "split": "test",
+      "cohort": "boundary",
+      "kind": "boundary_edge",
+      "normalized": [
+        0.0,
+        0.0,
+        0.3712129668518901
+      ],
+      "axis": 2,
+      "wall": [
+        0.0,
+        0.0
+      ],
+      "parameters": {
+        "temperature_K": 1000.0,
+        "density_kg_m3": 0.15,
+        "equivalence_ratio": 0.948485186740756
+      },
+      "mole_fractions": {
+        "H2": 0.6548117960908855,
+        "O2": 0.3451882039091146
+      },
+      "nearest_previous_linf": 0.04152686869001293,
+      "nearest_new_linf": 0.22363874409347773,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 47,
+      "group": "blind",
+      "split": "test",
+      "cohort": "boundary",
+      "kind": "boundary_edge",
+      "normalized": [
+        0.0,
+        1.0,
+        0.708191182129085
+      ],
+      "axis": 2,
+      "wall": [
+        0.0,
+        1.0
+      ],
+      "parameters": {
+        "temperature_K": 1000.0,
+        "density_kg_m3": 0.21,
+        "equivalence_ratio": 1.083276472851634
+      },
+      "mole_fractions": {
+        "H2": 0.6841991853138247,
+        "O2": 0.3158008146861752
+      },
+      "nearest_previous_linf": 0.06628136649727834,
+      "nearest_new_linf": 0.21118845976889133,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 48,
+      "group": "blind",
+      "split": "test",
+      "cohort": "boundary",
+      "kind": "boundary_edge",
+      "normalized": [
+        1.0,
+        0.0,
+        0.5109850503876805
+      ],
+      "axis": 2,
+      "wall": [
+        1.0,
+        0.0
+      ],
+      "parameters": {
+        "temperature_K": 1200.0,
+        "density_kg_m3": 0.15,
+        "equivalence_ratio": 1.0043940201550723
+      },
+      "mole_fractions": {
+        "H2": 0.6676402635870221,
+        "O2": 0.3323597364129779
+      },
+      "nearest_previous_linf": 0.010985050387680495,
+      "nearest_new_linf": 0.26149521671235565,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    },
+    {
+      "experiment_id": 49,
+      "group": "blind",
+      "split": "test",
+      "cohort": "boundary",
+      "kind": "boundary_edge",
+      "normalized": [
+        1.0,
+        1.0,
+        0.1706264029815793
+      ],
+      "axis": 2,
+      "wall": [
+        1.0,
+        1.0
+      ],
+      "parameters": {
+        "temperature_K": 1200.0,
+        "density_kg_m3": 0.21,
+        "equivalence_ratio": 0.8682505611926318
+      },
+      "mole_fractions": {
+        "H2": 0.634569855711094,
+        "O2": 0.365430144288906
+      },
+      "nearest_previous_linf": 0.02240747679024968,
+      "nearest_new_linf": 0.10555459931492805,
+      "solver_overrides": {
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance_mol_m3": 1e-14,
+        "nonlinear_tolerance": 0.001,
+        "max_step_s": 1e-06
+      },
+      "save_every": 16,
+      "retain_front": true,
+      "retain_full": false,
+      "benchmark": false
+    }
+  ],
+  "prior_states": 1238,
+  "comparison_sources": [
+    {
+      "plan": "output/dataset_chemar_independent_v1/reference_parallel/plan.jsonl",
+      "sha256": "f7bd3859e678d9a1c1f871e1b75d65d3fadd0a64c3fd071eca389d88542f5c74",
+      "records": 110
+    },
+    {
+      "plan": "output/dataset_chemar_independent_v1/reference_serial/plan.jsonl",
+      "sha256": "b4e534997bcb29dfff84b98a6cf63dbeb5bf27cbf122d24a5651f6d2e00daa68",
+      "records": 8
+    },
+    {
+      "plan": "output/dataset_convergence_audit/ladder/rtol_1e-06_nl_0.001/plan.jsonl",
+      "sha256": "17617ca42688b52aba9c8aa153866e48f5a6c317b20f3b90e119594a57788053",
+      "records": 5
+    },
+    {
+      "plan": "output/dataset_convergence_audit/ladder/rtol_1e-07_nl_0.001/plan.jsonl",
+      "sha256": "17617ca42688b52aba9c8aa153866e48f5a6c317b20f3b90e119594a57788053",
+      "records": 5
+    },
+    {
+      "plan": "output/dataset_convergence_audit/ladder/rtol_1e-08_nl_0.001/plan.jsonl",
+      "sha256": "17617ca42688b52aba9c8aa153866e48f5a6c317b20f3b90e119594a57788053",
+      "records": 5
+    },
+    {
+      "plan": "output/dataset_convergence_audit/ladder/rtol_1e-09_nl_0.001/plan.jsonl",
+      "sha256": "17617ca42688b52aba9c8aa153866e48f5a6c317b20f3b90e119594a57788053",
+      "records": 5
+    },
+    {
+      "plan": "output/dataset_convergence_audit/nonlinear/rtol_1e-8_nl_0.0001/plan.jsonl",
+      "sha256": "738ba7b81f892a6c4e1349209c4a9f5f9589987c2062e9ca163e87dda3ae4742",
+      "records": 2
+    },
+    {
+      "plan": "output/dataset_convergence_audit/nonlinear/rtol_1e-8_nl_1e-05/plan.jsonl",
+      "sha256": "738ba7b81f892a6c4e1349209c4a9f5f9589987c2062e9ca163e87dda3ae4742",
+      "records": 2
+    },
+    {
+      "plan": "output/dataset_convergence_audit/step/rtol_1e-7_maxstep_1e-06/plan.jsonl",
+      "sha256": "738ba7b81f892a6c4e1349209c4a9f5f9589987c2062e9ca163e87dda3ae4742",
+      "records": 2
+    },
+    {
+      "plan": "output/dataset_convergence_audit/step/rtol_1e-7_maxstep_1e-07/plan.jsonl",
+      "sha256": "738ba7b81f892a6c4e1349209c4a9f5f9589987c2062e9ca163e87dda3ae4742",
+      "records": 2
+    },
+    {
+      "plan": "output/dataset_convergence_audit/strict_cap/rtol_1e-8_nl_0.001_cap_1e-7/plan.jsonl",
+      "sha256": "738ba7b81f892a6c4e1349209c4a9f5f9589987c2062e9ca163e87dda3ae4742",
+      "records": 2
+    },
+    {
+      "plan": "output/dataset_pilot_42/convergence/factor_0.01/plan.jsonl",
+      "sha256": "17617ca42688b52aba9c8aa153866e48f5a6c317b20f3b90e119594a57788053",
+      "records": 5
+    },
+    {
+      "plan": "output/dataset_pilot_42/convergence/factor_0.1/plan.jsonl",
+      "sha256": "17617ca42688b52aba9c8aa153866e48f5a6c317b20f3b90e119594a57788053",
+      "records": 5
+    },
+    {
+      "plan": "output/dataset_pilot_42/plan.jsonl",
+      "sha256": "659530d5e1f71b4dc425c88e30e64a0070205e16b85d28fb9fec8cc83e9a37bf",
+      "records": 101
+    },
+    {
+      "plan": "output/dataset_pilot_boundary_convergence/rtol_1e-08/plan.jsonl",
+      "sha256": "bc1f0a69ed6a368f12bea88de8595ac2a5f5748037bbebf681d45a1cf4185593",
+      "records": 8
+    },
+    {
+      "plan": "output/dataset_pilot_boundary_convergence/rtol_1e-09/plan.jsonl",
+      "sha256": "bc1f0a69ed6a368f12bea88de8595ac2a5f5748037bbebf681d45a1cf4185593",
+      "records": 8
+    },
+    {
+      "plan": "output/dataset_pilot_edge_study/centers/plan.jsonl",
+      "sha256": "ae2741a8129db90f0c484a0d92a2c5c8b8ad34d50da291f3ee51ede91c7eaf6e",
+      "records": 8
+    },
+    {
+      "plan": "output/dataset_pilot_edge_study/diagnostic_51/plan.jsonl",
+      "sha256": "84ca7beb82cd079fbff97d8243c1170200cd9500b9f7a57214fde348e7fe6aea",
+      "records": 1
+    },
+    {
+      "plan": "output/dataset_pilot_edge_study/grid/plan.jsonl",
+      "sha256": "f114acb76a0df67f01bf878ae6010617d8b490a554fd46ddca60a8554f92873f",
+      "records": 27
+    },
+    {
+      "plan": "output/dataset_reference_final/plan.jsonl",
+      "sha256": "85a470de31f8a1d0594ce4942edb6e6c4c92762b8048320a9df66733c1d9b2b6",
+      "records": 3
+    },
+    {
+      "plan": "output/dataset_reference_smoke/plan.jsonl",
+      "sha256": "85a470de31f8a1d0594ce4942edb6e6c4c92762b8048320a9df66733c1d9b2b6",
+      "records": 3
+    },
+    {
+      "plan": "output/dataset_smoke/plan.jsonl",
+      "sha256": "3f13329f5b67cc67cb3f14fe8efbe5d0ad08d630cfcfd52538cb6e870cb9e1bc",
+      "records": 3
+    },
+    {
+      "plan": "output/dataset_verified/plan.jsonl",
+      "sha256": "3f13329f5b67cc67cb3f14fe8efbe5d0ad08d630cfcfd52538cb6e870cb9e1bc",
+      "records": 3
+    },
+    {
+      "plan": "output/dataset_chemar_precision_v1/plan.json",
+      "sha256": "6a77616ed8021988662278d4d0dd7d6d03efed67eff6d5b1ea1d3fb9ad01b333"
+    },
+    {
+      "plan": "output/dataset_chemar_learning_v1/plan.json",
+      "sha256": "a272b8b2794312b11e2937af2bcd52bd9f3f9523372198dee9385e69f6c69433"
+    },
+    {
+      "plan": "output/dataset_chemar_independent_v1/independent_design.json",
+      "sha256": "d3e980d8df341ad63b4e15449717de6ad7485254c10d0683b77a71cb00661fe7"
+    }
+  ],
+  "counts": {
+    "sobol": 32,
+    "boundary_face": 6,
+    "boundary_edge": 12
+  },
+  "bounds": [
+    [
+      1000.0,
+      1200.0
+    ],
+    [
+      0.15,
+      0.21
+    ],
+    [
+      0.8,
+      1.2
+    ]
+  ],
+  "sobol_seed": 20270123,
+  "boundary_seed": 20270124,
+  "duplicate_tolerance": 1e-08,
+  "preflight_free_bytes": 192843194368,
+  "reference_solver": {
+    "relative_tolerance": 1e-09,
+    "absolute_tolerance_mol_m3": 1e-14,
+    "nonlinear_tolerance": 0.001,
+    "max_step_s": 1e-06
+  }
+}

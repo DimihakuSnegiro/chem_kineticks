@@ -7,21 +7,21 @@ reference_r1. Последний явно завершается ошибкой 
 Ниже описаны старые chemistry_checks/run_validation для прежних 18 реакций/9
 веществ. Они не являются проверкой предоставленного механизма.
 
-Из корня C:\chem_kineticks, в PowerShell:
+Из корня репозитория, на Windows или Linux:
 
-cmake -S . -B build-cpp17 -G Ninja -DCMAKE_CXX_COMPILER=g++ -DCMAKE_BUILD_TYPE=Release
-cmake --build build-cpp17 -j 4
-ctest --test-dir build-cpp17 --output-on-failure
+cmake -S . -B build/chemar -G Ninja -DCMAKE_CXX_COMPILER=g++ -DCMAKE_BUILD_TYPE=Release
+cmake --build build/chemar -j 4
+ctest --test-dir build/chemar --output-on-failure
 
 Для полной проверки также нужна Debug-сборка с проверками контейнеров GCC:
 
-cmake -S . -B build-cpp17/debug -G Ninja -DCMAKE_CXX_COMPILER=g++ -DCMAKE_BUILD_TYPE=Debug "-DCMAKE_CXX_FLAGS=-D_GLIBCXX_DEBUG -D_GLIBCXX_ASSERTIONS" "-DFETCHCONTENT_SOURCE_DIR_YAML-CPP=C:/chem_kineticks/build-cpp17/_deps/yaml-cpp-src"
-cmake --build build-cpp17/debug -j 4
+cmake -S . -B build/chemar-debug -G Ninja -DCMAKE_CXX_COMPILER=g++ -DCMAKE_BUILD_TYPE=Debug "-DCMAKE_CXX_FLAGS=-D_GLIBCXX_DEBUG -D_GLIBCXX_ASSERTIONS"
+cmake --build build/chemar-debug -j 4
 
-Python-зависимости: numpy, scipy, PyYAML, matplotlib.
-Установка при необходимости: python -m pip install numpy scipy PyYAML matplotlib
+Python-зависимости: python -m pip install -r requirements-research.txt
+CTest использует бинарник текущей сборки. Для запуска unittest отдельно
+можно указать абсолютный путь в CHEMAR_EXECUTABLE.
 
-$env:PYTHONIOENCODING = 'utf-8'
 python tests/run_validation.py
 
 Отчёты: output/validation/report.txt и output/validation/results.json.

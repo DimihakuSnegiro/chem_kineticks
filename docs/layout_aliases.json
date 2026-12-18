@@ -1,0 +1,687 @@
+[
+  {
+    "alias": "output/batcher_beamer",
+    "canonical": "notebooks/archive/batcher_beamer",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/batcher_compact",
+    "canonical": "notebooks/archive/batcher_compact",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/batcher_work",
+    "canonical": "notebooks/archive/batcher_work",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/chemar_phase_gp_d4_v1.json",
+    "canonical": "models/archive/chemar_phase_gp_d4_v1.json",
+    "kind": "file"
+  },
+  {
+    "alias": "output/chemar_phase_gp_d4_v1.zip",
+    "canonical": "models/archive/chemar_phase_gp_d4_v1.zip",
+    "kind": "file"
+  },
+  {
+    "alias": "output/convergence_audit_ladder.log",
+    "canonical": "notebooks/archive/convergence_audit_ladder.log",
+    "kind": "file"
+  },
+  {
+    "alias": "output/convergence_audit_nonlinear.log",
+    "canonical": "notebooks/archive/convergence_audit_nonlinear.log",
+    "kind": "file"
+  },
+  {
+    "alias": "output/convergence_audit_step.log",
+    "canonical": "notebooks/archive/convergence_audit_step.log",
+    "kind": "file"
+  },
+  {
+    "alias": "output/convergence_audit_strict_cap.log",
+    "canonical": "notebooks/archive/convergence_audit_strict_cap.log",
+    "kind": "file"
+  },
+  {
+    "alias": "output/convergence_audit_tests.log",
+    "canonical": "notebooks/archive/convergence_audit_tests.log",
+    "kind": "file"
+  },
+  {
+    "alias": "output/convergence_newton_probe_39.txt",
+    "canonical": "notebooks/archive/convergence_newton_probe_39.txt",
+    "kind": "file"
+  },
+  {
+    "alias": "output/cpp_baseline_notebook.log",
+    "canonical": "notebooks/archive/cpp_baseline_notebook.log",
+    "kind": "file"
+  },
+  {
+    "alias": "output/cpp_baseline_tests.log",
+    "canonical": "notebooks/archive/cpp_baseline_tests.log",
+    "kind": "file"
+  },
+  {
+    "alias": "output/dataset_chemar_arrhenius_v1",
+    "canonical": "notebooks/archive/dataset_chemar_arrhenius_v1",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/dataset_chemar_blind_v1",
+    "canonical": "notebooks/archive/dataset_chemar_blind_v1",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/dataset_chemar_independent_v1",
+    "canonical": "notebooks/archive/dataset_chemar_independent_v1",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/dataset_chemar_learning_v1",
+    "canonical": "notebooks/archive/dataset_chemar_learning_v1",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/dataset_chemar_m21_arrhenius_v1",
+    "canonical": "notebooks/archive/dataset_chemar_m21_arrhenius_v1",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/dataset_chemar_m21_two_stage_v1",
+    "canonical": "notebooks/archive/dataset_chemar_m21_two_stage_v1",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/dataset_chemar_m21_v1",
+    "canonical": "notebooks/archive/dataset_chemar_m21_v1",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/dataset_chemar_m2_arrhenius_v1",
+    "canonical": "notebooks/archive/dataset_chemar_m2_arrhenius_v1",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/dataset_chemar_precision_v1",
+    "canonical": "notebooks/archive/dataset_chemar_precision_v1",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/dataset_chemar_radical_phase_v1",
+    "canonical": "notebooks/archive/dataset_chemar_radical_phase_v1",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/dataset_chemar_reversible_v1",
+    "canonical": "notebooks/archive/dataset_chemar_reversible_v1",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/dataset_convergence_audit",
+    "canonical": "datasets/raw/dataset_convergence_audit",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/dataset_pilot_42",
+    "canonical": "datasets/raw/dataset_pilot_42",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/dataset_pilot_arrhenius_fit",
+    "canonical": "notebooks/archive/dataset_pilot_arrhenius_fit",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/dataset_pilot_boundary_convergence",
+    "canonical": "datasets/raw/dataset_pilot_boundary_convergence",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/dataset_pilot_dissociation_fit",
+    "canonical": "notebooks/archive/dataset_pilot_dissociation_fit",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/dataset_pilot_edge_calibration",
+    "canonical": "notebooks/archive/dataset_pilot_edge_calibration",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/dataset_pilot_edge_correction",
+    "canonical": "notebooks/archive/dataset_pilot_edge_correction",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/dataset_pilot_edge_study",
+    "canonical": "notebooks/archive/dataset_pilot_edge_study",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/dataset_pilot_heat_release_fit",
+    "canonical": "notebooks/archive/dataset_pilot_heat_release_fit",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/dataset_pilot_two_stage_fit",
+    "canonical": "notebooks/archive/dataset_pilot_two_stage_fit",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/dataset_reference_final",
+    "canonical": "datasets/raw/dataset_reference_final",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/dataset_reference_smoke",
+    "canonical": "datasets/raw/dataset_reference_smoke",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/dataset_smoke",
+    "canonical": "datasets/raw/dataset_smoke",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/dataset_verified",
+    "canonical": "datasets/raw/dataset_verified",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/pdf",
+    "canonical": "notebooks/archive/pdf",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/pilot_artifact_review.log",
+    "canonical": "notebooks/archive/pilot_artifact_review.log",
+    "kind": "file"
+  },
+  {
+    "alias": "output/pilot_ctest.log",
+    "canonical": "notebooks/archive/pilot_ctest.log",
+    "kind": "file"
+  },
+  {
+    "alias": "output/pilot_generation.log",
+    "canonical": "notebooks/archive/pilot_generation.log",
+    "kind": "file"
+  },
+  {
+    "alias": "output/pilot_resume.json",
+    "canonical": "notebooks/archive/pilot_resume.json",
+    "kind": "file"
+  },
+  {
+    "alias": "output/presentations",
+    "canonical": "notebooks/archive/presentations",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/reference_audit.json",
+    "canonical": "notebooks/archive/reference_audit.json",
+    "kind": "file"
+  },
+  {
+    "alias": "output/reference_check",
+    "canonical": "datasets/raw/reference_check",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/reference_check_2",
+    "canonical": "datasets/raw/reference_check_2",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/reference_converted_audit.json",
+    "canonical": "notebooks/archive/reference_converted_audit.json",
+    "kind": "file"
+  },
+  {
+    "alias": "output/reference_initial_probe",
+    "canonical": "datasets/raw/reference_initial_probe",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/reference_validation",
+    "canonical": "datasets/raw/reference_validation",
+    "kind": "directory"
+  },
+  {
+    "alias": "output/results.csv",
+    "canonical": "notebooks/archive/results.csv",
+    "kind": "file"
+  },
+  {
+    "alias": "output/validation",
+    "canonical": "datasets/raw/validation",
+    "kind": "directory"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_blind_v1/compact",
+    "canonical": "datasets/processed/dataset_chemar_blind_v1/compact",
+    "kind": "directory"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_blind_v1/reference_profiles",
+    "canonical": "datasets/processed/dataset_chemar_blind_v1/reference_profiles",
+    "kind": "directory"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_blind_v1/predictions.joblib",
+    "canonical": "models/archive/dataset_chemar_blind_v1/predictions.joblib",
+    "kind": "file"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_blind_v1/frozen_ml_m21.zip",
+    "canonical": "models/archive/dataset_chemar_blind_v1/frozen_ml_m21.zip",
+    "kind": "file"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_blind_v1/preregistered.json",
+    "canonical": "datasets/splits/dataset_chemar_blind_v1/preregistered.json",
+    "kind": "file"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_blind_v1/supplement_protocol.json",
+    "canonical": "datasets/splits/dataset_chemar_blind_v1/supplement_protocol.json",
+    "kind": "file"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_blind_v1/plan.json",
+    "canonical": "datasets/splits/dataset_chemar_blind_v1/plan.json",
+    "kind": "file"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_independent_v1/reference_parallel",
+    "canonical": "datasets/raw/dataset_chemar_independent_v1/reference_parallel",
+    "kind": "directory"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_independent_v1/reference_serial",
+    "canonical": "datasets/raw/dataset_chemar_independent_v1/reference_serial",
+    "kind": "directory"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_independent_v1/baseline_and_front_curves.npz",
+    "canonical": "datasets/processed/dataset_chemar_independent_v1/baseline_and_front_curves.npz",
+    "kind": "file"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_independent_v1/independent_design.json",
+    "canonical": "datasets/splits/dataset_chemar_independent_v1/independent_design.json",
+    "kind": "file"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_independent_v1/independent_design.csv",
+    "canonical": "datasets/splits/dataset_chemar_independent_v1/independent_design.csv",
+    "kind": "file"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_learning_v1/compact",
+    "canonical": "datasets/processed/dataset_chemar_learning_v1/compact",
+    "kind": "directory"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_learning_v1/full_diagnostics",
+    "canonical": "datasets/raw/dataset_chemar_learning_v1/full_diagnostics",
+    "kind": "directory"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_learning_v1/compact_dataset.npz",
+    "canonical": "datasets/processed/dataset_chemar_learning_v1/compact_dataset.npz",
+    "kind": "file"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_learning_v1/compact_metadata.csv",
+    "canonical": "datasets/processed/dataset_chemar_learning_v1/compact_metadata.csv",
+    "kind": "file"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_learning_v1/study",
+    "canonical": "models/archive/dataset_chemar_learning_v1/study",
+    "kind": "directory"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_learning_v1/study_initial",
+    "canonical": "models/archive/dataset_chemar_learning_v1/study_initial",
+    "kind": "directory"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_learning_v1/plan.json",
+    "canonical": "datasets/splits/dataset_chemar_learning_v1/plan.json",
+    "kind": "file"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_m21_arrhenius_v1/control_curves.npz",
+    "canonical": "datasets/processed/dataset_chemar_m21_arrhenius_v1/control_curves.npz",
+    "kind": "file"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_m21_two_stage_v1/control_curves.npz",
+    "canonical": "datasets/processed/dataset_chemar_m21_two_stage_v1/control_curves.npz",
+    "kind": "file"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_m21_v1/predictor.joblib",
+    "canonical": "models/archive/dataset_chemar_m21_v1/predictor.joblib",
+    "kind": "file"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_m21_v1/control_curves.npz",
+    "canonical": "datasets/processed/dataset_chemar_m21_v1/control_curves.npz",
+    "kind": "file"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_precision_v1/compact",
+    "canonical": "datasets/processed/dataset_chemar_precision_v1/compact",
+    "kind": "directory"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_precision_v1/datasets",
+    "canonical": "datasets/processed/dataset_chemar_precision_v1/datasets",
+    "kind": "directory"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_precision_v1/reference_profiles",
+    "canonical": "datasets/processed/dataset_chemar_precision_v1/reference_profiles",
+    "kind": "directory"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_precision_v1/full_diagnostics",
+    "canonical": "datasets/raw/dataset_chemar_precision_v1/full_diagnostics",
+    "kind": "directory"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_precision_v1/models",
+    "canonical": "models/archive/dataset_chemar_precision_v1/models",
+    "kind": "directory"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_precision_v1/plan.json",
+    "canonical": "datasets/splits/dataset_chemar_precision_v1/plan.json",
+    "kind": "file"
+  },
+  {
+    "alias": "notebooks/archive/dataset_chemar_radical_phase_v1/phase_model.joblib",
+    "canonical": "models/archive/dataset_chemar_radical_phase_v1/phase_model.joblib",
+    "kind": "file"
+  },
+  {
+    "alias": "datasets/raw/dataset_pilot_42/plan.jsonl",
+    "canonical": "datasets/splits/dataset_pilot_42/plan.jsonl",
+    "kind": "file"
+  },
+  {
+    "alias": "datasets/raw/dataset_reference_final/plan.jsonl",
+    "canonical": "datasets/splits/dataset_reference_final/plan.jsonl",
+    "kind": "file"
+  },
+  {
+    "alias": "datasets/raw/dataset_reference_smoke/plan.jsonl",
+    "canonical": "datasets/splits/dataset_reference_smoke/plan.jsonl",
+    "kind": "file"
+  },
+  {
+    "alias": "datasets/raw/dataset_smoke/plan.jsonl",
+    "canonical": "datasets/splits/dataset_smoke/plan.jsonl",
+    "kind": "file"
+  },
+  {
+    "alias": "datasets/raw/dataset_verified/plan.jsonl",
+    "canonical": "datasets/splits/dataset_verified/plan.jsonl",
+    "kind": "file"
+  },
+  {
+    "alias": "notebooks/chemar_results.sqlite",
+    "canonical": "datasets/processed/chemar_results.sqlite",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_arrhenius_report.py",
+    "canonical": "chemar_research/frozen/reporting/chemar_arrhenius_report.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_arrhenius_study.py",
+    "canonical": "chemar_research/frozen/studies/chemar_arrhenius_study.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_blind_audit.py",
+    "canonical": "chemar_research/frozen/verification/chemar_blind_audit.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_blind_case_audit.py",
+    "canonical": "chemar_research/frozen/verification/chemar_blind_case_audit.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_blind_metrics.py",
+    "canonical": "chemar_research/frozen/verification/chemar_blind_metrics.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_critical_audit.py",
+    "canonical": "chemar_research/frozen/verification/chemar_critical_audit.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_global_reaction.py",
+    "canonical": "chemar_research/frozen/physics/chemar_global_reaction.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_independent_evaluate.py",
+    "canonical": "chemar_research/frozen/verification/chemar_independent_evaluate.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_independent_reference.py",
+    "canonical": "chemar_research/frozen/verification/chemar_independent_reference.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_independent_report.py",
+    "canonical": "chemar_research/frozen/reporting/chemar_independent_report.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_learning_data.py",
+    "canonical": "chemar_research/frozen/datasets/chemar_learning_data.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_learning_report.py",
+    "canonical": "chemar_research/frozen/reporting/chemar_learning_report.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_learning_study.py",
+    "canonical": "chemar_research/frozen/ml/chemar_learning_study.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_m2.py",
+    "canonical": "chemar_research/frozen/physics/chemar_m2.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_m21.py",
+    "canonical": "chemar_research/frozen/physics/chemar_m21.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_m21_inverse.py",
+    "canonical": "chemar_research/frozen/studies/chemar_m21_inverse.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_m21_inverse_report.py",
+    "canonical": "chemar_research/frozen/reporting/chemar_m21_inverse_report.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_m21_kinetics.py",
+    "canonical": "chemar_research/frozen/physics/chemar_m21_kinetics.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_m21_report.py",
+    "canonical": "chemar_research/frozen/reporting/chemar_m21_report.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_m21_study.py",
+    "canonical": "chemar_research/frozen/studies/chemar_m21_study.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_m21_two_stage.py",
+    "canonical": "chemar_research/frozen/physics/chemar_m21_two_stage.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_m21_two_stage_report.py",
+    "canonical": "chemar_research/frozen/reporting/chemar_m21_two_stage_report.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_m21_two_stage_study.py",
+    "canonical": "chemar_research/frozen/studies/chemar_m21_two_stage_study.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_m2_report.py",
+    "canonical": "chemar_research/frozen/reporting/chemar_m2_report.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_m2_study.py",
+    "canonical": "chemar_research/frozen/studies/chemar_m2_study.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_ml_study.py",
+    "canonical": "chemar_research/frozen/ml/chemar_ml_study.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_phase_resample.py",
+    "canonical": "chemar_research/frozen/physics/chemar_phase_resample.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_precision_data.py",
+    "canonical": "chemar_research/frozen/datasets/chemar_precision_data.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_precision_report.py",
+    "canonical": "chemar_research/frozen/reporting/chemar_precision_report.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_precision_study.py",
+    "canonical": "chemar_research/frozen/studies/chemar_precision_study.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_radical_equilibrium.py",
+    "canonical": "chemar_research/frozen/studies/chemar_radical_equilibrium.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_radical_phase.py",
+    "canonical": "chemar_research/frozen/ml/chemar_radical_phase.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_radical_phase_report.py",
+    "canonical": "chemar_research/frozen/reporting/chemar_radical_phase_report.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_research_data.py",
+    "canonical": "chemar_research/frozen/reporting/chemar_research_data.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_reversible_study.py",
+    "canonical": "chemar_research/frozen/studies/chemar_reversible_study.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/freeze_chemar_phase.py",
+    "canonical": "chemar_research/frozen/reporting/freeze_chemar_phase.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/freeze_pilot_models.py",
+    "canonical": "chemar_research/frozen/reporting/freeze_pilot_models.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/pilot_arrhenius_fit.py",
+    "canonical": "chemar_research/frozen/physics/pilot_arrhenius_fit.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/pilot_boundary_convergence.py",
+    "canonical": "chemar_research/frozen/verification/pilot_boundary_convergence.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/pilot_dissociation_fit.py",
+    "canonical": "chemar_research/frozen/physics/pilot_dissociation_fit.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/pilot_edge_calibration.py",
+    "canonical": "chemar_research/frozen/physics/pilot_edge_calibration.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/pilot_edge_correction.py",
+    "canonical": "chemar_research/frozen/physics/pilot_edge_correction.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/pilot_heat_release_fit.py",
+    "canonical": "chemar_research/frozen/physics/pilot_heat_release_fit.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/pilot_two_stage_fit.py",
+    "canonical": "chemar_research/frozen/physics/pilot_two_stage_fit.py",
+    "kind": "file"
+  },
+  {
+    "alias": "scripts/chemar_research_notebook.py",
+    "canonical": "chemar_research/frozen/reporting/chemar_research_notebook.py",
+    "kind": "file"
+  },
+  {
+    "alias": "build-cpp17/chemar.exe",
+    "canonical": "models/archive/frozen_cpp/chemar.exe",
+    "kind": "file"
+  },
+  {
+    "alias": "build-cpp17/chemistry_checks.exe",
+    "canonical": "models/archive/frozen_cpp/chemistry_checks.exe",
+    "kind": "file"
+  },
+  {
+    "alias": "src/chemistry.hpp",
+    "canonical": "include/chemistry.hpp",
+    "kind": "file"
+  },
+  {
+    "alias": "src/solver.hpp",
+    "canonical": "include/solver.hpp",
+    "kind": "file"
+  }
+]

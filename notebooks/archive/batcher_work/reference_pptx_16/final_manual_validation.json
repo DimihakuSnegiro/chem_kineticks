@@ -1,0 +1,98 @@
+{
+  "integrity": {
+    "chart_count": 2,
+    "claim_boundary": "Structural package checks only; no slide text, notes, formulas, chart values, or native PowerPoint execution were inspected.",
+    "finding_count": 0,
+    "findings": [],
+    "notes_parts_skipped": 16,
+    "relationship_part_count": 44,
+    "slide_count": 16,
+    "status": "pass"
+  },
+  "layout": {
+    "finding_count": 0,
+    "findings": [],
+    "slide_count": 16,
+    "slide_size_in": [
+      11.6944,
+      8.2639
+    ],
+    "warning_count": 1,
+    "warnings": [
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "4",
+        "object_kind": "sp",
+        "slide": 14
+      }
+    ]
+  },
+  "charts": {
+    "claim_boundary": "OOXML/workbook structural validation only; source provenance and native PowerPoint opening remain separate checks.",
+    "expected_quantitative_chart_slides": [
+      13,
+      14
+    ],
+    "failed_slide_count": 0,
+    "failed_slides": [],
+    "formal_human_reviewed": false,
+    "native_application_open_verified": false,
+    "package_sha256": "d38f5947149e5e220dab0bd2050cb65c87911ce59bc999bcabddd89cbe36d9d0",
+    "passed": true,
+    "required_embedded_workbook_slides": [
+      13,
+      14
+    ],
+    "results": [
+      {
+        "approved_source_figure_exception": false,
+        "charts": [
+          {
+            "cache_reference_ranges_verified": true,
+            "embedded_workbook_count": 1,
+            "embedded_workbook_sheet_count": 1,
+            "native_chart_types": [
+              "scatterChart"
+            ],
+            "numeric_cache_point_count": 56,
+            "series_formula_count": 8,
+            "workbook_numeric_cell_count": 56
+          }
+        ],
+        "failure_codes": [],
+        "native_chart_count": 1,
+        "raster_picture_count": 0,
+        "required_native_chart_count": 1,
+        "slide_number": 13,
+        "status": "passed"
+      },
+      {
+        "approved_source_figure_exception": false,
+        "charts": [
+          {
+            "cache_reference_ranges_verified": true,
+            "embedded_workbook_count": 1,
+            "embedded_workbook_sheet_count": 1,
+            "native_chart_types": [
+              "scatterChart"
+            ],
+            "numeric_cache_point_count": 8,
+            "series_formula_count": 2,
+            "workbook_numeric_cell_count": 8
+          }
+        ],
+        "failure_codes": [],
+        "native_chart_count": 1,
+        "raster_picture_count": 0,
+        "required_native_chart_count": 1,
+        "slide_number": 14,
+        "status": "passed"
+      }
+    ],
+    "schema_version": "owner-private.quantitative-chart-native-gate.v1",
+    "slide_count": 16,
+    "source_attachments_accessed": false,
+    "target_application": "portable",
+    "validated_slide_count": 2
+  }
+}

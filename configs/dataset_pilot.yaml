@@ -3,7 +3,7 @@ purpose: dataset
 initial_yaml: ../data/reference/initial.yaml
 species_yaml: ../data/reference/species.yaml
 reactions_yaml: ../data/reference/reactions.yaml
-solver_executable: ../build-cpp17/chemar.exe
+solver_executable: ../build/chemar/chemar
 verification:
   baseline: cpp_solver
   thermo_interpretation: explicit_intervals

@@ -10,7 +10,8 @@ from .pipeline import generate
 
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description="Generate independent CHEMAR trajectories with Latin hypercube initial conditions.")
-    parser.add_argument("--config", type=Path, default=Path("configs/dataset.yaml"))
+    parser.add_argument("--config", type=Path,
+                        default=Path(__file__).resolve().parents[1] / "configs/dataset.yaml")
     parser.add_argument("--output", type=Path, required=True, help="Dedicated campaign directory")
     parser.add_argument("--profile", default="trial", help="Experiment count profile from YAML (default: trial)")
     parser.add_argument("--experiments", type=int, help="Override profile count")

@@ -1,0 +1,55 @@
+{
+  "campaign_id": "b4f846c76eb332eb2d70673e23236f7eae3d082d4994ecbe5acb0078f98fe403",
+  "updated_utc": "2026-12-15T20:45:55.361974+00:00",
+  "experiments": 101,
+  "status_counts": {
+    "success": 101
+  },
+  "planned_split_counts": {
+    "train": 80,
+    "validation": 10,
+    "test": 10,
+    "control": 1
+  },
+  "actual_split_status_counts": {
+    "train": {
+      "success": 80
+    },
+    "validation": {
+      "success": 10
+    },
+    "test": {
+      "success": 10
+    },
+    "control": {
+      "success": 1
+    }
+  },
+  "successful_rows": 633093,
+  "successful_csv_bytes": 1160350227,
+  "exported_trajectories": 101,
+  "export_failures": 0,
+  "parquet_bytes": 356308902,
+  "latest_attempt_solver_seconds_total": 234.57943860000114,
+  "last_session": {
+    "started_utc": "2026-12-15T20:45:53.267630+00:00",
+    "workers": 6,
+    "timeout_s": 180,
+    "resume": true,
+    "retry_failed": false,
+    "export_only": false,
+    "simulations": 0,
+    "successful_simulations": 0,
+    "solver_seconds": 0.0,
+    "exports": 0,
+    "export_seconds": 0.0,
+    "processed": 101,
+    "busy_trajectories": 0,
+    "worker_errors": 0,
+    "finished_utc": "2026-12-15T20:45:55.330187+00:00",
+    "wall_seconds": 2.0721220999998877,
+    "interrupted": false,
+    "simulations_per_wall_second": 0.0,
+    "mean_solver_seconds": null
+  }
+}

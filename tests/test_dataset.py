@@ -23,11 +23,11 @@ from chemar_dataset.pipeline import campaign_lock, export_experiment, generate, 
 from chemar_dataset.storage import atomic_json, expected_columns, read_json, sha256, stream_csv
 
 ROOT = Path(__file__).resolve().parents[1]
-EXECUTABLE = ROOT / "build-cpp17" / ("chemar.exe" if __import__("os").name == "nt" else "chemar")
-
-
 def reference_config():
     return load_config(ROOT / "configs" / "dataset_smoke.yaml")
+
+
+EXECUTABLE = Path(reference_config()["solver_executable"])
 
 
 class SamplingTests(unittest.TestCase):

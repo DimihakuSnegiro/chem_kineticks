@@ -23,7 +23,7 @@ if(NOT yaml-cpp_FOUND)
   FetchContent_MakeAvailable(yaml-cpp)
 endif()
 add_library(chemistry src/chemistry.cpp src/solver.cpp src/yaml_loader.cpp)
-target_include_directories(chemistry PUBLIC src)
+target_include_directories(chemistry PUBLIC include)
 target_link_libraries(chemistry PUBLIC yaml-cpp::yaml-cpp)
 if(MSVC)
   target_compile_options(chemistry PRIVATE /W4)
@@ -39,9 +39,12 @@ if(BUILD_TESTING)
   add_executable(chemistry_checks tests/chemistry_checks.cpp)
   target_link_libraries(chemistry_checks PRIVATE chemistry)
   add_test(NAME chemistry_checks COMMAND chemistry_checks ${CMAKE_CURRENT_SOURCE_DIR}/data)
+  add_executable(check_thermo_continuity tests/check_thermo_continuity.cpp)
+  target_link_libraries(check_thermo_continuity PRIVATE chemistry)
   find_package(Python3 COMPONENTS Interpreter)
   if(Python3_Interpreter_FOUND)
-    add_test(NAME dataset_infrastructure COMMAND ${Python3_EXECUTABLE} -m unittest discover
+    add_test(NAME dataset_infrastructure COMMAND ${CMAKE_COMMAND} -E env
+      "CHEMAR_EXECUTABLE=$<TARGET_FILE:chemar>" ${Python3_EXECUTABLE} -m unittest discover
       -s tests -p "test_*.py" -v)
     set_tests_properties(dataset_infrastructure PROPERTIES WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}
       LABELS "infrastructure")

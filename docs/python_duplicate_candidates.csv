@@ -1,0 +1,5 @@
+id,functions,disposition
+c0d4a31a559a,chemar_research/reporting/chemar_independent_report.py:19:read_csv | chemar_research/reporting/chemar_learning_report.py:27:rows,Проверить контракт; замороженные реализации сохраняются
+0c3fce4eaa84,chemar_research/reporting/chemar_independent_report.py:24:read_json | chemar_research/reporting/chemar_precision_report.py:28:document | chemar_research/reporting/freeze_pilot_models.py:39:json_value,Проверить контракт; замороженные реализации сохраняются
+4e13c5e885ab,chemar_research/reporting/chemar_learning_report.py:31:number | chemar_research/reporting/chemar_precision_report.py:32:fmt,Проверить контракт; замороженные реализации сохраняются
+b8eb6879d66d,chemar_research/reporting/chemar_m21_report.py:28:fmt | chemar_research/reporting/chemar_radical_phase_report.py:19:fmt,Проверить контракт; замороженные реализации сохраняются

@@ -1,0 +1,63 @@
+{
+  "registered_utc": "2026-12-17T15:25:18.926447+00:00",
+  "locked_files": {
+    "plan": "ac1cfdf1d5eaabb9d7df6a668697bafa38d33232e60dcdd67593538639be30af",
+    "models": "a659d5af18520a2c30e2a41dc48c052a185a1c3bde8fb85b3e6223e364e7854e",
+    "archive": "c9b23ea3c09bad9049d0b04eb3d0c67e0d38c2e30fb2415bf5b74068dce73a7d",
+    "forecasts": "20fe062cc7b4108051a08c075e1ebf2f8dde7254ca526e0149fad330c46f587a"
+  },
+  "sample_counts": {
+    "sobol": 32,
+    "boundary_face": 6,
+    "boundary_edge": 12
+  },
+  "metrics": [
+    "front_T_K_mae",
+    "front_H2_mae",
+    "front_O2_mae",
+    "front_H2O_mae",
+    "front_H_mae",
+    "front_O_mae",
+    "front_OH_mae",
+    "front_pressure_Pa_mae",
+    "t03_error_pct",
+    "ignition_error_pct",
+    "front_width_error_pct",
+    "t03_error_ns",
+    "ignition_error_ns",
+    "terminal_T_K_error",
+    "terminal_H2O_error",
+    "equilibrium_T_K_error"
+  ],
+  "comparison": "49 equal-phase CHEMAR crossings, errors at same physical times",
+  "full_horizon_s": 0.001,
+  "distribution": [
+    "median_absolute",
+    "mean_absolute",
+    "p95_absolute",
+    "maximum_absolute"
+  ],
+  "separate_cohorts": [
+    "sobol",
+    "boundary",
+    "boundary_face",
+    "boundary_edge"
+  ],
+  "physical_thresholds": {
+    "mass_rel": 1e-12,
+    "atoms_rel": 1e-12,
+    "energy_rel": 1e-08,
+    "eos_rel": 1e-12,
+    "minimum_C": 0.0,
+    "minimum_temperature_step_K": -1e-08,
+    "minimum_entropy_step_J_m3_K": -1e-08
+  },
+  "post_export": "adaptive scalar clock, reconstruct composition and pressure from frozen M2.1",
+  "comparison_to_ML": "direct frozen predictions, no alignment and no fitting",
+  "controls": [
+    0,
+    16,
+    32,
+    49
+  ]
+}

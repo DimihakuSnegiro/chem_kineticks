@@ -1,0 +1,3 @@
+{"experiment_id": 0, "mole_fractions": {"H2": 0.6667, "O2": 0.3333}, "parameters": {"density_kg_m3": 0.18000000000005043, "equivalence_ratio": 1.0001500150015001, "temperature_K": 1100.0}, "split": "train"}
+{"experiment_id": 1, "mole_fractions": {"H2": 0.6667, "O2": 0.3333}, "parameters": {"density_kg_m3": 0.18000000000005043, "equivalence_ratio": 1.0001500150015001, "temperature_K": 1100.0}, "split": "train"}
+{"experiment_id": 2, "mole_fractions": {"H2": 0.6667, "O2": 0.3333}, "parameters": {"density_kg_m3": 0.18000000000005043, "equivalence_ratio": 1.0001500150015001, "temperature_K": 1100.0}, "split": "validation"}

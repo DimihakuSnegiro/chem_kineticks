@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import copy
 import math
+import os
 from pathlib import Path
 
 import numpy as np
@@ -64,9 +65,17 @@ def load_config(path: Path) -> dict:
     if cfg.get("purpose") not in ("dataset", "reference_smoke", "experimental_dataset"):
         raise ValueError("purpose must be dataset, reference_smoke or experimental_dataset")
     for key in ("initial_yaml", "species_yaml", "reactions_yaml", "solver_executable"):
-        cfg[key] = str((path.parent / cfg[key]).resolve())
-        if not Path(cfg[key]).is_file():
-            raise ValueError(f"File not found: {cfg[key]}")
+        requested = cfg[key]
+        if key == "solver_executable" and os.environ.get("CHEMAR_EXECUTABLE"):
+            requested = os.environ["CHEMAR_EXECUTABLE"]
+            if not Path(requested).is_absolute():
+                raise ValueError("CHEMAR_EXECUTABLE must be an absolute path")
+        candidate = (path.parent / requested).resolve()
+        if key == "solver_executable" and os.name == "nt" and not candidate.suffix and not candidate.is_file():
+            candidate = candidate.with_suffix(".exe")
+        if not candidate.is_file():
+            raise ValueError(f"File not found: {candidate}")
+        cfg[key] = str(candidate)
     ranges = cfg.get("sampling", {}).get("ranges", {})
     if set(ranges) != set(PARAMETERS):
         raise ValueError(f"sampling.ranges must contain exactly {PARAMETERS}")

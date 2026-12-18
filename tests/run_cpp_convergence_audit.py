@@ -12,17 +12,23 @@ from chemar_dataset.config import load_config
 from chemar_dataset.pipeline import generate, read_plan
 from chemar_dataset.storage import atomic_json, sha256
 
+ROOT = Path(__file__).resolve().parents[1]
+PILOT = ROOT / "datasets/raw/dataset_pilot_42"
+PILOT_PLAN = ROOT / "datasets/splits/dataset_pilot_42/plan.jsonl"
+
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--source", type=Path, default=Path("output/dataset_pilot_42"))
-    parser.add_argument("--output", type=Path, default=Path("output/dataset_convergence_audit"))
+    parser.add_argument("--source", type=Path, default=PILOT)
+    parser.add_argument("--plan", type=Path, help="Override the source campaign's split file")
+    parser.add_argument("--output", type=Path, default=ROOT / "output/dataset_convergence_audit")
     parser.add_argument("--suite", choices=["ladder", "nonlinear", "step", "strict_cap"], default="ladder")
     args = parser.parse_args()
-    cfg = load_config(Path("configs/dataset_pilot.yaml"))
+    cfg = load_config(ROOT / "configs/dataset_pilot.yaml")
     cfg.update(include_control=False)
     ids = [100, 39, 72, 57, 29]
-    experiments = {e["experiment_id"]: e for e in read_plan(args.source)}
+    plan_path = args.plan or (PILOT_PLAN if args.source.resolve() == PILOT else None)
+    experiments = {e["experiment_id"]: e for e in read_plan(args.source, plan_path=plan_path)}
     cfg["explicit_design"] = [experiments[i] for i in ids]
     cfg["execution"].update(workers=5, timeout_s=120)
     if args.suite == "ladder":
@@ -44,7 +50,8 @@ def main():
         cases = [(f"rtol_1e-7_maxstep_{h:g}", dict(relative_tolerance=1e-7,
                     absolute_tolerance_mol_m3=1e-12, nonlinear_tolerance=1e-3, max_step_s=h)) for h in (1e-6, 1e-7)]
     hashes = {str(p): sha256(p) for p in [Path(cfg["solver_executable"]),
-              *Path("src").glob("*"), *Path("data/reference").glob("*.yaml")] if p.is_file()}
+              *(ROOT / "src").glob("*"), *(ROOT / "include").glob("*"),
+              *(ROOT / "data/reference").glob("*.yaml")] if p.is_file()}
     reports = []
     for label, settings in cases:
         candidate = copy.deepcopy(cfg)

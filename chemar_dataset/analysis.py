@@ -21,9 +21,9 @@ from .config import PARAMETERS, effective_initial, load_yaml
 from .storage import atomic_json, read_json, sha256, stream_csv, expected_columns
 
 
-def records(root):
+def records(root, *, plan_path: Path | None = None):
     from .pipeline import read_plan, run_directory
-    for experiment in read_plan(root):
+    for experiment in read_plan(root, plan_path=plan_path):
         path = run_directory(root, experiment) / "metadata.json"
         metadata = read_json(path) if path.exists() else dict(status="pending")
         yield experiment, metadata

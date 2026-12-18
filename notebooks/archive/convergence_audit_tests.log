@@ -1,0 +1,24 @@
+test_invalid_grids_nonfinite_and_extrapolation_rejected (test_convergence.ConvergenceTests) ... ok
+test_phase_alignment_does_not_replace_physical_time_error (test_convergence.ConvergenceTests) ... ok
+test_timeout_is_incomplete_and_available_comparisons_are_retained (test_convergence.ConvergenceTests) ... ok
+test_union_grid_captures_peak_missed_by_one_sided_comparison (test_convergence.ConvergenceTests) ... ok
+test_configuration_rejects_unjustified_or_nonphysical_ranges (test_dataset.SamplingTests) ... ok
+test_cpp_input_pin_and_no_historical_dependency (test_dataset.SamplingTests) ... ok
+test_lhs_strata_normalization_and_composition_parameterization (test_dataset.SamplingTests) ... ok
+test_reference_and_solver_settings_unchanged (test_dataset.SamplingTests) ... ok
+test_seed_and_independent_splits (test_dataset.SamplingTests) ... ok
+test_parallel_resume_export_repair_and_no_cross_trajectory_leak (test_dataset.SolverIntegrationTests) ... ok
+test_plan_integrity_and_exclusive_lock (test_dataset.SolverIntegrationTests) ... ok
+test_single_solver_error_isolated_from_other_experiments (test_dataset.SolverIntegrationTests) ... ok
+test_timeout_failure_skip_and_retry (test_dataset.SolverIntegrationTests) ... ok
+test_corruption_rejected_and_partial_export_never_published (test_dataset.StreamingTests) ... ok
+test_incomplete_schema_rejected (test_dataset.StreamingTests) ... ok
+test_multibatch_lossless_float64_export_and_adaptive_grid (test_dataset.StreamingTests) ... ok
+test_authorized_interpretation_lhs_and_separate_control (test_pilot.PilotContractTests) ... ok
+test_consolidation_preserves_precision_ids_and_records_failure (test_pilot.PilotContractTests) ... ok
+test_convergence_detects_temperature_and_ignition_error (test_pilot.PilotContractTests) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 19.610s
+
+OK

@@ -1,0 +1,29 @@
+{
+  "registered_utc": "2026-12-17T15:28:07.458450+00:00",
+  "source_sha256": "743fdc4d5b4bc2238e373380f4e26a825ef96444d4f12dcce4628cb26d3c311e",
+  "original_lock_sha256": "b1e83a1e4124851c7555818f12cd4144922c7e981ce1a2b26c3b2e77a6f4c8d1",
+  "metrics": [
+    "pointwise absolute errors",
+    "per-trajectory MAE",
+    "absolute relative errors of t03",
+    "median",
+    "p95",
+    "p99",
+    "maximum",
+    "direct and adaptive balance audit",
+    "paired acceleration"
+  ],
+  "timing_ids": [
+    0,
+    16,
+    32,
+    49
+  ],
+  "grid_points": 2049,
+  "ml_repeats": 5,
+  "detailed_repeats": 1,
+  "timing_reference": "serial CHEMAR generation, native CSV, read, standard CSV",
+  "timing_ML": "UV, phase projection, coefficient prediction, 2049 samples and the same standard CSV",
+  "timing_excludes": "initial loading of models and libraries once per process",
+  "evaluation": "same fixed model, geometry and physical-time front locations"
+}

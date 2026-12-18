@@ -143,8 +143,10 @@ def prepare(root: Path, cfg: dict, count: int, resume: bool) -> dict:
     return manifest
 
 
-def read_plan(root: Path):
-    with (root / "plan.jsonl").open(encoding="utf-8") as stream:
+def read_plan(root: Path, *, plan_path: Path | None = None):
+    """Read the campaign's plan or an explicitly supplied archived split."""
+    path = root / "plan.jsonl" if plan_path is None else plan_path
+    with path.open(encoding="utf-8") as stream:
         for line in stream:
             yield json.loads(line)
 

@@ -1,7 +1,7 @@
 """Audit an already generated pilot; never launches or changes numerical runs.
 
 Adds a review of completed convergence levels even if a tighter level timed out.
-Run: python tests/verify_pilot_artifacts.py output/dataset_pilot_42 --refresh-notebook
+Run: python tests/verify_pilot_artifacts.py
 """
 import argparse
 from collections import Counter
@@ -18,9 +18,19 @@ from chemar_dataset.analysis import records, trajectory_path, values, compare_tr
 from chemar_dataset.config import load_yaml
 from chemar_dataset.storage import atomic_json, read_json, sha256
 
+ROOT = Path(__file__).resolve().parents[1]
+PILOT = ROOT / "datasets/raw/dataset_pilot_42"
+PILOT_PLAN = ROOT / "datasets/splits/dataset_pilot_42/plan.jsonl"
+FROZEN_SOLVER = ROOT / "models/archive/frozen_cpp/chemar.exe"
 
-def verify(root, refresh_notebook=False):
+
+def verify(root, refresh_notebook=False, *, write=False, plan_path=None):
     root = root.resolve()
+    archived = root == PILOT
+    if archived and (write or refresh_notebook):
+        raise ValueError("Copy the archive to a separate campaign before regenerating reports")
+    if archived and plan_path is None:
+        plan_path = PILOT_PLAN
     metadata = read_json(root / "metadata.json")
     # Verify the checksums published by the original finalizer before adding review fields.
     for filename, description in metadata["files"].items():
@@ -34,7 +44,7 @@ def verify(root, refresh_notebook=False):
     for field in parquet.schema_arrow:
         if field.name not in ("experiment_id", "row_index", "split"):
             assert field.type == pa.float64(), field
-    expected = {e["experiment_id"]: e for e, _ in records(root)}
+    expected = {e["experiment_id"]: e for e, _ in records(root, plan_path=plan_path)}
     counts, times, indices = Counter(), {}, {}
     for batch in parquet.iter_batches(batch_size=8192):
         data = batch.to_pydict()
@@ -48,13 +58,19 @@ def verify(root, refresh_notebook=False):
             counts[experiment_id] += 1
             times[experiment_id], indices[experiment_id] = t, row_index
     assert sum(counts.values()) == 633093
-    for e, m in records(root):
+    for e, m in records(root, plan_path=plan_path):
         assert counts[e["experiment_id"]] == m["accepted_steps"] + 1
         assert times[e["experiment_id"]] == .001
     # Dataset acceptance uses the recorded C++ YAML/binary hashes only.
     # Historical Fortran/r1 are archived and are not read by this verifier.
-    for key in ("species_yaml", "reactions_yaml", "initial_yaml", "solver_executable"):
-        assert sha256(Path(metadata["config"][key])) == metadata["solver_identity"]["files"][key]
+    input_files = {f"{name}_yaml": root / "snapshot" / f"{name}.yaml"
+                   for name in ("species", "reactions", "initial")}
+    if archived:
+        # The snapshot initial has campaign-specific time and tolerance overrides.
+        input_files["initial_yaml"] = ROOT / "data/reference/initial.yaml"
+    input_files["solver_executable"] = FROZEN_SOLVER if archived else Path(metadata["config"]["solver_executable"])
+    for key, path in input_files.items():
+        assert sha256(path) == metadata["solver_identity"]["files"][key], path
     # Preserve and explicitly report every failed verification run too.
     failures, available = [], []
     names = metadata["species_order"]
@@ -68,9 +84,6 @@ def verify(root, refresh_notebook=False):
             else:
                 available.append(dict(experiment_id=e["experiment_id"], factor=factor,
                                       **compare_trajectories(values(trajectory_path(root, e)), values(trajectory_path(level, e)), names)))
-    with (root / "convergence/failed_experiments.csv").open("w", encoding="utf-8", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=["experiment_id", "factor", "status", "reason", "metadata_path"])
-        writer.writeheader(); writer.writerows(failures)
     report = read_json(root / "validation_report.json")
     report["convergence"]["available_comparisons_to_nominal"] = available
     report["convergence"]["failed_verification_experiments"] = failures
@@ -79,6 +92,13 @@ def verify(root, refresh_notebook=False):
                                     source_hashes_unchanged=True, solver_and_input_hashes_unchanged=True,
                                     physical_float64=True, finite=True, complete_accepted_steps=True,
                                     split_leakage=False, verifier_sha256=sha256(Path(__file__)))
+    if not (write or refresh_notebook):
+        print(report["artifact_checks"])
+        return report
+    with (root / "convergence/failed_experiments.csv").open("w", encoding="utf-8", newline="") as stream:
+        writer = csv.DictWriter(stream, fieldnames=["experiment_id", "factor", "status", "reason", "metadata_path"])
+        writer.writeheader()
+        writer.writerows(failures)
     atomic_json(root / "validation_report.json", report)
     atomic_json(root / "convergence/report.json", report["convergence"])
     metadata["files"]["validation_report.json"] = dict(sha256=sha256(root / "validation_report.json"), bytes=(root / "validation_report.json").stat().st_size)
@@ -95,7 +115,9 @@ def verify(root, refresh_notebook=False):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("campaign", type=Path)
+    parser.add_argument("campaign", type=Path, nargs="?", default=PILOT)
+    parser.add_argument("--plan", type=Path)
+    parser.add_argument("--write", action="store_true", help="Update report files in a new campaign")
     parser.add_argument("--refresh-notebook", action="store_true")
     args = parser.parse_args()
-    verify(args.campaign, args.refresh_notebook)
+    verify(args.campaign, args.refresh_notebook, write=args.write, plan_path=args.plan)
