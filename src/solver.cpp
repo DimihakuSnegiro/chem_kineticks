@@ -292,7 +292,7 @@ static std::map<std::string, double> atom_totals(const Mechanism& m, const State
     return totals;
 }
 
-Statistics integrate(const Input& in) {
+Statistics integrate(const Mechanism& mechanism, const Experiment& in) {
     if (in.csv.has_parent_path()) {
         std::filesystem::create_directories(in.csv.parent_path());
     }
@@ -304,14 +304,26 @@ Statistics integrate(const Input& in) {
     }
 
     out << std::setprecision(17);
-    csv_header(out, in.mechanism);
+    csv_header(out, mechanism);
 
+    auto stats = integrate_observed(mechanism, in, [&](const State& state) {
+        csv_row(out, mechanism, state, in.explicit_reverse);
+    });
+    out.close();
+    if (!out) {
+        throw std::runtime_error("Ошибка закрытия или сброса буфера CSV");
+    }
+    return stats;
+}
+
+Statistics integrate_observed(const Mechanism& mechanism, const Experiment& in,
+                              const StateObserver& observe) {
     State state = in.initial;
-    csv_row(out, in.mechanism, state, in.explicit_reverse);
+    observe(state);
 
-    const double e0 = energy(in.mechanism, state);
-    const double mass0 = mass(in.mechanism, state);
-    const auto atoms0 = atom_totals(in.mechanism, state);
+    const double e0 = energy(mechanism, state);
+    const double mass0 = mass(mechanism, state);
+    const auto atoms0 = atom_totals(mechanism, state);
     const auto& cfg = in.solver;
 
     Statistics stats;
@@ -334,11 +346,11 @@ Statistics integrate(const Input& in) {
         State accepted;
 
         try {
-            const State full = implicit_step(in.mechanism, state, dt, e0,
+            const State full = implicit_step(mechanism, state, dt, e0,
                                              cfg, in.explicit_reverse);
-            const State half = implicit_step(in.mechanism, state, dt / 2, e0,
+            const State half = implicit_step(mechanism, state, dt / 2, e0,
                                              cfg, in.explicit_reverse);
-            accepted = implicit_step(in.mechanism, half, dt / 2, e0,
+            accepted = implicit_step(mechanism, half, dt / 2, e0,
                                      cfg, in.explicit_reverse);
 
             for (size_t i = 0; i < state.c.size(); ++i) {
@@ -378,12 +390,12 @@ Statistics integrate(const Input& in) {
         ++stats.accepted;
 
         stats.max_mass_error = std::max(stats.max_mass_error,
-            std::abs(mass(in.mechanism, state) / mass0 - 1));
+            std::abs(mass(mechanism, state) / mass0 - 1));
 
         stats.max_energy_error = std::max(stats.max_energy_error,
-            std::abs(energy(in.mechanism, state) - e0) / std::max(1.0, std::abs(e0)));
+            std::abs(energy(mechanism, state) - e0) / std::max(1.0, std::abs(e0)));
 
-        for (const auto& [a, total] : atom_totals(in.mechanism, state)) {
+        for (const auto& [a, total] : atom_totals(mechanism, state)) {
             stats.max_atom_error = std::max(stats.max_atom_error,
                 std::abs(total - atoms0.at(a)) / std::max(1.0, atoms0.at(a)));
         }
@@ -395,17 +407,11 @@ Statistics integrate(const Input& in) {
         }
 
         if (stats.accepted % in.save_every == 0 || state.time == in.end_time) {
-            csv_row(out, in.mechanism, state, in.explicit_reverse);
+            observe(state);
         }
 
         dt = std::min(cfg.max_step,
             dt * std::clamp(0.85 / std::sqrt(std::max(error, 1e-8)), 0.5, 1.5));
-    }
-
-    out.close();
-
-    if (!out) {
-        throw std::runtime_error("Ошибка закрытия или сброса буфера CSV");
     }
 
     stats.final = state;

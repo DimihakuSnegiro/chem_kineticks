@@ -1,0 +1,8 @@
+data_directory: .
+experiments:
+  - {}
+  - temperature_K: 1000.0
+  - temperature_K: 1200.0
+    density_kg_m3: 0.22
+  - temperature_K: 1150.0
+    mole_fractions: {H2: 0.6, O2: 0.3, N2: 0.7}

@@ -1,4 +1,4 @@
-#include "solver.hpp"
+#include "batch.hpp"
 
 #include <yaml-cpp/yaml.h>
 
@@ -74,15 +74,14 @@ static Arrhenius arr(const YAML::Node& n) {
     return a;
 }
 
-Input load(const std::filesystem::path& directory) {
-    Input in;
+static Mechanism load_mechanism(const std::filesystem::path& directory,
+                                std::map<std::string, int>& index) {
+    Mechanism mechanism;
     const auto sp = YAML::LoadFile((directory / "species.yaml").string());
 
     if (sp["model"].as<std::string>() != "Glushko_Gurvich") {
         throw std::runtime_error("Неподдерживаемая термодинамическая модель");
     }
-
-    std::map<std::string, int> index;
 
     for (const auto& node : sp["species"]) {
         Species s;
@@ -94,7 +93,7 @@ Input load(const std::filesystem::path& directory) {
             throw std::runtime_error("Некорректное или повторяющееся имя вещества");
         }
 
-        index[s.name] = int(in.mechanism.species.size());
+        index[s.name] = int(mechanism.species.size());
         s.molar_mass = number(node["molar_mass_kg_mol"]);
 
         for (const auto& a : node["atoms"]) {
@@ -121,7 +120,7 @@ Input load(const std::filesystem::path& directory) {
             s.thermo.push_back(interval);
         }
 
-        in.mechanism.species.push_back(s);
+        mechanism.species.push_back(s);
     }
 
     const auto reactions = YAML::LoadFile((directory / "reactions.yaml").string());
@@ -162,12 +161,16 @@ Input load(const std::filesystem::path& directory) {
             }
         }
 
-        in.mechanism.reactions.push_back(r);
+        mechanism.reactions.push_back(r);
     }
 
-    prepare(in.mechanism);
+    prepare(mechanism);
+    return mechanism;
+}
 
-    const auto init = YAML::LoadFile((directory / "initial.yaml").string());
+static Experiment read_experiment(const YAML::Node& init, const Mechanism& mechanism,
+                                  const std::map<std::string, int>& index) {
+    Experiment in;
 
     if (init["mode"].as<std::string>() != "constant_density_energy") {
         throw std::runtime_error("Реализован только режим IPR=3");
@@ -191,7 +194,7 @@ Input load(const std::filesystem::path& directory) {
 
         in.initial.c[i] = v;
         sum += v;
-        mean_mass += v * in.mechanism.species[i].molar_mass;
+        mean_mass += v * mechanism.species[i].molar_mass;
     }
 
     if (!(sum > 0 && mean_mass > 0 && in.initial.density > 0)) {
@@ -201,8 +204,7 @@ Input load(const std::filesystem::path& directory) {
         c *= in.initial.density / mean_mass;
     }
 
-    if (in.initial.temperature < in.mechanism.Tmin
-        || in.initial.temperature > in.mechanism.Tmax) {
+    if (in.initial.temperature < mechanism.Tmin || in.initial.temperature > mechanism.Tmax) {
         throw std::runtime_error("Начальная температура вне общего термодинамического диапазона");
     }
 
@@ -216,7 +218,7 @@ Input load(const std::filesystem::path& directory) {
     in.explicit_reverse = mode == "explicit";
 
     if (in.explicit_reverse) {
-        for (const auto& r : in.mechanism.reactions) {
+        for (const auto& r : mechanism.reactions) {
             if (r.reversible && !r.reverse) {
                 throw std::runtime_error("Не заданы параметры Аррениуса для обратной реакции");
             }
@@ -251,12 +253,76 @@ Input load(const std::filesystem::path& directory) {
         throw std::runtime_error("Некорректные параметры интегрирования");
     }
 
-    in.csv = init["output"]["csv"].as<std::string>();
+    in.save_every = positive_integer(init["output"]["save_every"]);
+    return in;
+}
 
-    if (in.csv.empty()) {
+Input load(const std::filesystem::path& directory) {
+    std::map<std::string, int> index;
+    Input in;
+    in.mechanism = load_mechanism(directory, index);
+    const auto init = YAML::LoadFile((directory / "initial.yaml").string());
+    in.experiment = read_experiment(init, in.mechanism, index);
+    in.experiment.csv = init["output"]["csv"].as<std::string>();
+
+    if (in.experiment.csv.empty()) {
         throw std::runtime_error("Пустой путь к CSV");
     }
 
-    in.save_every = positive_integer(init["output"]["save_every"]);
     return in;
+}
+
+Batch load_batch(const std::filesystem::path& configuration) {
+    const auto config = YAML::LoadFile(configuration.string());
+    if (!config.IsMap()) {
+        throw std::runtime_error("Ожидалась карта параметров пакетного запуска");
+    }
+
+    const auto cases = config["experiments"];
+    if (!cases.IsSequence() || cases.size() == 0) {
+        throw std::runtime_error("experiments должен быть непустым списком");
+    }
+
+    const auto data_directory = config["data_directory"];
+    const auto directory = configuration.parent_path()
+        / (data_directory ? data_directory.as<std::string>() : ".");
+    const auto base = YAML::LoadFile((directory / "initial.yaml").string());
+    if (!base.IsMap()) {
+        throw std::runtime_error("Ожидалась карта параметров в initial.yaml");
+    }
+
+    std::map<std::string, int> index;
+    Batch batch;
+    batch.mechanism = load_mechanism(directory, index);
+    batch.experiments.reserve(cases.size());
+
+    for (const auto& experiment : cases) {
+        try {
+            if (!experiment.IsMap()) {
+                throw std::runtime_error("Ожидалась карта параметров эксперимента");
+            }
+
+            auto init = YAML::Clone(base);
+            std::set<std::string> seen;
+            for (const auto& field : experiment) {
+                const auto key = field.first.as<std::string>();
+                if (key != "temperature_K" && key != "density_kg_m3"
+                    && key != "mole_fractions" && key != "time_end_s") {
+                    throw std::runtime_error("Неизвестный параметр эксперимента: " + key);
+                }
+                if (!seen.insert(key).second) {
+                    throw std::runtime_error("Повторяющийся параметр эксперимента: " + key);
+                }
+                init.remove(key);
+                init[key] = field.second;
+            }
+
+            batch.experiments.push_back(read_experiment(init, batch.mechanism, index));
+        } catch (const std::exception& e) {
+            throw std::runtime_error("Эксперимент " + std::to_string(batch.experiments.size() + 1)
+                                     + ": " + e.what());
+        }
+    }
+
+    return batch;
 }

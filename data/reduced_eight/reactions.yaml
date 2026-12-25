@@ -1,0 +1,143 @@
+units: SI_mol_m_s_K
+reactions:
+- id: 1
+  legacy_type: 8
+  reactants:
+    H: 1
+    O2: 1
+  products:
+    O: 1
+    OH: 1
+  reversible: true
+  forward:
+    A: 245652184.77323008
+    n: 0.0
+    activation_temperature_K: 7784.8648128548075
+  legacy_activation_energy_J_mol: 64726.48
+  legacy_trailing_values:
+  - 1000.0
+  - 2000.0
+- id: 2
+  legacy_type: 8
+  reactants:
+    O: 1
+    H2: 1
+  products:
+    H: 1
+    OH: 1
+  reversible: true
+  forward:
+    A: 14.995269666817876
+    n: 2.0
+    activation_temperature_K: 3797.8266621764656
+  legacy_activation_energy_J_mol: 31576.65
+  legacy_trailing_values:
+  - 1000.0
+  - 2000.0
+- id: 3
+  legacy_type: 8
+  reactants:
+    OH: 1
+    H2: 1
+  products:
+    H: 1
+    H2O: 1
+  reversible: true
+  forward:
+    A: 6.319084348406792
+    n: 2.0
+    activation_temperature_K: 1490.043779466949
+  legacy_activation_energy_J_mol: 12388.82
+  legacy_trailing_values:
+  - 1000.0
+  - 2000.0
+- id: 7
+  legacy_type: 4
+  reactants:
+    O: 1
+    H: 1
+  products:
+    OH: 1
+  reversible: true
+  forward:
+    A: 44266.108181622585
+    n: 0.0
+    activation_temperature_K: -1398.9608390262679
+  legacy_activation_energy_J_mol: -11631.52
+  legacy_trailing_values:
+  - 1000.0
+  - 2000.0
+  third_body:
+    default_efficiency: 1.0
+    efficiencies: {}
+- id: 8
+  legacy_type: 4
+  reactants:
+    H: 1
+    OH: 1
+  products:
+    H2O: 1
+  reversible: true
+  forward:
+    A: 22528414112.35666
+    n: -2.0
+    activation_temperature_K: 0.0
+  legacy_activation_energy_J_mol: 0.0
+  legacy_trailing_values:
+  - 1000.0
+  - 2000.0
+  third_body:
+    default_efficiency: 1.0
+    efficiencies: {}
+- id: 9
+  legacy_type: 4
+  reactants:
+    H: 1
+    O2: 1
+  products:
+    HO2: 1
+  reversible: true
+  forward:
+    A: 6446149.229270041
+    n: -1.0
+    activation_temperature_K: 0.0
+  legacy_activation_energy_J_mol: 0.0
+  legacy_trailing_values:
+  - 1000.0
+  - 2000.0
+  third_body:
+    default_efficiency: 1.0
+    efficiencies: {}
+- id: 10
+  legacy_type: 8
+  reactants:
+    HO2: 1
+    H: 1
+  products:
+    H2: 1
+    O2: 1
+  reversible: true
+  forward:
+    A: 66178862.86580118
+    n: 0.0
+    activation_temperature_K: 1069.8527855287214
+  legacy_activation_energy_J_mol: 8895.184
+  legacy_trailing_values:
+  - 1000.0
+  - 2000.0
+- id: 11
+  legacy_type: 8
+  reactants:
+    HO2: 1
+    H: 1
+  products:
+    OH: 2
+  reversible: true
+  forward:
+    A: 168996017.5789115
+    n: 0.0
+    activation_temperature_K: 439.8171846435101
+  legacy_activation_energy_J_mol: 3656.816
+  legacy_trailing_values:
+  - 1000.0
+  - 2000.0

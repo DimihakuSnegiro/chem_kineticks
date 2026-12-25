@@ -3,6 +3,7 @@
 #include "chemistry.hpp"
 
 #include <filesystem>
+#include <functional>
 
 struct Settings {
     double theta = 0.6;
@@ -16,14 +17,18 @@ struct Settings {
     size_t max_steps = 2000000;
 };
 
-struct Input {
-    Mechanism mechanism;
+struct Experiment {
     State initial;
     Settings solver;
     double end_time = 0;
     bool explicit_reverse = false;
     std::filesystem::path csv;
     size_t save_every = 10;
+};
+
+struct Input {
+    Mechanism mechanism;
+    Experiment experiment;
 };
 
 struct Statistics {
@@ -40,4 +45,10 @@ State implicit_step(const Mechanism& mechanism, const State& old,
                     double dt, double energy0,
                     const Settings& settings, bool explicit_reverse);
 
-Statistics integrate(const Input& input);
+Statistics integrate(const Mechanism& mechanism, const Experiment& input);
+using StateObserver = std::function<void(const State&)>;
+Statistics integrate_observed(const Mechanism&, const Experiment&, const StateObserver&);
+
+inline Statistics integrate(const Input& input) {
+    return integrate(input.mechanism, input.experiment);
+}

@@ -1,2 +1,8 @@
 /build-cpp17/
 __pycache__/
+/datasets/raw/
+/archive/chemar_convergence/
+/output/detailed_kinetics/
+/output/stoichiometry/
+/output/reduction/
+.pytest_cache/

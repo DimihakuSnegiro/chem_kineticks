@@ -1,0 +1,42 @@
+units: SI_mol_m_s_K
+reactions:
+- id: 1
+  name: G0
+  reversible: true
+  reactants:
+    H2: 2
+    O2: 1
+  products:
+    H2O: 2
+  forward:
+    A: 7976302.664304049
+    n: 0.0
+    activation_temperature_K: 13759.708896526156
+- id: 2
+  name: G5
+  reversible: true
+  reactants:
+    H2: 1
+  products:
+    H: 2
+  forward:
+    A: 40222175247772.51
+    n: 0.0
+    activation_temperature_K: 72874.76595851497
+  third_body:
+    default_efficiency: 1.0
+    efficiencies: {}
+- id: 3
+  name: G6
+  reversible: true
+  reactants:
+    O2: 1
+  products:
+    O: 2
+  forward:
+    A: 5613174476412.551
+    n: 0.0
+    activation_temperature_K: 66583.92751519277
+  third_body:
+    default_efficiency: 1.0
+    efficiencies: {}
